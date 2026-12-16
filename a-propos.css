@@ -70,3 +70,21 @@
 .about-page .about-values__action .care-services__cta{margin:0}
 @media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;gap:32px}.about-page .about-vision__copy{max-width:680px}.about-page .about-values__list{grid-template-columns:1fr}.about-page .about-values__list article:nth-child(n){display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding:24px 0;border-right:0;border-bottom:1px solid #cdbdaa}.about-page .about-values__list article:last-child{border-bottom:0}}
 @media(max-width:760px){.about-page .about-story__layout{text-align:left}.about-page .about-story__layout h2{margin-bottom:20px}.about-page .about-story__layout .concierge-lead{font-size:18px}.about-page .about-vision{padding-inline:24px}}
+
+/* Compact editorial transition and generous portrait-led vision. */
+.about-page .concierge-hero{padding-bottom:clamp(24px,3vw,44px)}
+.about-page .about-story{padding-block:clamp(12px,2vw,30px) clamp(20px,3vw,44px)}
+.about-page .about-story__layout{max-width:1200px}
+.about-page .about-story__layout h2{font-family:"Gilda Display",Georgia,serif;font-size:clamp(44px,6vw,88px);line-height:1.06;margin:0 auto 16px;max-width:1150px}
+.about-page .about-story__layout .concierge-lead{font-family:"Gilda Display",Georgia,serif;font-size:clamp(24px,2.65vw,40px);line-height:1.28;letter-spacing:-.018em;max-width:1120px;margin:0 auto}
+.about-page .about-founders{padding-top:clamp(30px,4vw,60px)}
+.about-page .about-vision{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(42px,7vw,110px);padding-block:clamp(64px,8vw,120px);min-height:clamp(650px,65vw,920px);position:relative;isolation:isolate;overflow:hidden}
+.about-page .about-vision::before,.about-page .about-vision::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:clamp(340px,55vw,850px);height:clamp(550px,85vw,1250px);border:1px solid rgba(232,208,160,.19);border-radius:48% 48% 0 0 / 58% 58% 0 0;right:-22%;top:-8%;transform:rotate(-19deg)}
+.about-page .about-vision::after{right:-25%;top:-5%}
+.about-page .about-vision__photo{width:100%;max-width:540px;justify-self:center;overflow:visible;position:relative;isolation:isolate;margin:0}
+.about-page .about-vision__photo::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid rgba(232,208,160,.35);border-radius:12px;z-index:-1;pointer-events:none}
+.about-page .about-vision__photo img{width:100%;height:auto;object-fit:contain;border-radius:12px;display:block}
+.about-page .about-vision h2{font-size:clamp(45px,5.1vw,76px)}
+.about-page .about-vision__copy .concierge-lead{font-size:clamp(17px,1.4vw,21px);line-height:1.7}
+@media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;min-height:0;gap:36px;padding-block:56px}.about-page .about-vision__photo{max-width:480px;justify-self:start}.about-page .about-vision__copy{max-width:680px}}
+@media(max-width:760px){.about-page .about-story__layout h2{font-size:clamp(38px,8vw,58px);margin-bottom:14px}.about-page .about-story__layout .concierge-lead{font-size:clamp(23px,5.5vw,30px);line-height:1.35}.about-page .about-vision__photo::before{inset:-7px 7px 7px -7px}}
