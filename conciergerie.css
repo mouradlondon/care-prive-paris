@@ -230,3 +230,8 @@
  .concierge-annual__stage::after { width: 86%; left: 7%; }
  .concierge-page .concierge-privacy__title { font-size: clamp(32px,7.8vw,54px); }
 }
+
+/* Reuse the homepage FAQ typography without inner-page overrides. */
+.concierge-page .home-faq .eyebrow { color: var(--chocolate); }
+.concierge-page .home-faq__aside h3 { margin: 0; font: 400 clamp(24px, 3vw, 34px)/1.12 "Gilda Display", Georgia, serif; letter-spacing: normal; text-wrap: initial; }
+.concierge-page .home-faq__answer p { line-height: 1.55; }
