@@ -51,7 +51,8 @@ window.pageCopy = {
     "bP3Body": "Une coordination qui s’adapte à l’évolution de vos besoins et respecte le rôle de chacun.",
     "bFinalIntro": "Échangeons sur les besoins de votre organisation et construisons ensemble les modalités d’un partenariat adapté.",
     "pageTitle": "Professionnels | Care Privé Paris",
-    "pageDescription": "Conciergerie médicale privée à Paris pour clubs sportifs, entreprises internationales, hôtellerie et partenaires institutionnels. Partenariats sur mesure."
+    "pageDescription": "Conciergerie médicale privée à Paris pour clubs sportifs, entreprises internationales, hôtellerie et partenaires institutionnels. Partenariats sur mesure.",
+    "bPartnerPhoto": "Illustration d’un échange professionnel."
   },
   "en": {
     "bHero": "Excellence in healthcare support",
@@ -105,7 +106,8 @@ window.pageCopy = {
     "bP3Body": "Coordination that adapts to evolving needs and respects everyone’s role.",
     "bFinalIntro": "Discuss your organisation’s needs with us and together define the terms of a tailored partnership.",
     "pageTitle": "Professionals | Care Privé Paris",
-    "pageDescription": "Private medical concierge in Paris for sports clubs, international companies, hospitality and institutional partners. Tailored partnerships."
+    "pageDescription": "Private medical concierge in Paris for sports clubs, international companies, hospitality and institutional partners. Tailored partnerships.",
+    "bPartnerPhoto": "Illustration of a professional conversation."
   },
   "es": {
     "bHero": "Excelencia en salud",
@@ -159,6 +161,7 @@ window.pageCopy = {
     "bP3Body": "Una coordinación que se adapta a la evolución de sus necesidades y respeta el papel de cada persona.",
     "bFinalIntro": "Conversemos sobre las necesidades de su organización y definamos juntos las modalidades de una alianza adaptada.",
     "pageTitle": "Profesionales | Care Privé Paris",
-    "pageDescription": "Conserjería médica privada en París para clubes deportivos, empresas internacionales, hotelería y socios institucionales. Alianzas a medida."
+    "pageDescription": "Conserjería médica privada en París para clubes deportivos, empresas internacionales, hotelería y socios institucionales. Alianzas a medida.",
+    "bPartnerPhoto": "Ilustración de una conversación profesional."
   }
 };
