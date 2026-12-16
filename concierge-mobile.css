@@ -1,0 +1,66 @@
+
+/* Dedicated mobile composition for Notre conciergerie. */
+@media(max-width:849px){
+.concierge-detail-page{--section-space:52px;--section-heading-gap:24px;--heading-size:clamp(32px,8vw,42px)}
+.concierge-detail-page main{min-width:0;overflow:clip}
+.concierge-detail-page main>section{min-width:0;padding:52px var(--mobile-gutter)}
+.concierge-detail-page main>.concierge-hero{padding-bottom:36px}
+.concierge-detail-page main :is(h2,.concierge-privacy__title){font-size:var(--heading-size);line-height:1.12;letter-spacing:-.035em;text-wrap:pretty;overflow-wrap:break-word}
+.concierge-detail-page main .h2-accent{white-space:normal}
+.concierge-detail-page main .h2-line{display:inline}
+.concierge-detail-page main :is(div,figure,article,header,li,span){min-width:0}
+.concierge-detail-page main :is(h3,p,a,li){overflow-wrap:break-word}
+.concierge-detail-page main img{max-width:100%}
+.concierge-detail-page main .eyebrow{font-size:10px;letter-spacing:.1em;margin-bottom:16px}
+.concierge-detail-page .concierge-hero__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+.concierge-detail-page .concierge-hero h1,html[lang="en"] .concierge-detail-page .concierge-hero h1,html[lang="es"] .concierge-detail-page .concierge-hero h1{font-size:clamp(40px,10vw,60px);line-height:1.06;overflow-wrap:break-word}
+.concierge-detail-page .concierge-lead{font-size:16px;line-height:1.6;margin:16px 0 20px}
+.concierge-detail-page .concierge-hero__copy .care-services__cta{margin-top:0}
+.concierge-detail-page main :is(.button,.care-services__cta){min-height:50px;padding:12px 17px;max-width:100%;white-space:normal;font-size:14px;line-height:1.35;text-align:center;justify-content:center}
+.concierge-detail-page .button--gold span:not([aria-hidden]){font-size:14px}
+.concierge-detail-page .concierge-hero__photo{margin:0;overflow:hidden;border-radius:90px 90px 14px 14px}
+.concierge-detail-page .concierge-hero__photo::before{display:none}
+.concierge-detail-page .concierge-hero__photo img{height:auto;aspect-ratio:1.12;min-height:0;border-radius:inherit;object-fit:cover;object-position:50% 48%}
+.concierge-detail-page [data-concierge-photo] img{clip-path:none!important;scale:1!important}
+.concierge-detail-page .concierge-purpose__heading{text-align:left;margin:0 0 24px}
+.concierge-detail-page .concierge-purpose__heading .eyebrow{justify-content:flex-start}
+.concierge-detail-page .concierge-purpose__mosaic{grid-template-columns:minmax(0,1fr);gap:12px}
+.concierge-detail-page #notre-approche .concierge-purpose__image{order:-1;max-width:none;width:100%;aspect-ratio:3/4;max-height:490px;margin-bottom:6px;border-radius:14px}
+.concierge-detail-page #notre-approche .concierge-purpose__card{min-height:0;padding:20px;gap:14px;justify-content:flex-start;border-radius:14px}
+.concierge-detail-page .concierge-purpose__card-top{gap:12px;align-items:center;padding-bottom:12px}
+.concierge-detail-page .concierge-purpose__symbol{font-size:24px}
+.concierge-detail-page .concierge-purpose__card h3{font-size:25px;line-height:1.15}
+.concierge-detail-page .concierge-purpose__card p{font-size:15px;line-height:1.6}
+.concierge-detail-page .concierge-annual__intro{text-align:left;margin:0 0 24px}
+.concierge-detail-page .concierge-annual .eyebrow{justify-content:flex-start}
+.concierge-detail-page .concierge-annual .eyebrow .site-icon{color:var(--champagne)}
+.concierge-detail-page .concierge-annual .concierge-lead{margin:16px 0 0}
+.concierge-detail-page .concierge-annual .concierge-steps{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto;gap:10px}
+.concierge-detail-page .concierge-annual .concierge-step:nth-child(n){display:grid;grid-template-columns:38px minmax(0,1fr);align-items:start;min-height:0;padding:20px 16px;gap:12px;border-radius:14px;box-shadow:none}
+.concierge-detail-page .concierge-annual .concierge-step__number{font-size:32px;line-height:1.1}
+.concierge-detail-page .concierge-annual .concierge-step h3{font-size:25px;line-height:1.15;margin:0 0 8px}
+.concierge-detail-page .concierge-annual .concierge-step p{font-size:14px;line-height:1.55}
+.concierge-detail-page .concierge-privacy{grid-template-columns:minmax(0,1fr);gap:24px}
+.concierge-detail-page .concierge-privacy>figure{order:1;border-radius:14px;overflow:hidden}
+.concierge-detail-page .concierge-privacy img{height:auto;aspect-ratio:1.4;object-fit:cover;border-radius:14px}
+.concierge-detail-page .concierge-privacy__title>span{display:inline}
+.concierge-detail-page .concierge-location{grid-template-columns:minmax(0,1fr);gap:24px}
+.concierge-detail-page .concierge-location__details{padding:0}
+.concierge-detail-page .concierge-districts{gap:10px;margin-bottom:24px}
+.concierge-detail-page .concierge-districts>.concierge-district{min-height:95px;padding:16px;font-size:50px;border-radius:14px}
+.concierge-detail-page .concierge-location__details h3{font-size:25px;margin-bottom:12px}
+.concierge-detail-page .concierge-location__details p{font-size:15px;line-height:1.6;margin-bottom:16px}
+.concierge-detail-page .home-faq__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+.concierge-detail-page .home-faq__aside{max-width:none;padding:20px;margin-top:18px}
+.concierge-detail-page .home-faq__item{border-radius:14px}
+.concierge-detail-page .home-faq__item summary{min-height:64px;padding:16px;font-size:clamp(19px,4.8vw,21px);line-height:1.24;gap:10px}
+.concierge-detail-page .home-faq__indicator{flex-basis:30px;height:30px}
+.concierge-detail-page .home-faq__answer{padding:0 16px 18px}
+.concierge-detail-page .home-faq__answer p{font-size:15px}
+.concierge-detail-page .final-contact__actions{display:grid;grid-template-columns:1fr;gap:10px}
+.concierge-detail-page .final-contact__intro{font-size:16px;line-height:1.55}
+.concierge-detail-page .reveal{transform:translate3d(0,14px,0);transition-duration:420ms}
+.concierge-detail-page .reveal.is-visible,.concierge-detail-page .reveal:focus-within{transform:none}
+.concierge-detail-page .heading-reveal__word{white-space:normal;max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){.concierge-detail-page .reveal{transform:none;opacity:1}}

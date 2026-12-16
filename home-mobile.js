@@ -1,11 +1,13 @@
 /* Home mobile: accessible native drawer and touch carousel. */
 (() => {
- const header=document.querySelector(".home-page .site-header");
+ const header=document.querySelector(".site-header");
  if(!header)return;
  const mq=window.matchMedia("(max-width:849px)");
  const toggle=document.createElement("button");
  toggle.type="button";toggle.className="home-menu-toggle";toggle.setAttribute("aria-haspopup","dialog");toggle.setAttribute("aria-controls","home-mobile-menu");toggle.setAttribute("aria-expanded","false");toggle.innerHTML="<svg class=\"site-icon site-icon--menu\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>";
  header.append(toggle);
+ document.body.classList.add("mobile-shell-ready");
+ window.dispatchEvent(new Event("resize"));
  const drawer=document.createElement("dialog");drawer.className="home-menu-dialog";drawer.id="home-mobile-menu";
  const inner=document.createElement("div");inner.className="home-drawer-inner";
  const top=document.createElement("div");top.className="home-drawer-top";
@@ -25,7 +27,7 @@
  contact.addEventListener("click",()=>drawer.close());
  langs.querySelectorAll("[data-lang]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();header.querySelector('.language-switch [data-lang="'+a.dataset.lang+'"]')?.click();}));
  mq.addEventListener("change",()=>{if(!mq.matches&&drawer.open)drawer.close();});
- const list=document.querySelector(".specialties__list");let prev,next;
+ const list=document.querySelector(".home-page .specialties__list");let prev,next;
  if(list){
  const cards=Array.from(list.children);
  const controls=document.createElement("div");controls.className="home-carousel-controls";
