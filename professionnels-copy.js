@@ -1,6 +1,6 @@
 window.pageCopy = {
   "fr": {
-    "bHero": "L’excellence de l’accompagnement médical",
+    "bHero": "L’excellence médicale",
     "bHeroAccent": "au service de votre organisation.",
     "bIntro": "Care Privé Paris accompagne les organisations dans la coordination des parcours de santé de leurs équipes, de leurs collaborateurs et de leurs proches. Une approche personnalisée, discrète et complémentaire aux dispositifs existants.",
     "bMain": "Devenir partenaire",
@@ -108,7 +108,7 @@ window.pageCopy = {
     "pageDescription": "Private medical concierge in Paris for sports clubs, international companies, hospitality and institutional partners. Tailored partnerships."
   },
   "es": {
-    "bHero": "La excelencia del acompañamiento médico",
+    "bHero": "Excelencia en salud",
     "bHeroAccent": "al servicio de su organización.",
     "bIntro": "Care Privé Paris ayuda a las organizaciones a coordinar los recorridos de salud de sus equipos, colaboradores y familiares. Un acompañamiento personalizado, discreto y complementario a los dispositivos existentes.",
     "bMain": "Convertirse en socio",
