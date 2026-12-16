@@ -35,8 +35,8 @@ window.pageCopy = {
     "cConsult": "Des consultations en cabinet",
     "cConsultBody": "Les consultations ont principalement lieu en cabinet. Certains médecins généralistes peuvent proposer des visites à domicile selon les situations.",
     "cFinalCta": "Découvrir un accompagnement sur mesure",
-    "cPhoto": "Un salon parisien raffiné aux tons naturels.",
-    "cPrivacyPhoto": "Un intérieur parisien calme et baigné de lumière naturelle.",
+    "cPhoto": "Deux femmes échangent dans un cadre élégant.",
+    "cPrivacyPhoto": "Les mains d’un couple enlacées, dans un geste de tendresse.",
     "pageTitle": "Notre conciergerie | Care Privé Paris",
     "pageDescription": "Découvrez notre accompagnement annuel à Paris : bilan de santé d’intégration, coordination des rendez-vous, réseau médical et suivi personnalisé."
   },
@@ -76,8 +76,8 @@ window.pageCopy = {
     "cConsult": "Practice-based consultations",
     "cConsultBody": "Consultations mainly take place at medical practices. Some general practitioners may offer home visits depending on the circumstances.",
     "cFinalCta": "Discover tailored support",
-    "cPhoto": "A refined Parisian living room in natural tones.",
-    "cPrivacyPhoto": "A quiet Parisian interior filled with natural light.",
+    "cPhoto": "Two women talking in an elegant setting.",
+    "cPrivacyPhoto": "A couple holding hands in a gesture of tenderness.",
     "pageTitle": "Our concierge service | Care Privé Paris",
     "pageDescription": "Discover our annual support in Paris: initial health assessment, coordinated appointments, medical network and personalised follow-up."
   },
@@ -117,8 +117,8 @@ window.pageCopy = {
     "cConsult": "Consultas presenciales",
     "cConsultBody": "Las consultas se realizan principalmente en consulta médica. Algunos médicos de medicina general pueden ofrecer visitas a domicilio según las circunstancias.",
     "cFinalCta": "Descubrir un acompañamiento a medida",
-    "cPhoto": "Un salón parisino refinado en tonos naturales.",
-    "cPrivacyPhoto": "Un interior parisino tranquilo e inundado de luz natural.",
+    "cPhoto": "Dos mujeres conversan en un entorno elegante.",
+    "cPrivacyPhoto": "Una pareja se toma de las manos en un gesto de ternura.",
     "pageTitle": "Nuestra conserjería | Care Privé Paris",
     "pageDescription": "Descubra nuestro acompañamiento anual en París: balance de salud inicial, coordinación de citas, red médica y seguimiento personalizado."
   }
