@@ -205,3 +205,18 @@ body.application-page:not(.concierge-detail-page) .app-section-heading .concierg
 .individuals-page .individual-membership__actions .button--gold{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.inner-mobile-reveal{opacity:1;translate:none;transition:none}}
+
+/* Particuliers — mobile review, keep the approved native sticky stack. */
+@media(max-width:849px){
+.individuals-page .individual-challenges .individual-heading h2{max-width:100%;text-wrap:balance}
+.individuals-page .individual-challenges .individual-heading h2>span{display:block}
+.individuals-page .individual-challenges .individual-heading h2 .h2-accent>span{display:inline}
+.individuals-page .individual-challenge h3{text-wrap:balance;overflow-wrap:normal;word-break:normal}
+.individuals-page .individual-challenge:nth-child(2) h3{font-size:clamp(21px,5.4vw,23px)}
+.individuals-page .individual-services__intro .care-services__cta{margin-top:24px}
+.individuals-page .individual-services__layout{gap:28px}
+.individuals-page .individual-audience__heading{margin-bottom:36px}
+.individuals-page .individual-audience__heading .eyebrow{margin-bottom:20px}
+.individuals-page .individual-audience__heading .individual-audience__action{margin-top:24px}
+.individuals-page .individual-audience__cards{gap:14px}
+}
