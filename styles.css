@@ -1345,3 +1345,9 @@ body > .site-header.site-header--fixed{position:fixed;z-index:1000;top:var(--hea
 .site-header-placeholder{visibility:hidden;pointer-events:none;flex-shrink:0}
 html{scroll-padding-top:var(--header-scroll-offset,130px)}
 @media(max-width:760px){body > .site-header.site-header--fixed{width:calc(100% - 24px)}}
+
+/* Home: restrained tonal contrast and translucent stacked cards. */
+#notre-accompagnement.care-services .care-service{background:rgba(255,253,249,.38);border-color:rgba(153,123,78,.23);box-shadow:0 8px 24px rgba(50,26,18,.035);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#notre-accompagnement.care-services .care-service{background:#f6efe6}}
+#fonctionnement.care-process{background:#fff}
+#fonctionnement.care-process .care-process__step{background:rgba(241,232,221,.42);border:1px solid rgba(153,123,78,.17)}
