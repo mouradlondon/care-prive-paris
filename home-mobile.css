@@ -1,0 +1,135 @@
+
+/* Mobile homepage only — preserve the desktop editorial experience. */
+.home-menu-toggle,.home-menu-dialog,.home-carousel-controls{display:none}
+@media(max-width:849px){
+.home-page{--section-space:52px;--section-heading-gap:24px;--heading-size:clamp(32px,8vw,42px);--mobile-gutter:clamp(16px,4.7vw,30px);color:var(--chocolate)}
+.home-page main{min-width:0;overflow:clip}
+.home-page main>section:not(.hero){padding:var(--section-space) var(--mobile-gutter);min-width:0}
+.home-page main h2{font-size:var(--heading-size);line-height:1.12;letter-spacing:-.035em;overflow-wrap:break-word;text-wrap:pretty}
+.home-page main .h2-accent{white-space:normal}
+.home-page main .h2-line{display:inline}
+.home-page main section :is(h3,p,li,dt,dd,a){overflow-wrap:break-word}
+.home-page main :is(figure,article,header,div,ol,ul,dl){min-width:0}
+.home-page main img{max-width:100%}
+.home-page .eyebrow{font-size:10px;letter-spacing:.1em;margin-bottom:16px}
+.home-page .about__eyebrow{min-height:30px;padding-inline:12px}
+.home-page .hero{display:flex;flex-direction:column;min-height:100svh;height:auto;padding:0 var(--mobile-gutter) 24px;color:var(--white);justify-content:flex-start}
+.home-page .hero__image{background-position:58% center}
+.home-page .hero__shade{background:linear-gradient(90deg,#20110ca6,#20110c60),linear-gradient(0deg,#20110cb3,transparent 65%)}
+.home-page .site-header{position:relative;top:auto;left:auto;transform:none;width:100%;min-height:64px;margin:12px 0 0;padding:8px 10px 8px 17px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;border-radius:18px}
+.home-page>.site-header.site-header--fixed{width:calc(100% - 2 * var(--mobile-gutter));top:var(--header-top,12px)}
+.home-page .site-header .brand img{width:clamp(120px,32vw,152px)}
+.home-page .site-header .header-nav,.home-page .site-header .header-tools{display:none}
+.home-page .home-menu-toggle{display:grid;place-content:center;gap:5px;width:46px;height:46px;border:0;border-radius:12px;background:var(--chocolate);color:var(--white);cursor:pointer}
+.home-menu-toggle span{display:block;width:20px;height:1.5px;background:currentColor;border-radius:2px}
+.home-page .hero__content{position:relative;inset:auto;transform:none;width:100%;margin:0;padding:clamp(38px,8vh,84px) 0 28px;flex:1;display:flex;flex-direction:column;justify-content:center;align-self:stretch}
+.home-page .hero h1{font-size:clamp(40px,10vw,64px);line-height:1.04;max-width:100%;text-wrap:balance;overflow-wrap:break-word}
+html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-size:clamp(37px,9.2vw,60px)}
+.home-page .hero__intro{font-size:16px;line-height:1.6;margin-top:20px;font-weight:400}
+.home-page .hero__actions,.home-page .final-contact__actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+.home-page .button,.home-page .care-services__cta,.home-page .medical-network__cta,.home-page .pathway-card__link{min-height:50px;font-size:14px;padding:12px 17px;white-space:normal;line-height:1.35;max-width:100%;text-align:center;justify-content:center}
+.home-page .button--gold span:not([aria-hidden]){font-size:14px}
+.home-page .hero__tags{position:relative;inset:auto;width:100%;margin:0;text-align:left}
+.home-page .tag-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.home-page .tag{min-height:42px;white-space:normal;font-size:11px;line-height:1.3;padding:8px 10px;text-align:center;justify-content:center}
+.home-page .about__intro,.home-page .pathways__intro,.home-page .care-process__heading,.home-page .founders__header{margin-bottom:24px;text-align:left}
+.home-page .about__desktop-break{display:none}
+.home-page .about__composition{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;grid-template-areas:"photo photo" "appointment whatsapp" "bilingual privacy";gap:10px}
+.home-page .about__portrait{aspect-ratio:1.3;min-height:0;border-radius:14px;margin:0}
+.home-page .about__portrait img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:center 38%}
+.home-page .feature-card{min-height:145px;padding:16px;border-radius:14px;gap:14px;justify-content:flex-start}
+.home-page .feature-card__icon{width:32px;height:32px;flex:none}
+.home-page .feature-card h3{margin:0;font-size:clamp(15px,4vw,19px);line-height:1.35}
+.home-page .pathways__intro{display:block}
+.home-page .pathways__lead{margin:14px 0 0;font-size:16px;line-height:1.55}
+.home-page .pathways__list{gap:18px}
+.home-page .pathway-row,.home-page .pathway-row--professional{display:flex;flex-direction:column;min-height:0;gap:0;border-radius:16px;overflow:hidden;background:#fffdf9}
+.home-page .pathway-row .pathway-card__image{order:-1;min-height:0;aspect-ratio:1.6;border-radius:0;margin:0}
+.home-page .pathway-card__image img{width:100%;height:100%;object-fit:cover;transform:none}
+.home-page .pathway-card{min-height:0;padding:22px 18px;border-radius:0}
+.home-page .pathway-card h3{font-size:29px;line-height:1.12}
+.home-page .pathway-card__description{margin:16px 0;font-size:15px;line-height:1.55}
+.home-page .pathway-card__points{font-size:14px;gap:10px;margin-bottom:20px}
+.home-page .pathway-card__link{width:100%}
+.home-page .care-services__layout,.home-page .care-process__layout,.home-page .medical-network__layout,.home-page .founders__header,.home-page .founders__layout,.home-page .app-preview__layout,.home-page .home-faq__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+.home-page .care-services__intro{position:static}
+.home-page .care-services__lead,.home-page .medical-network__lead,.home-page .specialties__lead,.home-page .app-preview__intro,.home-page .home-faq__intro>p:not(.eyebrow){font-size:16px;line-height:1.6;margin:16px 0 20px}
+.home-page .care-services__stack{display:grid;grid-template-columns:1fr;gap:10px}
+.home-page .care-service{position:static;min-height:0;display:grid;grid-template-columns:38px minmax(0,1fr);align-items:start;gap:12px;padding:20px 16px;border-radius:14px}
+.home-page .care-service__number{font-size:32px;line-height:1.1}
+.home-page .care-service__copy{gap:8px}
+.home-page .care-service h3{font-size:25px;line-height:1.12;overflow-wrap:break-word}
+.home-page .care-service p{font-size:14px;line-height:1.55}
+.home-page .care-process__steps{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:10px;counter-reset:home-step}
+.home-page .care-process__step{padding:16px 13px;gap:10px;justify-content:flex-start;counter-increment:home-step}
+.home-page .care-process__step::before{content:counter(home-step,decimal-leading-zero);color:#765a35;font-size:12px;letter-spacing:.12em}
+.home-page .care-process__step h3,html[lang="fr"] .home-page .care-process__step:first-child h3{font-size:23px;inline-size:auto;min-width:0;overflow-wrap:break-word}
+.home-page .care-process__step p{font-size:14px;line-height:1.5}
+.home-page .care-process__photo{min-height:0;aspect-ratio:1.45}
+.home-page .medical-network h2{max-width:none}
+.home-page .medical-network__criteria{grid-template-columns:1fr;grid-auto-rows:auto;border-top:0;gap:10px}
+.home-page .medical-network__criterion:nth-child(n){grid-template-rows:auto auto auto;min-height:0;gap:8px;padding:17px;border:1px solid #e8d0a042;border-radius:14px;background:#fffdf908}
+.home-page .medical-network__criterion dt{font-size:26px;min-height:0}
+.home-page .medical-network__criterion dd{font-size:15px;line-height:1.55}
+.home-page .specialties__stage{position:static;height:auto}
+.home-page .specialties__layout{display:grid;grid-template-columns:1fr;height:auto;gap:24px;padding:0}
+.home-page .specialties__orbit{width:100%;min-width:0;overflow:visible;mask-image:none}
+.home-page .specialties__arc{display:none}
+.home-page .specialties__list{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:min(82%,290px);gap:12px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px;touch-action:pan-x pan-y}
+.home-page .specialties__list::-webkit-scrollbar{display:none}
+.home-page .specialties__item{position:static;transform:none;width:auto;display:flex;flex-direction:column;align-items:flex-start;gap:16px;scroll-snap-align:start;padding:14px;border:1px solid #e5d7c8;border-radius:16px;background:#fffdf9}
+.home-page .specialties__item img{width:100%;height:auto;aspect-ratio:1.55;object-fit:cover;border-radius:10px}
+.home-page .specialties__item h3{font-size:26px}
+.home-page .specialties__item p{font-size:14px;line-height:1.5}
+.home-page .home-carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;color:var(--chocolate)}
+.home-carousel-controls button{width:44px;height:44px;border:1px solid #c8b49c;border-radius:50%;background:#fffdf9;color:var(--chocolate);font-size:23px;cursor:pointer}
+.home-carousel-controls button:disabled{opacity:.35;cursor:default}
+.home-carousel-status{font-size:13px;font-variant-numeric:tabular-nums}
+.home-page .partners h2{text-align:left;margin-bottom:24px}
+.home-page .partners__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.home-page .partners__slot{min-height:76px;padding:12px}
+.home-page .founders__portrait{min-height:0;aspect-ratio:4/5;max-height:520px}
+.home-page .founders__session{aspect-ratio:1.65}
+.home-page .founders__profiles{grid-template-columns:1fr;gap:18px}
+.home-page .founders__profiles h3{font-size:32px}
+.home-page .founders__story{gap:20px}
+.home-page .app-preview__visual{order:1;min-height:270px}
+.home-page .app-preview__phone{width:124px}
+.home-page .home-faq__aside{margin:18px 0 0;padding:20px;max-width:none}
+.home-page .home-faq__item{border-radius:14px}
+.home-page .home-faq__item summary{min-height:64px;padding:16px;font-size:23px;gap:10px}
+.home-page .home-faq__indicator{flex-basis:30px;height:30px}
+.home-page .home-faq__answer{padding:0 16px 18px}
+.home-page .home-faq__answer p{font-size:15px}
+.home-page .final-contact__intro{font-size:16px;line-height:1.55;margin:18px auto}
+.home-page .site-footer{padding:36px var(--mobile-gutter) max(24px,env(safe-area-inset-bottom));font-size:14px}
+.home-page .site-footer__main{grid-template-columns:1fr;gap:26px}
+.home-page .site-footer__brand img{width:166px}
+.home-page .site-footer__nav{gap:12px}
+.home-page .site-footer__nav a{display:block;padding:6px 0;line-height:1.4}
+.home-page .site-footer__heading{margin-bottom:8px}
+.home-page .site-footer__contact{border-top:1px solid #e8d0a040;padding-top:22px}
+.home-page .site-footer__social-icon{width:44px;height:44px}
+.home-page .site-footer__notices{margin-top:24px;font-size:13px}
+.home-page .site-footer__legal{display:grid;gap:16px;font-size:12px}
+.home-page .site-footer__legal ul{display:grid;gap:10px}
+.home-page .site-footer__credit{display:block;margin-top:6px}
+.home-page .reveal{transform:translate3d(0,14px,0);transition-duration:420ms}
+.home-page .reveal.is-visible,.home-page .reveal:focus-within{transform:none}
+.home-page .heading-reveal__word{white-space:normal;max-width:100%}
+.home-menu-dialog[open]{display:block;position:fixed;inset:0 0 0 auto;margin:0;width:min(90vw,390px);max-width:none;height:100%;max-height:none;padding:0;border:0;background:#fffdf9;color:var(--chocolate);box-shadow:-12px 0 60px #321a1240;overflow-y:auto;overscroll-behavior:contain;animation:home-drawer-in .26s ease both}
+.home-menu-dialog::backdrop{background:#20110c88;backdrop-filter:blur(3px)}
+.home-drawer-inner{display:flex;flex-direction:column;min-height:100%;padding:22px 22px max(24px,env(safe-area-inset-bottom));gap:22px}
+.home-drawer-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.home-drawer-top img{width:145px;max-width:65%}
+.home-drawer-close{width:44px;height:44px;border:1px solid #d9cabb;border-radius:50%;font-size:27px;line-height:1;background:transparent;color:var(--chocolate);cursor:pointer}
+.home-drawer-nav ul{list-style:none;margin:0;padding:0}
+.home-drawer-nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:13px 0;border-bottom:1px solid #e5d7c8;font:400 25px/1.15 "Gilda Display",Georgia,serif}
+.home-drawer-nav a::after{content:"↗";font:400 15px Lato,sans-serif;color:#997b4e}
+.home-drawer-inner .header-contact{justify-content:center;font-size:15px;min-height:52px;white-space:normal}
+.home-drawer-inner .language-switch{align-self:flex-start;margin-top:auto;gap:5px}
+.home-drawer-inner .language-switch a{min-width:44px;height:44px;font-size:12px}
+@keyframes home-drawer-in{from{transform:translateX(100%)}to{transform:translateX(0)}}
+}
+@media(max-width:360px){.home-page .feature-card{padding:13px}.home-page .care-process__steps{grid-template-columns:1fr}.home-page .hero h1{font-size:36px}.home-page .site-footer__nav{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.home-page .reveal{transform:none;opacity:1}.home-menu-dialog[open]{animation:none}}
