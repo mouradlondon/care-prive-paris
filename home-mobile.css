@@ -159,3 +159,16 @@ html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-siz
 .home-page .care-services__stack.is-mobile-stack{padding-bottom:24px}
 .home-page .care-services__stack.is-mobile-stack .care-service{position:sticky;top:calc(var(--header-scroll-offset,92px) + 8px + var(--home-stack-index,0)*12px);transform:scale(var(--home-stack-scale,1));transform-origin:50% 0;z-index:calc(var(--home-stack-index,0) + 1)}
 }
+
+/* Mobile specialties: one portrait slide with edge navigation centered on the photo. */
+@media(max-width:849px){
+.home-page .specialties__orbit{position:relative;--specialty-inset:14px;--specialty-arrow:40px}
+.home-page .specialties__list{grid-auto-columns:100%;gap:12px;padding:0;scroll-snap-align:start}
+.home-page .specialties__item{box-sizing:border-box;min-width:0;padding:var(--specialty-inset);gap:16px}
+.home-page .specialties__item img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.home-page .specialties__orbit .home-carousel-controls{position:absolute;inset-inline:0;top:calc(var(--specialty-inset) + (100cqw - 2 * var(--specialty-inset) - 2px) * .625);transform:translateY(-50%);margin:0;z-index:5;pointer-events:none;justify-content:space-between}
+.home-page .specialties__orbit{container-type:inline-size}
+.home-page .home-carousel-controls button{width:var(--specialty-arrow);height:var(--specialty-arrow);pointer-events:auto;box-shadow:0 2px 12px rgba(50,26,18,.12)}
+.home-page .home-carousel-controls button:disabled{opacity:.45}
+.home-page .home-carousel-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
