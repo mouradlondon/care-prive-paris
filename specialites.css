@@ -22,13 +22,6 @@
 .spec-directory__chapters{min-width:0;display:grid;gap:clamp(25px,4vw,55px)}
 .spec-chapter{background:#f9f6ef;border-radius:14px;overflow:hidden;scroll-margin-top:55px;border:1px solid #ded1c2}
 .spec-chapter__header{position:relative;isolation:isolate;display:grid;grid-template-columns:62px minmax(0,1fr);gap:25px;align-items:center;padding:clamp(30px,4.3vw,64px);min-height:185px;overflow:hidden}
-.spec-chapter__header::before,.spec-chapter__header::after{content:"";position:absolute;z-index:-1;width:65%;height:160%;border:1px solid rgba(143,109,76,.24);border-radius:50%;right:-20%;top:-55%;transform:rotate(-30deg)}
-.spec-chapter__header::after{right:-15%;top:-48%}
-.spec-chapter--1 .spec-chapter__header{background:#f0e7da}
-.spec-chapter--2 .spec-chapter__header{background:#eee2dc}
-.spec-chapter--3 .spec-chapter__header{background:#e3d8c7}
-.spec-chapter--4 .spec-chapter__header{background:#e4e6dc}
-.spec-chapter--5 .spec-chapter__header{background:#e9e0d5}
 .spec-chapter__number{position:absolute;right:20px;top:12px;font:400 clamp(50px,8vw,110px)/1 "Gilda Display",Georgia,serif;color:#94765b;opacity:.16;z-index:-1}
 .spec-chapter__icon{width:62px;height:62px;display:grid;place-items:center;border:1px solid #bca68d;border-radius:50%;color:#94765b}
 .spec-chapter__icon svg{width:31px;height:31px}
@@ -57,3 +50,11 @@
 @media(max-width:900px){.spec-directory__layout{grid-template-columns:1fr;gap:28px}.spec-directory__rail{position:static;padding:0}.spec-rail__ornament,.spec-rail__progress{display:none}.spec-rail__nav{display:flex;flex-wrap:wrap;gap:8px;border:0}.spec-rail__nav a{display:flex;border:1px solid #cdbdaa;border-radius:100px;padding:10px 14px;gap:8px}.spec-rail__arrow{display:none}.spec-role{grid-template-columns:1fr}.specialty-page .spec-role__photo{aspect-ratio:5/4;border-radius:90px 90px 12px 12px}}
 @media(max-width:760px){.specialty-page .concierge-hero h1,html[lang="en"] .specialty-page .concierge-hero h1,html[lang="es"] .specialty-page .concierge-hero h1{font-size:clamp(40px,9vw,62px)}.spec-chapter__header{grid-template-columns:44px minmax(0,1fr);gap:15px;padding:25px 20px;min-height:150px}.spec-chapter__icon{width:44px;height:44px}.spec-chapter__icon svg{width:24px;height:24px}.spec-chapter__list li{gap:9px;grid-template-columns:15px minmax(0,1fr) 18px}.spec-other .care-services__cta{white-space:normal;text-align:left}}
 @media(prefers-reduced-motion:reduce){.spec-chapter__list li,.spec-role__photo img,.spec-rail__ornament svg,.spec-rail__dial{transform:none;opacity:1}}
+
+/* Unified chapter palette and progressive sticky stacking. */
+.spec-chapter__header { background:#e3d8c7; }
+.spec-chapter__header::before,.spec-chapter__header::after { content:none; }
+@media (min-width:901px) and (min-height:650px) and (prefers-reduced-motion:no-preference) {
+ .spec-directory__chapters { position:relative; display:flex; flex-direction:column; gap:clamp(25px,4vw,55px); }
+ .spec-chapter { position:sticky; top:var(--spec-stack-top,55px); z-index:var(--spec-stack-z,1); flex-shrink:0; scroll-margin-top:55px; box-shadow:0 12px 30px rgba(50,26,18,.07); }
+}
