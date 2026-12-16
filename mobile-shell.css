@@ -9,7 +9,7 @@ body:not(.home-page){--mobile-gutter:clamp(16px,4.7vw,30px)}
 .mobile-shell-ready:not(.home-page) .site-header .header-nav,.mobile-shell-ready:not(.home-page) .site-header .header-tools{display:none}
 .mobile-shell-ready:not(.home-page) .home-menu-toggle{display:grid;place-content:center;width:46px;height:46px;border:0;border-radius:12px;background:transparent;color:var(--chocolate);cursor:pointer}
 .mobile-shell-ready:not(.home-page) .home-menu-toggle .site-icon{width:25px;height:25px;stroke-width:1.35}
-.mobile-shell-ready:not(.home-page) main>section:first-child{padding-top:max(100px,calc(var(--header-scroll-offset,92px) + 12px))}
+.mobile-shell-ready:not(.home-page) main>section:first-child{padding-top:max(124px,calc(var(--header-scroll-offset,92px) + 36px))}
 .mobile-shell-ready:not(.home-page) main>section:first-child>.site-header-placeholder{display:none!important}
 body:not(.home-page) .site-footer{padding:36px var(--mobile-gutter) max(24px,env(safe-area-inset-bottom));font-size:14px}
 body:not(.home-page) .site-footer__main{grid-template-columns:1fr;gap:26px}
