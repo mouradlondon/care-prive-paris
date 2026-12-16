@@ -38,7 +38,11 @@ window.pageCopy = {
     "cPhoto": "Deux femmes échangent dans un cadre élégant.",
     "cPrivacyPhoto": "Les mains d’un couple enlacées, dans un geste de tendresse.",
     "pageTitle": "Notre conciergerie | Care Privé Paris",
-    "pageDescription": "Découvrez notre accompagnement annuel à Paris : bilan de santé d’intégration, coordination des rendez-vous, réseau médical et suivi personnalisé."
+    "pageDescription": "Découvrez notre accompagnement annuel à Paris : bilan de santé d’intégration, coordination des rendez-vous, réseau médical et suivi personnalisé.",
+    "cPurposeProblemTitle": "Comprendre vos besoins",
+    "cPurposeSolutionTitle": "Simplifier votre parcours",
+    "cPurposePhoto": "Une femme à l’écoute de son interlocutrice.",
+    "cOrdinal": "e"
   },
   "en": {
     "cHero": "Your health,",
@@ -79,7 +83,11 @@ window.pageCopy = {
     "cPhoto": "Two women talking in an elegant setting.",
     "cPrivacyPhoto": "A couple holding hands in a gesture of tenderness.",
     "pageTitle": "Our concierge service | Care Privé Paris",
-    "pageDescription": "Discover our annual support in Paris: initial health assessment, coordinated appointments, medical network and personalised follow-up."
+    "pageDescription": "Discover our annual support in Paris: initial health assessment, coordinated appointments, medical network and personalised follow-up.",
+    "cPurposeProblemTitle": "Understanding your needs",
+    "cPurposeSolutionTitle": "Making your journey simpler",
+    "cPurposePhoto": "A woman listening to another woman.",
+    "cOrdinal": "th"
   },
   "es": {
     "cHero": "Su salud,",
@@ -120,6 +128,10 @@ window.pageCopy = {
     "cPhoto": "Dos mujeres conversan en un entorno elegante.",
     "cPrivacyPhoto": "Una pareja se toma de las manos en un gesto de ternura.",
     "pageTitle": "Nuestra conserjería | Care Privé Paris",
-    "pageDescription": "Descubra nuestro acompañamiento anual en París: balance de salud inicial, coordinación de citas, red médica y seguimiento personalizado."
+    "pageDescription": "Descubra nuestro acompañamiento anual en París: balance de salud inicial, coordinación de citas, red médica y seguimiento personalizado.",
+    "cPurposeProblemTitle": "Comprender sus necesidades",
+    "cPurposeSolutionTitle": "Simplificar su recorrido",
+    "cPurposePhoto": "Una mujer escucha a su interlocutora.",
+    "cOrdinal": "º"
   }
 };
