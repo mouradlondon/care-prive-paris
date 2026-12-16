@@ -41,7 +41,7 @@ window.pageCopy = {
     "pageDescription": "Découvrez notre accompagnement annuel à Paris : bilan de santé d’intégration, coordination des rendez-vous, réseau médical et suivi personnalisé.",
     "cPurposeProblemTitle": "Comprendre vos besoins",
     "cPurposeSolutionTitle": "Simplifier votre parcours",
-    "cPurposePhoto": "Une femme à l’écoute de son interlocutrice.",
+    "cPurposePhoto": "Un échange attentif entre deux personnes.",
     "cOrdinal": "e"
   },
   "en": {
@@ -86,7 +86,7 @@ window.pageCopy = {
     "pageDescription": "Discover our annual support in Paris: initial health assessment, coordinated appointments, medical network and personalised follow-up.",
     "cPurposeProblemTitle": "Understanding your needs",
     "cPurposeSolutionTitle": "Making your journey simpler",
-    "cPurposePhoto": "A woman listening to another woman.",
+    "cPurposePhoto": "An attentive conversation between two people.",
     "cOrdinal": "th"
   },
   "es": {
@@ -131,7 +131,7 @@ window.pageCopy = {
     "pageDescription": "Descubra nuestro acompañamiento anual en París: balance de salud inicial, coordinación de citas, red médica y seguimiento personalizado.",
     "cPurposeProblemTitle": "Comprender sus necesidades",
     "cPurposeSolutionTitle": "Simplificar su recorrido",
-    "cPurposePhoto": "Una mujer escucha a su interlocutora.",
+    "cPurposePhoto": "Una conversación atenta entre dos personas.",
     "cOrdinal": "º"
   }
 };
