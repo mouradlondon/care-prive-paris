@@ -665,9 +665,9 @@ html[lang="fr"] .care-process__step:first-child h3 {
 
 .medical-network__layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
   align-items: center;
-  gap: clamp(44px, 7vw, 110px);
+  gap: clamp(36px, 5vw, 80px);
   max-width: 1312px;
   margin-inline: auto;
 }
@@ -702,30 +702,46 @@ html[lang="fr"] .care-process__step:first-child h3 {
 .medical-network__cta:focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
 
 .medical-network__criteria {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   margin: 0;
   border-top: 1px solid rgba(232, 208, 160, .36);
 }
 
 .medical-network__criterion {
   display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-  align-items: baseline;
-  gap: 18px;
-  padding: 25px 0;
+  grid-template-rows: auto minmax(2.3em, auto) 1fr;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+  padding: clamp(24px, 3vw, 40px) clamp(20px, 2.4vw, 34px);
   border-bottom: 1px solid rgba(232, 208, 160, .36);
+  counter-increment: medical-criterion;
+}
+
+.medical-network__criteria { counter-reset: medical-criterion; }
+.medical-network__criterion:nth-child(odd) { padding-left: 0; border-right: 1px solid rgba(232, 208, 160, .26); }
+.medical-network__criterion:nth-child(even) { padding-right: 0; }
+.medical-network__criterion::before {
+  content: counter(medical-criterion, decimal-leading-zero);
+  color: var(--champagne);
+  font-size: 12px;
+  letter-spacing: .16em;
 }
 
 .medical-network__criterion dt {
-  font: 400 clamp(22px, 2.15vw, 31px)/1.1 "Gilda Display", Georgia, serif;
+  font: 400 clamp(28px, 2.65vw, 39px)/1.12 "Gilda Display", Georgia, serif;
   letter-spacing: -.025em;
-  text-wrap: balance;
+  min-height: 2.24em;
+  overflow-wrap: break-word;
 }
 
 .medical-network__criterion dd {
   margin: 0;
   color: #e9dbcf;
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 16px;
+  line-height: 1.65;
   text-wrap: pretty;
 }
 
@@ -736,7 +752,9 @@ html[lang="fr"] .care-process__step:first-child h3 {
 
 @media (max-width: 520px) {
   .medical-network { padding-inline: 20px; }
-  .medical-network__criterion { grid-template-columns: minmax(0, 1fr); gap: 7px; padding-block: 18px; }
+  .medical-network__criteria { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+  .medical-network__criterion:nth-child(n) { grid-template-rows: auto auto auto; gap: 10px; padding: 24px 0; border-right: 0; }
+  .medical-network__criterion dt { min-height: 0; }
 }
 
 .specialties { background: #f8f4ed; color: var(--chocolate); }
