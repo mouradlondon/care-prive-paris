@@ -51,3 +51,26 @@
 @media(max-width:760px){.individuals-page .concierge-hero h1,html[lang="en"] .individuals-page .concierge-hero h1,html[lang="es"] .individuals-page .concierge-hero h1{font-size:clamp(39px,8.5vw,60px);}.individual-audience__row{grid-template-columns:1fr;}.individual-audience__row--reverse .individual-audience__photo{order:0;}.individual-membership__steps{grid-template-columns:1fr;}.individual-challenge{min-height:250px;gap:30px;}}
 @media(max-width:520px){.individual-challenge-grid{grid-template-columns:1fr;}.individual-service{min-height:255px;}.individuals-page .individual-audience__photo img{height:330px;}}
 @media(prefers-reduced-motion:reduce){.individual-service{position:static;transform:none;}}
+
+/* Immersive audience section: photographic backdrop and staggered glass cards */
+.individuals-page .individual-audience--immersive { display:block; position:relative; isolation:isolate; overflow:clip; background:var(--chocolate); padding-block:clamp(90px,10vw,150px); }
+.individual-audience__backdrop { position:absolute; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
+.individual-audience__backdrop::before { content:""; position:sticky; top:0; display:block; height:100vh; height:100svh; background-image:linear-gradient(90deg,rgba(32,17,12,.72),rgba(32,17,12,.42)),url("https://images.pexels.com/photos/4259140/pexels-photo-4259140.jpeg?auto=compress&cs=tinysrgb&w=2200"); background-size:cover; background-position:center; }
+.individual-audience__inner { max-width:1400px; margin:auto; position:relative; }
+.individual-audience__heading { max-width:780px; margin-bottom:clamp(48px,7vw,105px); }
+.individual-audience__heading h2 { text-wrap:balance; }
+.individual-audience__cards { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(18px,2vw,30px); }
+.individual-audience__glass { grid-column:span 4; min-height:320px; display:flex; flex-direction:column; align-items:flex-start; padding:clamp(24px,3vw,40px); border:1px solid rgba(255,248,236,.31); border-radius:14px; background:rgba(48,31,23,.58); backdrop-filter:blur(19px); -webkit-backdrop-filter:blur(19px); box-shadow:0 15px 60px rgba(22,10,4,.12); transform:translate3d(var(--audience-x,0px),var(--audience-y,0px),0); }
+.individual-audience__glass:nth-child(1){grid-column:1 / span 4;}
+.individual-audience__glass:nth-child(2){grid-column:5 / span 4;}
+.individual-audience__glass:nth-child(3){grid-column:5 / span 4;}
+.individual-audience__glass:nth-child(4){grid-column:9 / span 4;}
+.individual-audience__glass-icon { display:grid; place-items:center; width:55px; height:55px; border-radius:9px; background:#f8f4ed; color:var(--chocolate); margin-bottom:30px; }
+.individual-audience__glass-icon svg { width:28px; height:28px; }
+.individuals-page .individual-audience__glass h3 { color:#fff8ef; font-size:clamp(29px,3vw,43px); margin:0 0 30px; text-wrap:balance; }
+.individual-audience__glass p { color:#fff8ef; font-size:16px; margin:auto 0 0; line-height:1.6; }
+.individual-audience__action { margin-top:clamp(38px,5vw,70px); }
+.individual-audience--immersive .care-services__cta { background:#f8f4ed; color:var(--chocolate); border-color:#f8f4ed; }
+@media(max-width:1000px){.individual-audience__cards{grid-template-columns:repeat(2,minmax(0,1fr));}.individual-audience__glass:nth-child(n){grid-column:auto;min-height:280px;}}
+@media(max-width:620px){.individual-audience__cards{grid-template-columns:1fr;}.individual-audience__glass:nth-child(n){min-height:240px;}.individual-audience__backdrop::before{background-position:58% center;}.individual-audience__heading{margin-bottom:35px;}}
+@media(prefers-reduced-motion:reduce){.individual-audience__glass{transform:none;}}
