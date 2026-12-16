@@ -45,12 +45,28 @@
 .about-values__list .care-services__cta{margin-top:25px}
 @media(max-width:900px){.about-page .concierge-hero__photo{max-width:440px}.about-page .about-founders__portrait{max-width:440px;justify-self:start}.about-values{gap:28px}}
 
-/* Actual Care Privé shooting assets. */
-.about-page .about-story{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,75px);align-items:center}
-.about-story>.eyebrow{grid-column:1;margin-bottom:0;align-self:end}
-.about-story__layout{grid-column:1;display:block;align-self:start}
-.about-story__layout h2{margin-bottom:22px}
-.about-story__photo{grid-column:2;grid-row:1/span 2;margin:0;max-width:350px;width:100%;justify-self:center}
-.about-story__photo picture,.about-story__photo img{display:block;width:100%;height:auto;border-radius:12px}
-.about-page .about-vision__image{background-image:linear-gradient(90deg,rgba(35,19,13,.88),rgba(35,19,13,.65) 42%,rgba(35,19,13,.12) 100%),url("/assets/Session%20de%20travail%20en%20Paysage.png");background-position:center 48%}
-@media(max-width:900px){.about-page .about-story{grid-template-columns:1fr;gap:20px}.about-story__photo{grid-column:1;grid-row:auto;justify-self:start;max-width:380px}}
+
+/* About: continuous editorial narrative and distinct photography. */
+.about-page .about-story{background:transparent;display:block;padding-block:clamp(38px,5vw,78px) clamp(56px,7vw,105px)}
+.about-page .about-story__layout{display:block;max-width:1050px;margin-inline:auto;text-align:center}
+.about-page .about-story__layout h2{font-size:clamp(38px,5.1vw,76px);line-height:1.12;letter-spacing:-.035em;text-wrap:balance;margin:0 auto 28px;max-width:1000px}
+.about-page .about-story__layout .concierge-lead{font-size:clamp(18px,1.65vw,24px);line-height:1.65;max-width:790px;margin:0 auto;text-wrap:pretty}
+.about-page .about-vision{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(32px,6vw,88px);min-height:0;background:#321a12;padding-block:clamp(48px,6vw,90px)}
+.about-vision__photo{overflow:hidden;border-radius:12px;min-width:0}
+.about-vision__photo picture,.about-vision__photo img{display:block;width:100%;height:auto}
+.about-page .about-vision__copy{max-width:560px;min-width:0}
+.about-page .about-vision h2{font-size:clamp(38px,4.1vw,62px);margin:0}
+.about-page .about-vision .eyebrow{color:var(--champagne)}
+.about-page .about-values{display:block;padding-block:clamp(55px,7vw,100px)}
+.about-values__heading{margin:0 0 clamp(28px,4vw,52px)}
+.about-page .about-values__heading h2{margin:0;max-width:1000px}
+.about-page .about-values__heading .h2-line{display:inline}
+.about-page .about-values__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #cdbdaa;border-bottom:1px solid #cdbdaa}
+.about-page .about-values__list article{display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3vw,40px);border-bottom:0;border-right:1px solid #cdbdaa}
+.about-page .about-values__list article:first-child{padding-left:0}
+.about-page .about-values__list article:last-child{border-right:0;padding-right:0}
+.about-page .about-values__list h3{font-size:clamp(26px,2.5vw,36px);text-wrap:balance}
+.about-values__action{display:flex;justify-content:flex-start;margin-top:clamp(28px,3.5vw,45px)}
+.about-page .about-values__action .care-services__cta{margin:0}
+@media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;gap:32px}.about-page .about-vision__copy{max-width:680px}.about-page .about-values__list{grid-template-columns:1fr}.about-page .about-values__list article:nth-child(n){display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding:24px 0;border-right:0;border-bottom:1px solid #cdbdaa}.about-page .about-values__list article:last-child{border-bottom:0}}
+@media(max-width:760px){.about-page .about-story__layout{text-align:left}.about-page .about-story__layout h2{margin-bottom:20px}.about-page .about-story__layout .concierge-lead{font-size:18px}.about-page .about-vision{padding-inline:24px}}
