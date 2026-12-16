@@ -149,3 +149,13 @@ html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-siz
  .home-page .home-footer-signature .site-footer__credit{display:block;margin-top:6px}
  .home-page .home-footer-credit-separator{display:none}
 }
+
+/* Home accompaniment: reuse the approved Particuliers native mobile stack. */
+@media(max-width:849px){
+.home-page .care-service__number{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.home-page .care-services__stack{gap:14px}
+}
+@media(max-width:849px) and (min-height:520px) and (prefers-reduced-motion:no-preference){
+.home-page .care-services__stack.is-mobile-stack{padding-bottom:24px}
+.home-page .care-services__stack.is-mobile-stack .care-service{position:sticky;top:calc(var(--header-scroll-offset,92px) + 8px + var(--home-stack-index,0)*12px);transform:scale(var(--home-stack-scale,1));transform-origin:50% 0;z-index:calc(var(--home-stack-index,0) + 1)}
+}

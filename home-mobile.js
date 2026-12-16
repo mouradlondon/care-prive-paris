@@ -41,3 +41,29 @@
  }
  labels();new MutationObserver(labels).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
+
+/* Native scroll stack on the homepage only, with a short-screen fallback. */
+(()=>{
+ const stack=document.querySelector(".home-page .care-services__stack");if(!stack)return;
+ const cards=[...stack.querySelectorAll(".care-service")];
+ const media=matchMedia("(max-width:849px) and (min-height:520px) and (prefers-reduced-motion:no-preference)");
+ let frame=0;
+ function draw(){
+  frame=0;
+  const offset=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-scroll-offset"))||92;
+  const enabled=media.matches&&cards.every((card,i)=>card.offsetHeight+offset+8+i*12+24<innerHeight);
+  stack.classList.toggle("is-mobile-stack",enabled);
+  cards.forEach((card,i)=>{
+   if(!enabled){card.style.removeProperty("--home-stack-index");card.style.removeProperty("--home-stack-scale");return}
+   card.style.setProperty("--home-stack-index",i);
+   const next=cards[i+1],top=offset+8+(i+1)*12;
+   const p=next?Math.max(0,Math.min(1,(top+160-next.getBoundingClientRect().top)/160)):0;
+   card.style.setProperty("--home-stack-scale",(1-p*.035).toFixed(4));
+  });
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
+ addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});
+ media.addEventListener("change",schedule);
+ new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:["lang","style"]});
+ document.fonts?.ready.then(schedule);schedule();
+})();
