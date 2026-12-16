@@ -1,0 +1,53 @@
+
+.individuals-page .concierge-hero h1 { font-size: clamp(43px,4.65vw,72px); }
+.individuals-page .concierge-hero__copy { min-width:0; }
+.individual-heading { max-width: 900px; margin: 0 auto clamp(35px,5vw,70px); text-align:center; }
+.individual-heading .eyebrow { justify-content:center; }
+.individual-heading .concierge-lead { margin-inline:auto; }
+.individual-challenges { background:#eae4d9; position:relative; isolation:isolate; overflow:hidden; }
+.individual-challenges::before,.individual-challenges::after,.individual-membership::before,.individual-membership::after { content:""; position:absolute; z-index:-1; pointer-events:none; border:1px solid rgba(143,109,76,.22); border-radius:48% 48% 0 0 / 58% 58% 0 0; width:75%; height:110%; left:12%; top:15%; }
+.individual-challenges::after,.individual-membership::after { width:69%; left:15%; top:20%; }
+.individual-challenge-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+.individual-challenge { display:flex; flex-direction:column; justify-content:space-between; gap:58px; min-height:310px; background:#faf7f1; padding:clamp(20px,2.4vw,34px); border-radius:12px; }
+.individual-number { color:var(--heading-accent); font:400 43px/1 "Gilda Display",Georgia,serif; }
+.individuals-page .individual-challenge h3 { font-size:clamp(24px,2.3vw,34px); text-wrap:balance; }
+.individual-challenge p,.individual-service p { font-size:16px; margin:0; }
+.individual-services { background:#f6f3ed; }
+.individual-services__layout { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(35px,7vw,100px); align-items:start; }
+.individual-services__intro { position:sticky; top:90px; }
+.individual-services__intro .care-services__cta { margin-top:32px; }
+.individual-service-stack { display:grid; gap:22px; min-width:0; }
+.individual-service { display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:300px; padding:clamp(28px,4vw,56px); background:#eae4d9; border:1px solid #d8c8b7; border-radius:14px; transform-origin:50% 0; }
+.individual-service:nth-child(even) { background:#f1e8db; }
+.individual-service__top { display:flex; justify-content:space-between; align-items:center; border-bottom:1px dashed #c9b9a8; padding-bottom:24px; }
+.individual-service__mark { font-size:24px; color:var(--heading-accent); }
+.individuals-page .individual-service h3 { font-size:clamp(30px,3.3vw,48px); }
+@media (min-width:1000px) and (min-height:650px) and (prefers-reduced-motion:no-preference) {
+ .individual-service { position:sticky; top:calc(85px + var(--card-index)*22px); transform:scale(var(--stack-scale,1)); }
+ .individual-service-stack { padding-bottom:65px; }
+}
+.individual-audience { background:var(--chocolate); color:var(--white); display:grid; gap:clamp(65px,10vw,145px); }
+.individual-audience__row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; gap:clamp(30px,6vw,90px); }
+.individual-audience__row--reverse .individual-audience__photo { order:2; }
+.individual-audience__photo { border-radius:12px; overflow:hidden; }
+.individuals-page .individual-audience__photo img { display:block; width:100%; height:clamp(320px,41vw,570px); object-fit:cover; clip-path:none; border-radius:12px; scale:var(--concierge-photo-scale,1); }
+.individuals-page .individual-audience .eyebrow,.individuals-page .individual-audience .eyebrow::before,.individual-audience .h2-accent { color:var(--champagne); }
+.individual-audience .concierge-lead { color:#e9dbcf; }
+.individual-audience .care-services__cta { background:transparent; border:1px solid var(--champagne); color:var(--champagne); }
+.individual-audience .care-services__cta:hover { background:var(--champagne); color:var(--chocolate); }
+.individual-membership { background:radial-gradient(ellipse at 50% 0,#4b2d21,var(--chocolate) 70%); color:var(--white); position:relative; isolation:isolate; overflow:hidden; }
+.individual-membership::before,.individual-membership::after { border-color:rgba(232,208,160,.17); }
+.individual-membership__inner { text-align:center; max-width:1000px; margin:auto; }
+.individuals-page .individual-membership .eyebrow { justify-content:center; color:var(--champagne); }
+.individuals-page .individual-membership .eyebrow::before,.individual-membership .h2-accent { color:var(--champagne); }
+.individual-membership .concierge-lead { color:#e9dbcf; max-width:70ch; margin-inline:auto; }
+.individual-membership__steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin:48px 0; }
+.individual-membership__steps article { border-top:1px solid rgba(232,208,160,.35); padding:30px 16px; }
+.individual-membership__steps .individual-number { color:var(--champagne); }
+.individuals-page .individual-membership__steps h3 { margin:18px 0 0; font-size:clamp(24px,2.5vw,34px); }
+.individual-membership__actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.individual-membership__actions button:disabled { opacity:.65; cursor:default; }
+@media(max-width:1000px){.individual-challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.individual-services__layout{grid-template-columns:1fr;}.individual-services__intro{position:static;}.individual-audience__row{gap:32px;}}
+@media(max-width:760px){.individuals-page .concierge-hero h1,html[lang="en"] .individuals-page .concierge-hero h1,html[lang="es"] .individuals-page .concierge-hero h1{font-size:clamp(39px,8.5vw,60px);}.individual-audience__row{grid-template-columns:1fr;}.individual-audience__row--reverse .individual-audience__photo{order:0;}.individual-membership__steps{grid-template-columns:1fr;}.individual-challenge{min-height:250px;gap:30px;}}
+@media(max-width:520px){.individual-challenge-grid{grid-template-columns:1fr;}.individual-service{min-height:255px;}.individuals-page .individual-audience__photo img{height:330px;}}
+@media(prefers-reduced-motion:reduce){.individual-service{position:static;transform:none;}}
