@@ -96,3 +96,59 @@
  .concierge-hero__photo img { height: 360px; }
  .concierge-privacy img { height: 320px; }
 }
+
+/* Section labels and restrained editorial motion */
+.concierge-page .concierge-section .eyebrow,
+.concierge-page .concierge-hero__copy .eyebrow,
+.concierge-page .final-contact .eyebrow {
+  display: flex;
+  width: auto;
+  height: auto;
+  margin: 0 0 clamp(22px, 2.4vw, 34px);
+  line-height: 1.45;
+  font-size: 11px;
+  letter-spacing: .14em;
+  align-items: center;
+  gap: 10px;
+}
+.concierge-page .concierge-section .eyebrow::before,
+.concierge-page .concierge-hero__copy .eyebrow::before {
+  content: "✳";
+  color: var(--heading-accent);
+  font-size: 12px;
+  flex: none;
+}
+.concierge-page .concierge-privacy .eyebrow::before { color: var(--champagne); }
+.concierge-page .concierge-section .eyebrow > span {
+  display: inline;
+  width: auto;
+  height: auto;
+  background: transparent;
+}
+.concierge-page .concierge-section h2 { line-height: 1.12; }
+.concierge-page [data-concierge-photo] img {
+  clip-path: inset(0 round 150px 150px 10px 10px);
+  scale: var(--concierge-photo-scale, 1);
+  transform-origin: center;
+}
+.concierge-page [data-concierge-photo] { overflow: clip; overflow-clip-margin: 20px; }
+.concierge-page .concierge-step.reveal { transition-duration: 900ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(2) { transition-delay: 120ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(3) { transition-delay: 180ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(4) { transition-delay: 240ms; }
+@media (prefers-reduced-motion: no-preference) {
+ .concierge-page .concierge-section::before,
+ .concierge-page .concierge-section::after { translate: 0 var(--concierge-ornament-shift, 0px); }
+ .concierge-page [data-concierge-photo].reveal img { transition: clip-path 1100ms cubic-bezier(.22,1,.36,1); }
+ .concierge-page [data-concierge-photo].reveal:not(.is-visible) img { clip-path: inset(8% 0 8% 0 round 150px 150px 10px 10px); }
+}
+@media (max-width: 760px) {
+ .concierge-page .concierge-section .eyebrow,
+ .concierge-page .concierge-hero__copy .eyebrow,
+ .concierge-page .final-contact .eyebrow { margin-bottom: 22px; }
+ .concierge-page [data-concierge-photo] img { clip-path: inset(0 round 100px 100px 10px 10px); }
+}
+@media (prefers-reduced-motion: reduce) {
+ .concierge-page [data-concierge-photo] img { scale: 1; transition: none; }
+ .concierge-page .concierge-step.reveal { transition: none; }
+}
