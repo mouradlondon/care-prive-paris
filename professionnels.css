@@ -105,3 +105,32 @@
 }
 @media(max-width:460px){.pro-sport__track{grid-template-columns:1fr}.pro-sport__card{gap:25px;min-height:160px}}
 @media(prefers-reduced-motion:reduce){.pro-sport__card,.pro-hotel__tile{transform:none}}
+
+/* Final editorial balance */
+.pro-sport { padding-bottom:clamp(40px,5vw,76px); }
+.pro-sport__orbit { margin-top:clamp(24px,3vw,44px); }
+@media(min-width:1101px) and (min-height:660px) and (prefers-reduced-motion:no-preference){
+ .pro-sport__orbit.is-orbit-ready { height:calc(50svh + 700px); }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__sticky { height:clamp(365px,49svh,510px); align-items:flex-start; padding-top:14px; }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__track { height:100%; }
+}
+.pro-hotel__tiles { grid-template-columns:repeat(6,minmax(0,1fr)); padding-inline:clamp(30px,6vw,90px); gap:clamp(20px,3vw,44px); }
+.pro-hotel__tile:nth-child(n){grid-column:span 2; min-width:0; padding:clamp(18px,2.2vw,30px);}
+.pro-hotel__tile:nth-child(4){grid-column:2 / span 2;}
+.pro-hotel__tile:nth-child(5){grid-column:4 / span 2;}
+.professionals-page .pro-hotel__tile h3 { font-size:clamp(24px,2.35vw,36px); overflow-wrap:break-word; text-wrap:balance; }
+.pro-partner--editorial { display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:clamp(36px,6vw,90px); align-items:center; background:#e4d9ca; }
+.pro-partner--editorial .pro-partner__heading { text-align:left; margin:0; }
+.pro-partner--editorial .pro-partner__heading .eyebrow { justify-content:flex-start; }
+.pro-partner--editorial .concierge-lead { margin-inline:0; }
+.pro-partner__list { list-style:none; padding:0; margin:30px 0; display:grid; gap:20px; }
+.pro-partner__list li { display:grid; grid-template-columns:28px minmax(0,1fr); align-items:start; gap:16px; padding-bottom:19px; border-bottom:1px solid #cdbdaa; }
+.pro-partner__check { color:#94765b; display:grid; place-items:center; width:26px; height:26px; border:1px solid #bba58d; border-radius:50%; }
+.pro-partner__check svg { width:17px; height:17px; }
+.professionals-page .pro-partner__list h3 { font-size:clamp(25px,2.3vw,34px); margin:0 0 7px; text-wrap:balance; }
+.pro-partner__list p { margin:0; font-size:15px; line-height:1.6; }
+.pro-partner--editorial .pro-partner__actions { justify-content:flex-start; margin-top:30px; }
+.professionals-page .pro-partner__photo { align-self:stretch; overflow:hidden; border-radius:12px; }
+.professionals-page .pro-partner__photo img { display:block; width:100%; height:100%; min-height:580px; object-fit:cover; border-radius:12px; clip-path:none; }
+@media(max-width:1000px){.pro-hotel__tiles{grid-template-columns:repeat(2,minmax(0,1fr));padding-inline:24px;}.pro-hotel__tile:nth-child(n){grid-column:auto;}.pro-partner--editorial{grid-template-columns:1fr;}.professionals-page .pro-partner__photo img{min-height:0;height:clamp(360px,65vw,600px);}}
+@media(max-width:620px){.pro-hotel__tiles{grid-template-columns:1fr;padding:0;}.pro-partner__list{gap:16px;}}
