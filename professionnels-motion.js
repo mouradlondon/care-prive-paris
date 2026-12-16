@@ -9,7 +9,7 @@ function progress(el){const r=el.getBoundingClientRect();return clamp((innerHeig
 function draw(){frame=0;if(!mq.matches){cards.forEach(e=>e.style.removeProperty("--pro-sport-y"));lines.forEach(e=>{e.style.removeProperty("--pro-line-x");e.style.removeProperty("--pro-line-opacity")});tiles.forEach(e=>e.style.removeProperty("--pro-tile-x"));sport?.style.removeProperty("--pro-sport-scale");hotel?.style.removeProperty("--pro-hotel-scale");timeline?.style.removeProperty("--pro-progress");return;}
 if(sport){const p=progress(sport);sport.style.setProperty("--pro-sport-scale",(1.09-.09*p).toFixed(4));cards.forEach((e,i)=>e.style.setProperty("--pro-sport-y",((1-p)*Math.sin(i*Math.PI/4)*-48).toFixed(2)+"px"));}
 lines.forEach((e,i)=>{const p=clamp((innerHeight-e.getBoundingClientRect().top)/(innerHeight*.4));e.style.setProperty("--pro-line-x",((1-p)*35*(i%2?1:-1)).toFixed(2)+"px");e.style.setProperty("--pro-line-opacity",(.25+.75*p).toFixed(3));});
-if(hotel){hotel.style.setProperty("--pro-hotel-scale",(1.07-.07*progress(hotel)).toFixed(4));tiles.forEach((e,i)=>{const r=e.getBoundingClientRect();const p=clamp((r.top+r.height/2-innerHeight*.5)/(innerHeight*.75),-1,1);e.style.setProperty("--pro-tile-x",(p*(i<3?-1:1)*Math.min(125,Math.max(55,(innerWidth-850)*.19))).toFixed(2)+"px")});}
+if(hotel){hotel.style.setProperty("--pro-hotel-scale",(1.07-.07*progress(hotel)).toFixed(4));tiles.forEach((e,i)=>{const r=e.getBoundingClientRect();const p=clamp((r.top+r.height/2-innerHeight*.5)/(innerHeight*.75),-1,1);e.style.setProperty("--pro-tile-x",(p*(i<3?-1:1)*Math.min(72,Math.max(0,(innerWidth-1000)*.12))).toFixed(2)+"px")});}
 if(timeline){const r=timeline.getBoundingClientRect();timeline.style.setProperty("--pro-progress",clamp((innerHeight-r.top)/(innerHeight*.55)).toFixed(3));}
 }
 function tick(){if(!frame)frame=requestAnimationFrame(draw)}
@@ -28,7 +28,7 @@ addEventListener("scroll",tick,{passive:true});addEventListener("resize",tick);m
   const active=p*(cards.length-1),w=track.clientWidth;
   const spacing=Math.min(w*.31,370);
   cards.forEach((card,i)=>{
-   const d=i-active,x=d*spacing,y=Math.min(150,d*d*27);
+   const d=i-active,x=d*spacing,y=Math.min(78,d*d*16);
    card.style.setProperty("--orbit-x",x.toFixed(2)+"px");
    card.style.setProperty("--orbit-y",y.toFixed(2)+"px");
    card.style.setProperty("--orbit-r",Math.max(-13,Math.min(13,d*6)).toFixed(2)+"deg");
