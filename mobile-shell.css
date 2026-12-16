@@ -45,3 +45,21 @@ body:not(.home-page) .home-footer-credit-separator{display:none}
 }
 @media(max-width:360px){body:not(.home-page) .site-footer__nav{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.home-menu-dialog[open]{animation:none}}
+
+/* Shared mobile drawer: fixed page, dynamic viewport, always-visible language controls. */
+@media(max-width:849px){
+html.mobile-drawer-locked{overflow:hidden!important;overscroll-behavior:none;scroll-behavior:auto!important}
+html.mobile-drawer-locked body{position:fixed!important;top:var(--drawer-lock-y,0px);left:0;right:0;width:100%;overflow:hidden!important;overscroll-behavior:none}
+.home-menu-dialog[open]{height:100vh;height:100dvh;max-height:100dvh;overflow:hidden;overscroll-behavior:none}
+.home-drawer-inner{box-sizing:border-box;height:100%;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:14px;padding:max(16px,env(safe-area-inset-top)) 20px max(16px,env(safe-area-inset-bottom));overflow:hidden}
+.home-drawer-top{min-height:44px}
+.home-drawer-nav{min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+.home-drawer-nav a{min-height:48px;padding:10px 0;font-size:clamp(21px,5.8vw,25px)}
+.home-drawer-inner .header-contact{min-height:48px}
+.home-drawer-inner .language-switch{margin:0;align-self:start;justify-self:start;flex-shrink:0}
+.home-drawer-inner .language-switch a{height:44px;min-width:44px}
+}
+@media(max-width:849px) and (max-height:600px){
+.home-drawer-inner{gap:8px;padding-block:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-bottom))}
+.home-drawer-nav a{min-height:42px;font-size:21px;padding:8px 0}
+}
