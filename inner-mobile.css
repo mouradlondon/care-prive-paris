@@ -236,3 +236,15 @@ body.professionals-page:not(.concierge-detail-page) .pro-partner__heading .conci
 .professionals-page .pro-hotel__tile:nth-child(n){grid-template-columns:32px minmax(0,1fr);gap:10px;padding-inline:12px}
 .professionals-page .pro-hotel__tile h3{font-size:18px}
 }
+
+/* À propos — mobile review: editorial rhythm and consistent value headings. */
+@media(max-width:849px){
+body.mobile-shell-ready.about-page:not(.concierge-detail-page) main>.concierge-hero:first-child{padding-bottom:16px}
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-top:4px}
+body.about-page:not(.concierge-detail-page) .about-story__layout h2{margin-bottom:16px}
+body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{margin:24px 0 24px}
+.about-page .about-vision__copy .care-services__cta{margin-top:0}
+.about-page .about-values__list article:nth-child(n){grid-template-columns:20px minmax(0,1fr);gap:10px;padding:16px 14px}
+.about-page .about-values__list h3{font-size:clamp(18px,5.1vw,22px);letter-spacing:-.025em;line-height:1.2;margin:0 0 9px;text-wrap:pretty}
+.about-page .about-values__list p{margin:0;line-height:1.55}
+}
