@@ -18,7 +18,7 @@
 .spec-chapter__header { display:grid; grid-template-columns:58px minmax(0,1fr); align-items:start; gap:clamp(16px,2.5vw,32px); padding-top:7px; transform:translateY(var(--spec-title-y,0px)); }
 .spec-chapter__icon { color:#94765b; display:grid; place-items:center; width:58px; height:58px; border:1px solid #bca68d; border-radius:50%; }
 .spec-chapter__icon svg { width:29px; height:29px; }
-.specialty-page .spec-chapter h3 { margin:0 0 16px; font-size:clamp(29px,3.5vw,52px); line-height:1.12; text-wrap:balance; }
+.specialty-page .spec-chapter h3 { margin:0 0 16px; font-size:clamp(26px,2.65vw,38px); line-height:1.16; text-wrap:balance; }
 .spec-chapter__header p { font-size:16px; margin:0; max-width:44ch; color:#594439; }
 .spec-chapter__list { list-style:none; padding:0; margin:0; min-width:0; }
 .spec-chapter__list li { display:grid; grid-template-columns:18px minmax(0,1fr); gap:15px; align-items:center; min-height:54px; padding:12px 0; border-bottom:1px solid #d4c7b7; font:400 clamp(22px,2.25vw,32px)/1.25 "Gilda Display",Georgia,serif; transform:translateX(var(--spec-row-x,0px)); opacity:var(--spec-row-opacity,1); overflow-wrap:break-word; }
@@ -26,7 +26,7 @@
 .spec-chapter__list li:last-child { border-bottom:0; }
 .spec-chapter__row-mark { font:400 14px Lato,sans-serif; color:#a58a6f; }
 @media(max-width:900px) { .spec-chapter { gap:25px; grid-template-columns:minmax(0,.95fr) minmax(0,1fr); } .spec-chapter__header{grid-template-columns:42px minmax(0,1fr);gap:12px;} .spec-chapter__icon{width:42px;height:42px;} .spec-chapter__icon svg{width:23px;height:23px;} }
-@media(max-width:650px) { .spec-chapter { grid-template-columns:1fr; gap:18px; padding:30px 0; } .spec-chapter__list { padding-left:0; } .specialty-page .spec-chapter h3{font-size:30px;} .spec-chapter__list li{font-size:23px;min-height:48px;} }
+@media(max-width:650px) { .spec-chapter { grid-template-columns:1fr; gap:18px; padding:30px 0; } .spec-chapter__list { padding-left:0; } .specialty-page .spec-chapter h3{font-size:26px;} .spec-chapter__list li{font-size:23px;min-height:48px;} }
 @media(prefers-reduced-motion:reduce) { .spec-chapter__header,.spec-chapter__list li { transform:none; opacity:1; } }
 .spec-role{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,7vw,100px);align-items:center;background:#f6f3ed}
 .specialty-page .spec-role__photo{position:relative;overflow:hidden;border-radius:120px 120px 12px 12px;aspect-ratio:4/5}
