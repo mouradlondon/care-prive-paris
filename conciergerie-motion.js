@@ -30,3 +30,35 @@
   preference.addEventListener("change", requestDraw);
   requestDraw();
 })();
+
+(() => {
+  const section = document.querySelector("[data-annual-scroll]");
+  const deck = section?.querySelector("[data-annual-deck]");
+  if (!deck) return;
+  const cards = [...deck.querySelectorAll(".concierge-step")];
+  const media = matchMedia("(min-width: 1100px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)");
+  let frame = 0;
+  const clamp = n => Math.max(0,Math.min(1,n));
+  function draw() {
+    frame = 0;
+    const enabled = media.matches;
+    section.classList.toggle("is-deck-ready", enabled);
+    if (!enabled) return;
+    const bounds = section.getBoundingClientRect();
+    const travel = Math.max(1, section.offsetHeight - innerHeight);
+    const p = clamp(-bounds.top / (travel * .78));
+    const ease = p*p*(3-2*p);
+    const box = deck.getBoundingClientRect();
+    cards.forEach((card,i) => {
+      const offset = card.offsetLeft + card.offsetWidth/2 - deck.clientWidth/2;
+      card.style.setProperty("--deck-x", (-offset*(1-ease)+(i-1.5)*13*(1-ease)).toFixed(2)+"px");
+      card.style.setProperty("--deck-y", (Math.abs(i-1.5)*12*(1-ease)).toFixed(2)+"px");
+      card.style.setProperty("--deck-r", ((i-1.5)*7*(1-ease)).toFixed(2)+"deg");
+    });
+  }
+  function requestDraw(){if(!frame)frame=requestAnimationFrame(draw);}
+  addEventListener("scroll",requestDraw,{passive:true});
+  addEventListener("resize",requestDraw);
+  media.addEventListener("change",requestDraw);
+  requestDraw();
+})();
