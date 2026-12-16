@@ -4,6 +4,10 @@
  const rail=directory.querySelector(".spec-directory__rail"),other=document.querySelector("[data-spec-other]"),photo=document.querySelector(".spec-role__photo");
  const mq=matchMedia("(min-width:901px) and (prefers-reduced-motion:no-preference)");
  const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n));let frame=0;
+ const stackMq=matchMedia("(min-width:901px) and (min-height:650px) and (prefers-reduced-motion:no-preference)");
+ function sizeStack(){chapters.forEach((e,i)=>{e.style.setProperty("--spec-stack-z",String(i+1));e.style.setProperty("--spec-stack-top",Math.min(55+i*9,innerHeight-e.offsetHeight-24)+"px");});}
+ if("ResizeObserver" in window){const ro=new ResizeObserver(()=>{sizeStack();tick()});chapters.forEach(e=>ro.observe(e));}
+ addEventListener("resize",sizeStack);stackMq.addEventListener("change",sizeStack);sizeStack();
  function draw(){frame=0;const h=innerHeight||1;const rect=directory.getBoundingClientRect();const p=clamp((h*.4-rect.top)/Math.max(1,rect.height-h*.4));let active=0;
  chapters.forEach((e,i)=>{if(e.getBoundingClientRect().top<h*.45)active=i});
  links.forEach((a,i)=>{if(i===active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")});
