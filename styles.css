@@ -1339,3 +1339,9 @@ html[lang="es"] h1 { font-size: clamp(51px, 5.55vw, 80px); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* Persistent shared navigation: moved outside hero stacking contexts by script.js. */
+body > .site-header.site-header--fixed{position:fixed;z-index:1000;top:var(--header-top,20px);left:50%;transform:translateX(-50%);margin:0;justify-self:auto}
+.site-header-placeholder{visibility:hidden;pointer-events:none;flex-shrink:0}
+html{scroll-padding-top:var(--header-scroll-offset,130px)}
+@media(max-width:760px){body > .site-header.site-header--fixed{width:calc(100% - 24px)}}
