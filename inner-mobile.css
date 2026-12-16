@@ -256,3 +256,20 @@ body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{
 @media(max-width:360px){
 .application-page .app-feature-grid h3{font-size:16px;line-height:1.25}
 }
+
+/* Réseau médical — final mobile review. */
+@media(max-width:849px){
+body.network-page:not(.concierge-detail-page) main>:is(.network-selection,.network-language,.network-role){padding-block:52px}
+.network-page .network-selection,.network-page .network-role{gap:28px}
+.network-page .network-step{grid-template-columns:max-content minmax(0,1fr);gap:14px;padding:18px 16px}
+.network-page .network-step__number{font-size:28px;line-height:1;white-space:nowrap;overflow-wrap:normal;word-break:normal;min-width:32px;font-variant-numeric:lining-nums}
+.network-page .network-step h3{font-size:clamp(19px,5.2vw,23px);line-height:1.2;text-wrap:balance;overflow-wrap:normal;margin:0 0 9px}
+body.network-page:not(.concierge-detail-page) main :is(.network-selection__intro,.network-language__inner,.network-role__copy) h2{text-wrap:balance}
+body.network-page:not(.concierge-detail-page) main :is(.network-selection__intro,.network-language__inner,.network-role__copy) .concierge-lead{margin:24px 0}
+.network-page :is(.network-selection__intro,.network-language__inner,.network-role__copy) .care-services__cta{margin-top:0}
+.network-page .network-language__words{margin:24px 0}
+.network-page .network-language__code{white-space:nowrap;overflow-wrap:normal}
+.network-page .network-role__note{gap:10px;margin:24px 0;padding:16px 0;line-height:1.5}
+.network-page .network-role__note span{text-wrap:balance;overflow-wrap:normal}
+html[lang="fr"] .network-page .network-role__note span{font-size:clamp(12px,3.6vw,14px)}
+}
