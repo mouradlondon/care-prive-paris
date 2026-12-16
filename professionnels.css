@@ -60,3 +60,48 @@
 @media(max-width:760px){.professionals-page .concierge-hero h1,html[lang="en"] .professionals-page .concierge-hero h1,html[lang="es"] .professionals-page .concierge-hero h1{font-size:clamp(37px,8.2vw,58px)}.pro-sport__stage{min-height:0;padding:35px 24px}.pro-sport__track{grid-template-columns:repeat(2,minmax(0,1fr))}.pro-sport__card{min-height:190px;gap:25px}.pro-partner__timeline{grid-template-columns:1fr;padding-top:0;padding-left:23px;gap:32px}.pro-partner__timeline::before,.pro-partner__timeline::after{width:1px;height:100%;transform: none}.pro-partner__dot{top:22px;left:-28px}.pro-partner__step{padding-top:12px}.pro-partner__step h3{margin-top:15px}.pro-hero-actions{gap:16px}}
 @media(max-width:460px){.pro-hotel__tiles{grid-template-columns:1fr}.pro-sport__track{grid-template-columns:1fr}.pro-sport__card{min-height:150px}.pro-index__links a{grid-template-columns:32px minmax(0,1fr) 25px}.pro-corp__line{grid-template-columns:42px minmax(0,1fr) 18px}.pro-hotel__tile{min-height:155px}}
 @media(prefers-reduced-motion:reduce){.pro-sport__card,.pro-corp__line,.pro-hotel__tile,.pro-sport__media,.pro-hotel__image{transform:none;opacity:1}}
+
+/* Professional page refinement */
+.professionals-page .concierge-hero h1 { font-size:clamp(40px,4.15vw,64px); text-wrap:balance; }
+.professionals-page .concierge-hero h1 > span { display:block; }
+.pro-index__links a { transition:background-color .3s,color .3s; }
+.pro-index__links a:hover { padding-inline:8px; background:#f6f0e6; }
+.pro-index__links a:focus-visible { outline:2px solid #94765b; outline-offset:3px; }
+.pro-sport__orbit { margin-top:clamp(50px,7vw,100px); position:relative; }
+.pro-sport__sticky { position:relative; }
+.pro-sport__arc { display:none; }
+.pro-sport__track { margin-top:0; }
+.pro-sport__card { min-width:0; transform:none; background:#fbf8f2; box-shadow:0 12px 34px rgba(66,43,28,.07); }
+@media(min-width:1101px) and (min-height:660px) and (prefers-reduced-motion:no-preference){
+ .pro-sport__orbit.is-orbit-ready { height:calc(75svh + 760px); }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__sticky { position:sticky; top:12svh; height:66svh; overflow:clip; display:flex; align-items:center; isolation:isolate; }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__arc { display:block; position:absolute; inset:5% 0 auto; height:42%; color:#c5ae94; pointer-events:none; z-index:-1; }
+ .pro-sport__arc svg { display:block; width:100%; height:100%; }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__track { position:relative; display:block; width:100%; height:310px; }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__card { position:absolute; left:50%; top:0; width:clamp(205px,23vw,330px); min-height:260px; transform:translate3d(calc(-50% + var(--orbit-x,0px)),var(--orbit-y,0px),0) rotate(var(--orbit-r,0deg)); opacity:var(--orbit-opacity,1); z-index:var(--orbit-z,1); }
+ .pro-sport__orbit.is-orbit-ready .pro-sport__card h3 { font-size:clamp(25px,2.4vw,36px); }
+}
+.pro-hotel__tiles { column-gap:clamp(24px,3.5vw,54px); padding-inline:clamp(20px,5vw,80px); }
+.pro-hotel__tile { transform:translate3d(var(--pro-tile-x,0px),0,0); }
+.pro-partner { background:#e4d9ca; }
+.pro-partner::before { inset:7% 9% -65%; border-color:rgba(143,109,76,.26); }
+.pro-partner::after { inset:11% 12% -65%; border-color:rgba(143,109,76,.20); }
+.pro-partner__timeline { gap:clamp(18px,3vw,44px); padding-top:38px; }
+.pro-partner__timeline::before,.pro-partner__timeline::after { left:16.66%; width:66.66%; top:0; }
+.pro-partner__timeline::after { height:2px; }
+.pro-partner__step { background:#f9f5ee; border:1px solid #d8c9b7; border-radius:14px; padding:clamp(26px,3vw,44px); display:grid; grid-template-rows:auto auto 1fr; gap:18px; min-height:300px; box-shadow:0 14px 40px rgba(66,43,28,.045); }
+.pro-partner__dot { top:-45px; left:calc(50% - 7px); width:14px;height:14px; background:#94765b; box-shadow:0 0 0 6px #e4d9ca,0 0 0 7px #bda58c; }
+.professionals-page .pro-partner__step h3 { margin:0; font-size:clamp(26px,2.65vw,38px); min-height:2.3em; text-wrap:balance; }
+.pro-partner__step p { line-height:1.65; }
+@media(max-width:1100px){ .pro-sport__track { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:850px){.pro-hotel__tiles{padding:0}.pro-partner__step{min-height:0}}
+@media(max-width:760px){
+ .professionals-page .concierge-hero h1,html[lang="en"] .professionals-page .concierge-hero h1,html[lang="es"] .professionals-page .concierge-hero h1{font-size:clamp(36px,7.8vw,56px)}
+ .pro-sport__track{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pro-partner__timeline{padding-top:0;padding-left:26px}
+ .pro-partner__timeline::before,.pro-partner__timeline::after{left:0;top:0;width:1px;height:100%;transform:none}
+ .pro-partner__dot{left:-34px;top:35px}
+ .professionals-page .pro-partner__step h3{min-height:0}
+}
+@media(max-width:460px){.pro-sport__track{grid-template-columns:1fr}.pro-sport__card{gap:25px;min-height:160px}}
+@media(prefers-reduced-motion:reduce){.pro-sport__card,.pro-hotel__tile{transform:none}}
