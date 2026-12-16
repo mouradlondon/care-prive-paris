@@ -1,0 +1,35 @@
+
+.network-page .concierge-hero h1{font-size:clamp(50px,5.7vw,85px);text-wrap:balance}
+.network-page .concierge-hero__copy{min-width:0}
+.network-selection{background:#eae4d9;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,8vw,120px);align-items:start}
+.network-selection__intro{position:sticky;top:75px}
+.network-selection__intro h2>span{display:block}
+.network-selection__intro .care-services__cta{margin-top:8px}
+.network-selection__steps{position:relative;list-style:none;padding:0;margin:0;min-width:0;border-top:1px solid #cdbdaa}
+.network-selection__steps::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:#d5c5b3}
+.network-selection__steps::after{content:"";position:absolute;left:0;top:0;width:2px;height:100%;background:#94765b;transform:scaleY(var(--network-progress,1));transform-origin:top;pointer-events:none}
+.network-step{display:grid;grid-template-columns:clamp(48px,5vw,76px) minmax(0,1fr);gap:clamp(16px,2vw,30px);padding:clamp(30px,4vw,55px) 0 clamp(30px,4vw,55px) clamp(20px,3vw,40px);border-bottom:1px solid #cdbdaa}
+.network-step__number{font:400 clamp(36px,4.5vw,64px)/1 "Gilda Display",Georgia,serif;color:#94765b;transform:translateY(var(--network-number-y,0px));opacity:var(--network-opacity,1)}
+.network-page .network-step h3{font-size:clamp(26px,2.6vw,38px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.network-step p{margin:0;font-size:16px;max-width:46ch}
+.network-step>div{transform:translateY(var(--network-step-y,0px));opacity:var(--network-opacity,1)}
+.network-language{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(590px,55vw,780px);display:flex;align-items:center;padding:clamp(70px,9vw,135px) max(5.5vw,calc((100vw - 1400px)/2));color:#fff8ef;background:#321a12}
+.network-language__image{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(35,19,13,.91) 0%,rgba(35,19,13,.73) 45%,rgba(35,19,13,.24) 100%),url("https://images.pexels.com/photos/5452268/pexels-photo-5452268.jpeg?auto=compress&cs=tinysrgb&w=2200") center 45%/cover;transform:scale(var(--network-image-scale,1.04))}
+.network-language__inner{width:100%;max-width:780px;position:relative}
+.network-page .network-language h2{font-size:clamp(42px,5.4vw,78px);line-height:1.1;color:#fff8ef}
+.network-language h2>span{display:block}
+.network-page .network-language .eyebrow,.network-page .network-language .eyebrow::before,.network-language .h2-accent{color:var(--champagne)}
+.network-language .concierge-lead{color:#f1e7db;max-width:62ch}
+.network-language__words{display:flex;gap:clamp(30px,6vw,88px);margin:36px 0;flex-wrap:wrap}
+.network-language__words>div{display:flex;align-items:center;gap:15px;border-top:1px solid rgba(255,248,236,.48);padding-top:17px;min-width:140px;font-size:16px}
+.network-language__code{font:400 clamp(34px,4vw,54px)/1 "Gilda Display",Georgia,serif;color:var(--champagne)}
+.network-language .care-services__cta{background:#f8f4ed;color:var(--chocolate)}
+.network-role{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(35px,7vw,100px);align-items:center;background:#f6f3ed}
+.network-page .network-role__photo{overflow:hidden;border-radius:12px;aspect-ratio:4/5;position:relative}
+.network-role__photo img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(var(--network-role-scale,1))}
+.network-role__note{display:flex;gap:15px;align-items:center;border-block:1px solid #d9cbb9;padding:20px 0;margin:26px 0 30px;font-size:15px;color:#594439}
+.network-role__note svg{width:26px;height:26px;flex-shrink:0;color:#94765b}
+.network-role__copy h2>span{display:block}
+@media(max-width:900px){.network-selection,.network-role{grid-template-columns:1fr;gap:36px}.network-selection__intro{position:static}.network-page .network-role__photo{aspect-ratio:5/4}.network-language__image{background-position:60% center}}
+@media(max-width:760px){.network-page .concierge-hero h1,html[lang="en"] .network-page .concierge-hero h1,html[lang="es"] .network-page .concierge-hero h1{font-size:clamp(42px,9vw,66px)}.network-step{grid-template-columns:45px minmax(0,1fr);padding-left:15px;gap:15px}.network-language{min-height:560px;padding-inline:20px}.network-language__image{background-image:linear-gradient(90deg,rgba(35,19,13,.87),rgba(35,19,13,.60)),url("https://images.pexels.com/photos/5452268/pexels-photo-5452268.jpeg?auto=compress&cs=tinysrgb&w=2200")}.network-language__words>div{min-width:110px}}
+@media(prefers-reduced-motion:reduce){.network-step__number,.network-step>div,.network-language__image,.network-role__photo img{transform:none;opacity:1}}
