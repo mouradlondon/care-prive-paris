@@ -22,3 +22,25 @@
 @media(max-width:900px){.about-story__layout,.about-founders__layout,.about-values{grid-template-columns:1fr;gap:30px}.about-page .about-founders__portrait{position:static;max-width:600px}.about-story__layout h2{margin-bottom:0}}
 @media(max-width:760px){.about-page .concierge-hero h1,html[lang="en"] .about-page .concierge-hero h1,html[lang="es"] .about-page .concierge-hero h1{font-size:clamp(40px,9vw,62px)}.about-vision{padding-inline:20px;min-height:520px}}
 @media(prefers-reduced-motion:reduce){.about-founder,.about-founders__portrait img,.about-vision__image{transform:none}}
+
+/* Refined editorial proportions, without cropping the founders' portrait. */
+.about-page .concierge-hero{padding-bottom:clamp(48px,5vw,82px)}
+.about-page .concierge-hero__photo{width:min(100%,480px);justify-self:center;margin:0;overflow:visible}
+.about-page .concierge-hero__photo img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;scale:1!important;clip-path:none!important;border-radius:14px}
+.about-page .concierge-hero__photo::before{border-radius:14px;inset:-10px -10px 10px 10px}
+.about-page .about-story,.about-page .about-founders,.about-page .about-values{padding-block:clamp(48px,5.5vw,86px)}
+.about-story__layout{align-items:center;gap:clamp(28px,5vw,75px)}
+.about-founders__heading{margin-bottom:clamp(25px,3vw,45px)}
+.about-founders__layout{gap:clamp(28px,5vw,75px);align-items:center}
+.about-page .about-founders__portrait{position:relative;top:auto;aspect-ratio:4/5;max-width:470px;width:100%;margin:0;justify-self:center}
+.about-founders__portrait img{object-fit:contain;transform:none}
+.about-founder{padding:20px 0 24px}
+.about-founder__number{font-size:26px;margin-bottom:9px}
+.about-page .about-founder h3{font-size:clamp(32px,3.4vw,48px)}
+.about-founder__role{margin-bottom:14px}
+.about-founder p:not(.about-founder__role){font-size:16px;line-height:1.65;margin-bottom:10px}
+.about-vision{min-height:clamp(440px,43vw,650px);padding-block:clamp(55px,7vw,95px)}
+.about-values{align-items:center;gap:clamp(28px,5vw,75px)}
+.about-values .care-services__cta{margin-top:26px}
+.about-values__list .care-services__cta{margin-top:25px}
+@media(max-width:900px){.about-page .concierge-hero__photo{max-width:440px}.about-page .about-founders__portrait{max-width:440px;justify-self:start}.about-values{gap:28px}}
