@@ -191,3 +191,42 @@
 @media (max-width: 1099px) { .concierge-annual .concierge-steps { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 850px) { .concierge-purpose__mosaic { grid-template-columns: 1fr; } .concierge-purpose__card { min-height: 260px; } .concierge-purpose__image { height: 380px; } }
 @media (max-width: 520px) { .concierge-annual .concierge-steps { grid-template-columns: 1fr; } .concierge-annual .concierge-step:nth-child(n) { min-height: 250px; gap: 28px; } .concierge-purpose__image { height: 320px; min-height: 320px; } .concierge-page .concierge-purpose__image img { min-height: 320px; } }
+
+/* Continuous champagne linework and balanced privacy title */
+.concierge-annual__stage { position: relative; isolation: isolate; }
+.concierge-annual__stage::before,
+.concierge-annual__stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 78%;
+  height: 88%;
+  top: 8%;
+  left: 11%;
+  border: 1px solid rgba(232,208,160,.16);
+  border-radius: 48% 48% 0 0 / 58% 58% 0 0;
+}
+.concierge-annual__stage::after {
+  width: 72%;
+  height: 82%;
+  top: 12%;
+  left: 14%;
+  border-color: rgba(232,208,160,.10);
+}
+.concierge-annual { background: radial-gradient(ellipse at 50% 12%,#4b2d21,var(--chocolate) 74%); }
+.concierge-privacy { background: radial-gradient(ellipse at 88% 70%,#402319,var(--chocolate) 68%); }
+.concierge-page .concierge-privacy__title {
+  font-size: clamp(34px,4.25vw,64px);
+  text-wrap: balance;
+}
+.concierge-privacy__title > span { display: block; }
+.concierge-page .concierge-privacy__title > .h2-accent { white-space: normal; text-wrap: balance; }
+@media (min-width: 1001px) {
+ .concierge-privacy { grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(30px,5vw,72px); }
+}
+@media (max-width: 760px) {
+ .concierge-annual__stage::before,.concierge-annual__stage::after { width: 92%; left: 4%; }
+ .concierge-annual__stage::after { width: 86%; left: 7%; }
+ .concierge-page .concierge-privacy__title { font-size: clamp(32px,7.8vw,54px); }
+}
