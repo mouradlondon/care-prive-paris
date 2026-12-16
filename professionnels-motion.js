@@ -25,7 +25,7 @@ addEventListener("scroll",tick,{passive:true});addEventListener("resize",tick);m
   raf=0;orbit.classList.toggle("is-orbit-ready",mq.matches);if(!mq.matches)return;
   const r=orbit.getBoundingClientRect(),sticky=orbit.querySelector(".pro-sport__sticky");
   const p=Math.max(0,Math.min(1,(innerHeight*.12-r.top)/Math.max(1,orbit.offsetHeight-sticky.offsetHeight)));
-  const active=p*(cards.length-1),w=track.clientWidth;
+  const active=1+p*(cards.length-3),w=track.clientWidth;
   const spacing=Math.min(w*.31,370);
   cards.forEach((card,i)=>{
    const d=i-active,x=d*spacing,y=Math.min(78,d*d*16);
