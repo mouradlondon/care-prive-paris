@@ -113,7 +113,7 @@
 }
 .concierge-page .concierge-section .eyebrow::before,
 .concierge-page .concierge-hero__copy .eyebrow::before {
-  content: "✳";
+  content:none;
   color: var(--heading-accent);
   font-size: 12px;
   flex: none;

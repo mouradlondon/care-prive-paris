@@ -4,14 +4,14 @@
  if(!header)return;
  const mq=window.matchMedia("(max-width:849px)");
  const toggle=document.createElement("button");
- toggle.type="button";toggle.className="home-menu-toggle";toggle.setAttribute("aria-haspopup","dialog");toggle.setAttribute("aria-controls","home-mobile-menu");toggle.setAttribute("aria-expanded","false");toggle.innerHTML='<span></span><span></span><span></span>';
+ toggle.type="button";toggle.className="home-menu-toggle";toggle.setAttribute("aria-haspopup","dialog");toggle.setAttribute("aria-controls","home-mobile-menu");toggle.setAttribute("aria-expanded","false");toggle.innerHTML="<svg class=\"site-icon site-icon--menu\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg>";
  header.append(toggle);
  const drawer=document.createElement("dialog");drawer.className="home-menu-dialog";drawer.id="home-mobile-menu";
  const inner=document.createElement("div");inner.className="home-drawer-inner";
  const top=document.createElement("div");top.className="home-drawer-top";
  const logo=header.querySelector(".brand img").cloneNode(true);
- const close=document.createElement("button");close.type="button";close.className="home-drawer-close";close.textContent="×";top.append(logo,close);
- const nav=header.querySelector(".header-nav").cloneNode(true);nav.className="home-drawer-nav";
+ const close=document.createElement("button");close.type="button";close.className="home-drawer-close";close.innerHTML="<svg class=\"site-icon site-icon--close\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m6 6 12 12M18 6 6 18\"/></svg>";top.append(logo,close);
+ const nav=header.querySelector(".header-nav").cloneNode(true);nav.className="home-drawer-nav";nav.querySelectorAll("a[data-i18n]").forEach(a=>{const label=document.createElement("span");label.dataset.i18n=a.dataset.i18n;label.textContent=a.textContent;a.removeAttribute("data-i18n");a.replaceChildren(label);a.insertAdjacentHTML("beforeend","<svg class=\"site-icon site-icon--arrow\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 18 18 6M8 6h10v10\"/></svg>");});
  const contact=header.querySelector(".header-contact").cloneNode(true);
  const langs=header.querySelector(".language-switch").cloneNode(true);
  inner.append(top,nav,contact,langs);drawer.append(inner);document.body.append(drawer);
@@ -29,7 +29,7 @@
  if(list){
  const cards=Array.from(list.children);
  const controls=document.createElement("div");controls.className="home-carousel-controls";
- prev=document.createElement("button");next=document.createElement("button");prev.type=next.type="button";prev.textContent="‹";next.textContent="›";
+ prev=document.createElement("button");next=document.createElement("button");prev.type=next.type="button";prev.innerHTML="<svg class=\"site-icon site-icon--left\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m15 18-6-6 6-6\"/></svg>";next.innerHTML="<svg class=\"site-icon site-icon--right\" viewBox=\"0 0 24 24\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"m9 18 6-6-6-6\"/></svg>";
  const status=document.createElement("span");status.className="home-carousel-status";status.setAttribute("aria-live","polite");
  controls.append(prev,status,next);list.after(controls);
  let current=0;

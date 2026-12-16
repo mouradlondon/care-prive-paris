@@ -125,7 +125,7 @@ html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-siz
 .home-drawer-close{width:44px;height:44px;border:1px solid #d9cabb;border-radius:50%;font-size:27px;line-height:1;background:transparent;color:var(--chocolate);cursor:pointer}
 .home-drawer-nav ul{list-style:none;margin:0;padding:0}
 .home-drawer-nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:13px 0;border-bottom:1px solid #e5d7c8;font:400 25px/1.15 "Gilda Display",Georgia,serif}
-.home-drawer-nav a::after{content:"↗";font:400 15px Lato,sans-serif;color:#997b4e}
+.home-drawer-nav a::after{content:none;font:400 15px Lato,sans-serif;color:#997b4e}
 .home-drawer-inner .header-contact{justify-content:center;font-size:15px;min-height:52px;white-space:normal}
 .home-drawer-inner .language-switch{align-self:flex-start;margin-top:auto;gap:5px}
 .home-drawer-inner .language-switch a{min-width:44px;height:44px;font-size:12px}
@@ -133,3 +133,5 @@ html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-siz
 }
 @media(max-width:360px){.home-page .feature-card{padding:13px}.home-page .care-process__steps{grid-template-columns:1fr}.home-page .hero h1{font-size:36px}.home-page .site-footer__nav{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.home-page .reveal{transform:none;opacity:1}.home-menu-dialog[open]{animation:none}}
+
+@media(max-width:849px){.home-menu-toggle .site-icon{width:24px;height:24px}.home-drawer-nav a .site-icon{color:#997b4e}.home-drawer-close,.home-carousel-controls button{display:grid;place-items:center}.home-drawer-close .site-icon,.home-carousel-controls .site-icon{width:22px;height:22px}}
