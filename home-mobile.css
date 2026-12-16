@@ -135,3 +135,17 @@ html[lang="en"] .home-page .hero h1,html[lang="es"] .home-page .hero h1{font-siz
 @media(prefers-reduced-motion:reduce){.home-page .reveal{transform:none;opacity:1}.home-menu-dialog[open]{animation:none}}
 
 @media(max-width:849px){.home-menu-toggle .site-icon{width:24px;height:24px}.home-drawer-nav a .site-icon{color:#997b4e}.home-drawer-close,.home-carousel-controls button{display:grid;place-items:center}.home-drawer-close .site-icon,.home-carousel-controls .site-icon{width:22px;height:22px}}
+
+/* Mobile review: preserve the approved drawer, carousel and desktop. */
+@media(max-width:849px){
+ .home-page .home-menu-toggle{background:transparent;color:var(--chocolate);border:0}
+ .home-page .home-menu-toggle .site-icon{width:25px;height:25px;stroke-width:1.35}
+ .home-page .about__portrait{margin-bottom:10px}
+ .home-page .pathway-card h3{font-size:clamp(23px,5.8vw,26px);line-height:1.18}
+ .home-page .care-process__photo{order:-1}
+ .home-page .home-faq__item summary{font-size:clamp(19px,4.8vw,21px);line-height:1.24}
+ .home-page .site-footer__legal{grid-template-columns:minmax(0,1fr)}
+ .home-page .home-footer-signature{order:1;display:block;text-align:center;margin-top:8px}
+ .home-page .home-footer-signature .site-footer__credit{display:block;margin-top:6px}
+ .home-page .home-footer-credit-separator{display:none}
+}
