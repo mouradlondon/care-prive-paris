@@ -248,3 +248,11 @@ body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{
 .about-page .about-values__list h3{font-size:clamp(18px,5.1vw,22px);letter-spacing:-.025em;line-height:1.2;margin:0 0 9px;text-wrap:pretty}
 .about-page .about-values__list p{margin:0;line-height:1.55}
 }
+
+/* Application — mobile review: compact, balanced feature labels. */
+@media(max-width:849px){
+.application-page .app-feature-grid h3{font-size:clamp(17px,4.5vw,20px);line-height:1.25;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:normal;word-break:normal}
+}
+@media(max-width:360px){
+.application-page .app-feature-grid h3{font-size:16px;line-height:1.25}
+}
