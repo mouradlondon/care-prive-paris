@@ -220,3 +220,19 @@ body.application-page:not(.concierge-detail-page) .app-section-heading .concierg
 .individuals-page .individual-audience__heading .individual-audience__action{margin-top:24px}
 .individuals-page .individual-audience__cards{gap:14px}
 }
+
+/* Professionnels — mobile review: five full-width hospitality rows. */
+@media(max-width:849px){
+.professionals-page .pro-hotel__tiles{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:28px}
+.professionals-page .pro-hotel__tile:nth-child(n){display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;justify-content:start;min-height:68px;padding:14px 16px;gap:12px}
+.professionals-page .pro-hotel__tile .pro-num{font-size:28px;line-height:1}
+.professionals-page .pro-hotel__tile h3{font-size:clamp(18px,5.2vw,23px);line-height:1.18;margin:0;text-wrap:pretty}
+html[lang="fr"] .professionals-page .pro-partner__heading h2>span{display:block}
+html[lang="fr"] .professionals-page .pro-partner__heading h2 .h2-accent>span{display:inline;white-space:nowrap}
+body.professionals-page:not(.concierge-detail-page) .pro-partner__heading .concierge-lead{margin:24px 0 0}
+.professionals-page .pro-partner__list{margin:32px 0 22px;gap:16px}
+}
+@media(max-width:360px){
+.professionals-page .pro-hotel__tile:nth-child(n){grid-template-columns:32px minmax(0,1fr);gap:10px;padding-inline:12px}
+.professionals-page .pro-hotel__tile h3{font-size:18px}
+}
