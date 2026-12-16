@@ -47,7 +47,18 @@ window.pageCopy = {
     "pFamilyAlt": "Illustration de la vie familiale.",
     "pExpatAlt": "Illustration d’un échange personnalisé.",
     "pageTitle": "Particuliers | Care Privé Paris",
-    "pageDescription": "Conciergerie médicale privée à Paris pour particuliers, familles et expatriés. Découvrez notre accompagnement annuel personnalisé."
+    "pageDescription": "Conciergerie médicale privée à Paris pour particuliers, familles et expatriés. Découvrez notre accompagnement annuel personnalisé.",
+    "pAudienceLabel": "À chaque moment de votre vie",
+    "pAudienceTitle": "Un accompagnement qui",
+    "pAudienceAccent": "s’adapte à votre vie.",
+    "pAudience1": "Les enfants",
+    "pAudienceBody1": "Faciliter l’organisation des consultations de vos enfants, en tenant compte de leurs besoins et de votre quotidien.",
+    "pAudience2": "Les adultes",
+    "pAudienceBody2": "Vous aider à coordonner vos rendez-vous et à suivre les prochaines étapes de votre parcours.",
+    "pAudience3": "Les familles",
+    "pAudienceBody3": "Un interlocuteur de confiance pour organiser les démarches de santé de vos proches, avec discrétion.",
+    "pAudience4": "Les expatriés",
+    "pAudienceBody4": "Vous orienter dans le système de santé français et faciliter vos démarches malgré la barrière linguistique."
   },
   "en": {
     "pHero": "Your health, a priority",
@@ -97,7 +108,18 @@ window.pageCopy = {
     "pFamilyAlt": "Illustration of family life.",
     "pExpatAlt": "Illustration of a personal conversation.",
     "pageTitle": "Individuals | Care Privé Paris",
-    "pageDescription": "Private medical concierge in Paris for individuals, families and expatriates. Discover personalised annual support."
+    "pageDescription": "Private medical concierge in Paris for individuals, families and expatriates. Discover personalised annual support.",
+    "pAudienceLabel": "At every stage of life",
+    "pAudienceTitle": "Support that",
+    "pAudienceAccent": "fits your life.",
+    "pAudience1": "Children",
+    "pAudienceBody1": "Helping organise your children’s appointments around their needs and your everyday life.",
+    "pAudience2": "Adults",
+    "pAudienceBody2": "Helping coordinate your appointments and keep track of the next steps in your healthcare journey.",
+    "pAudience3": "Families",
+    "pAudienceBody3": "A trusted point of contact to organise healthcare arrangements for your loved ones, with discretion.",
+    "pAudience4": "Expatriates",
+    "pAudienceBody4": "Helping you navigate French healthcare and manage practical arrangements despite language barriers."
   },
   "es": {
     "pHero": "Su salud, una prioridad",
@@ -147,6 +169,17 @@ window.pageCopy = {
     "pFamilyAlt": "Ilustración de la vida familiar.",
     "pExpatAlt": "Ilustración de una conversación personalizada.",
     "pageTitle": "Particulares | Care Privé Paris",
-    "pageDescription": "Conserjería médica privada en París para particulares, familias y expatriados. Descubra nuestro acompañamiento anual personalizado."
+    "pageDescription": "Conserjería médica privada en París para particulares, familias y expatriados. Descubra nuestro acompañamiento anual personalizado.",
+    "pAudienceLabel": "En cada etapa de la vida",
+    "pAudienceTitle": "Un acompañamiento que",
+    "pAudienceAccent": "se adapta a su vida.",
+    "pAudience1": "Los niños",
+    "pAudienceBody1": "Facilitamos la organización de las consultas de sus hijos según sus necesidades y su vida cotidiana.",
+    "pAudience2": "Los adultos",
+    "pAudienceBody2": "Le ayudamos a coordinar sus citas y seguir las próximas etapas de su recorrido de salud.",
+    "pAudience3": "Las familias",
+    "pAudienceBody3": "Un interlocutor de confianza para organizar las gestiones de salud de sus seres queridos con discreción.",
+    "pAudience4": "Los expatriados",
+    "pAudienceBody4": "Le orientamos en el sistema sanitario francés y facilitamos sus gestiones pese a la barrera del idioma."
   }
 };
