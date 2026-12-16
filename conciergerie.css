@@ -152,3 +152,42 @@
  .concierge-page [data-concierge-photo] img { scale: 1; transition: none; }
  .concierge-page .concierge-step.reveal { transition: none; }
 }
+
+/* Fertiva-inspired editorial compositions */
+.concierge-purpose__heading { max-width: 1000px; margin: 0 auto clamp(38px,5vw,74px); text-align: center; }
+.concierge-purpose__heading .eyebrow { justify-content: center; }
+.concierge-purpose__heading h2 { margin-inline: auto; }
+.concierge-purpose__mosaic { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(12px,1.8vw,24px); max-width: 1400px; margin: auto; align-items: stretch; }
+.concierge-purpose__card { background: #faf7f1; border-radius: 12px; padding: clamp(24px,3vw,44px); display: flex; flex-direction: column; justify-content: space-between; gap: 36px; min-height: 360px; }
+.concierge-purpose__card-top { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px dashed #c9b9a8; }
+.concierge-purpose__symbol { font-size: 30px; line-height: 1; color: var(--heading-accent); }
+.concierge-purpose__card h3 { margin: 0; font-size: clamp(26px,2.5vw,36px); text-wrap: initial; }
+.concierge-purpose__card p { margin: 0; font-size: 16px; }
+.concierge-purpose__image { min-width: 0; min-height: 360px; }
+.concierge-page .concierge-purpose__image img { width: 100%; height: 100%; min-height: 360px; display: block; object-fit: cover; border-radius: 12px; clip-path: inset(0 round 12px); }
+.concierge-annual { display: block; color: var(--white); background: radial-gradient(ellipse at 50% 12%,#4b2d21,var(--chocolate) 74%); position: relative; isolation: isolate; }
+.concierge-annual__stage { max-width: 1400px; margin: auto; }
+.concierge-annual__intro { position: static; text-align: center; max-width: 900px; margin: 0 auto clamp(38px,5vw,64px); }
+.concierge-page .concierge-annual .eyebrow { color: var(--champagne); justify-content: center; }
+.concierge-page .concierge-annual .eyebrow::before,.concierge-annual .h2-accent { color: var(--champagne); }
+.concierge-annual .concierge-lead { color: #e9dbcf; max-width: 65ch; margin: 24px auto 0; }
+.concierge-annual .concierge-steps { grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(12px,1.5vw,22px); border: 0; position: relative; }
+.concierge-annual .concierge-step:nth-child(n) { background: #f0e7da; color: var(--chocolate); border: 1px solid rgba(143,109,76,.15); border-radius: 12px; padding: clamp(22px,2.2vw,32px); min-height: 340px; justify-content: space-between; gap: 48px; box-shadow: 0 14px 40px rgba(25,10,4,.14); transform-origin: 50% 85%; }
+.concierge-annual .concierge-step__number { font: 400 42px/1 "Gilda Display",serif; letter-spacing: -.04em; }
+.concierge-annual .concierge-step h3 { font-size: clamp(25px,2.3vw,34px); min-height: 0; }
+.concierge-annual .concierge-step p { font-size: 15px; line-height: 1.6; }
+@media (min-width: 1100px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+ .concierge-annual.is-deck-ready { min-height: calc(100svh + 620px); padding-block: 0; }
+ .concierge-annual.is-deck-ready .concierge-annual__stage { position: sticky; top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 40px; }
+ .concierge-annual.is-deck-ready .concierge-step { transform: translate3d(var(--deck-x,0px),var(--deck-y,0px),0) rotate(var(--deck-r,0deg)); }
+}
+.concierge-location { position: relative; isolation: isolate; overflow: hidden; background: #eae4d9; }
+.concierge-location::before { content: ""; position: absolute; z-index: -1; inset: 10% -16% -90% 30%; border: 1px solid rgba(143,109,76,.22); border-radius: 48% 48% 0 0; transform: rotate(-16deg); pointer-events: none; }
+.concierge-location__details { border: 0; padding: 0; }
+.concierge-page .concierge-districts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; border: 0; padding: 0; margin-bottom: 36px; }
+.concierge-page .concierge-districts > .concierge-district { display: flex; align-items: baseline; justify-content: center; min-height: 125px; padding: 22px; border: 1px solid #cdbdaa; border-radius: 8px; background: #f6f1e9; font-size: clamp(52px,5vw,80px); line-height: 1; }
+.concierge-district sup { font-size: .28em; margin-left: 5px; }
+.concierge-location__details h3 { padding-top: 20px; border-top: 1px solid #cdbdaa; }
+@media (max-width: 1099px) { .concierge-annual .concierge-steps { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 850px) { .concierge-purpose__mosaic { grid-template-columns: 1fr; } .concierge-purpose__card { min-height: 260px; } .concierge-purpose__image { height: 380px; } }
+@media (max-width: 520px) { .concierge-annual .concierge-steps { grid-template-columns: 1fr; } .concierge-annual .concierge-step:nth-child(n) { min-height: 250px; gap: 28px; } .concierge-purpose__image { height: 320px; min-height: 320px; } .concierge-page .concierge-purpose__image img { min-height: 320px; } }
