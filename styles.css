@@ -658,10 +658,34 @@ html[lang="fr"] .care-process__step:first-child h3 {
 }
 
 .medical-network {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding: var(--section-space) max(5.5vw, calc((100vw - 1400px) / 2));
   color: var(--white);
-  background: var(--chocolate);
+  background: radial-gradient(ellipse at 82% 12%, rgba(232, 208, 160, .07), transparent 55%), var(--chocolate);
 }
+
+.medical-network::before,
+.medical-network::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border: 1px solid rgba(232, 208, 160, .15);
+  border-radius: 48% 48% 0 0 / 58% 58% 0 0;
+  width: clamp(300px, 48vw, 720px);
+  height: clamp(400px, 65vw, 940px);
+  top: 9%;
+  right: -12%;
+  transform: rotate(-22deg);
+}
+.medical-network::after {
+  top: 15%;
+  right: -15%;
+  opacity: .7;
+}
+
 
 .medical-network__layout {
   display: grid;
