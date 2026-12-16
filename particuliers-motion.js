@@ -18,12 +18,12 @@
   cards.forEach((card,i)=>{
    if(!mq.matches){card.style.removeProperty("--audience-x");card.style.removeProperty("--audience-y");return;}
    const rect=card.getBoundingClientRect();
-   const previousY=parseFloat(card.style.getPropertyValue("--audience-y"))||0;
-   const center=rect.top-previousY+rect.height/2;
-   const p=Math.max(-1,Math.min(1,(center-innerHeight*.55)/(innerHeight*.8)));
+   const center=rect.top+rect.height/2;
+   const p=Math.max(-1,Math.min(1,(center-innerHeight*.5)/(innerHeight*.55)));
    const direction=i<2?-1:1;
-   card.style.setProperty("--audience-x",(p*direction*38).toFixed(2)+"px");
-   card.style.setProperty("--audience-y",(p*(i%2?30:52)).toFixed(2)+"px");
+   const amplitude=Math.min(110,Math.max(42,(innerWidth-1000)*.16+42));
+   card.style.setProperty("--audience-x",(p*direction*amplitude).toFixed(2)+"px");
+   card.style.removeProperty("--audience-y");
   });
  }
  function tick(){if(!frame)frame=requestAnimationFrame(draw);}
