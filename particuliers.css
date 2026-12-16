@@ -74,3 +74,37 @@
 @media(max-width:1000px){.individual-audience__cards{grid-template-columns:repeat(2,minmax(0,1fr));}.individual-audience__glass:nth-child(n){grid-column:auto;min-height:280px;}}
 @media(max-width:620px){.individual-audience__cards{grid-template-columns:1fr;}.individual-audience__glass:nth-child(n){min-height:240px;}.individual-audience__backdrop::before{background-position:58% center;}.individual-audience__heading{margin-bottom:35px;}}
 @media(prefers-reduced-motion:reduce){.individual-audience__glass{transform:none;}}
+
+/* Final editorial polish for individuals */
+.individual-challenges .individual-heading { max-width: 1320px; }
+.individual-challenges .individual-heading h2 { font-size: clamp(36px,4.4vw,68px); line-height: 1.12; }
+.individual-challenges .individual-heading h2 > span { display: block; }
+.individual-challenges .individual-heading .h2-accent { text-wrap: balance; }
+.individual-challenge-grid { grid-auto-rows: 1fr; }
+.individual-challenge { display: grid; grid-template-rows: auto 1fr; gap: clamp(32px,3.5vw,50px); min-height: 320px; border: 1px solid #e5dbce; }
+.individual-challenge > div { display: grid; grid-template-rows: auto 1fr; align-content: start; gap: 18px; }
+.individuals-page .individual-challenge h3 { margin: 0; font-size: clamp(25px,2.15vw,33px); line-height: 1.16; min-height: 2.32em; text-wrap: balance; }
+.individual-challenge p { line-height: 1.6; }
+.individual-service { background: #fbf8f2; border-color: #e1d8cb; box-shadow: 0 8px 28px rgba(66,43,28,.045); }
+.individual-service:nth-child(even) { background: #f6f0e7; }
+.individual-service__top { border-color: #d9cbbb; }
+.individual-service .individual-number,.individual-service__mark { color: #94765b; }
+.individual-audience__backdrop { overflow: clip; }
+.individual-audience__backdrop::before { position: absolute; inset: 0; height: auto; min-height: 100%; background-size: cover; background-position: center; }
+.individual-audience__heading { margin-bottom: clamp(48px,7vw,90px); }
+.individual-audience__heading .individual-audience__action { margin-top: 30px; }
+.individual-audience__cards { grid-template-columns: repeat(12,minmax(0,1fr)); column-gap: clamp(22px,3vw,46px); row-gap: clamp(26px,3vw,44px); }
+.individual-audience__glass { transform: translate3d(var(--audience-x,0px),0,0); background: rgba(61,45,34,.48); border-color: rgba(255,248,236,.35); }
+@media (min-width:1001px) {
+ .individual-audience__cards { padding-inline: clamp(20px,3vw,48px); }
+}
+@media (max-width:1000px) {
+ .individual-audience__cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .individual-challenge { min-height: 270px; }
+}
+@media (max-width:620px) {
+ .individual-audience__cards { grid-template-columns: 1fr; }
+ .individual-audience__backdrop::before { background-position: 58% center; }
+ .individual-challenge { min-height: 0; gap: 28px; }
+ .individuals-page .individual-challenge h3 { min-height: 0; }
+}
