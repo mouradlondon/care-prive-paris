@@ -4,7 +4,7 @@
 .concierge-detail-page{--section-space:52px;--section-heading-gap:24px;--heading-size:clamp(32px,8vw,42px)}
 .concierge-detail-page main{min-width:0;overflow:clip}
 .concierge-detail-page main>section{min-width:0;padding:52px var(--mobile-gutter)}
-.concierge-detail-page main>.concierge-hero{padding-bottom:36px}
+.mobile-shell-ready.concierge-detail-page main>.concierge-hero:first-child{padding-top:max(124px,calc(var(--header-scroll-offset,92px) + 36px));padding-bottom:36px}
 .concierge-detail-page main :is(h2,.concierge-privacy__title){font-size:var(--heading-size);line-height:1.12;letter-spacing:-.035em;text-wrap:pretty;overflow-wrap:break-word}
 .concierge-detail-page main .h2-accent{white-space:normal}
 .concierge-detail-page main .h2-line{display:inline}
