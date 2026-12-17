@@ -809,3 +809,22 @@ window.addEventListener("storage", (event) => {
 
 // Keep the existing navigation above every section, without changing hero layout.
 (()=>{const header=document.querySelector(".site-header");if(!header)return;const anchor=document.createElement("div");anchor.className="site-header-placeholder";anchor.setAttribute("aria-hidden","true");anchor.hidden=true;header.before(anchor);let frame=0;function sync(){frame=0;header.classList.remove("site-header--fixed");anchor.before(header);anchor.hidden=true;const style=getComputedStyle(header),rect=header.getBoundingClientRect(),flow=style.position!=="absolute"&&style.position!=="fixed";const top=flow?Math.max(0,parseFloat(style.marginTop)||0):Math.max(0,parseFloat(style.top)||20);if(flow){anchor.style.height=rect.height+"px";anchor.style.marginTop=style.marginTop;anchor.style.marginBottom=style.marginBottom;anchor.style.gridArea=style.gridArea;anchor.style.alignSelf=style.alignSelf;anchor.hidden=false}document.body.append(header);header.classList.add("site-header--fixed");header.style.setProperty("--header-top",top+"px");document.documentElement.style.setProperty("--header-scroll-offset",(Math.ceil(header.getBoundingClientRect().height)+top+16)+"px")}function schedule(){if(!frame)frame=requestAnimationFrame(sync)}sync();window.addEventListener("resize",schedule,{passive:true});document.fonts?.ready.then(schedule);new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();
+
+/* Scroll-linked curtain light, homepage medical network only. */
+(()=>{
+ const section=document.querySelector(".home-page #reseau-medical"),light=section?.querySelector(".medical-network__light");
+ if(!light)return;
+ const motion=matchMedia("(prefers-reduced-motion: reduce)");
+ let frame=0;
+ function draw(){
+  frame=0;
+  if(motion.matches){light.style.removeProperty("--network-light-x");light.style.removeProperty("--network-light-y");return}
+  const rect=section.getBoundingClientRect(),vh=innerHeight||1;
+  if(rect.bottom<0||rect.top>vh)return;
+  const progress=Math.max(-1,Math.min(1,(vh/2-rect.top-rect.height/2)/((vh+rect.height)/2)));
+  light.style.setProperty("--network-light-x", (progress*30).toFixed(2)+"px");
+  light.style.setProperty("--network-light-y", (progress*48).toFixed(2)+"px");
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
+ addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});motion.addEventListener("change",schedule);schedule();
+})();

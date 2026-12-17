@@ -1432,11 +1432,19 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 .home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled){transition:none;transform:none}
 }
 
-/* Medical network — soft diagonal curtain light, preserving the existing graphic arches. */
+/* Medical network — softly diffused diagonal daylight with scroll parallax. */
 .home-page #reseau-medical.medical-network{
-  background:
-    radial-gradient(ellipse 75% 95% at -8% -22%,rgba(255,243,220,.26) 0%,rgba(227,196,145,.13) 37%,transparent 76%),
-    linear-gradient(125deg,transparent 4%,rgba(246,223,184,.085) 21%,rgba(255,245,225,.055) 33%,transparent 58%),
-    radial-gradient(ellipse at 82% 12%,rgba(232,208,160,.07),transparent 55%),
-    var(--chocolate);
+ background:radial-gradient(ellipse at 82% 12%,rgba(232,208,160,.07),transparent 55%),var(--chocolate);
 }
+.home-page .medical-network__light{
+ position:absolute;inset:-100px;pointer-events:none;z-index:-2;
+ background:
+ linear-gradient(127deg,transparent 12%,rgba(230,199,151,.025) 19%,rgba(255,240,209,.12) 29%,rgba(255,247,231,.19) 35%,rgba(237,209,164,.075) 46%,transparent 61%),
+ radial-gradient(ellipse 52% 64% at 15% 7%,rgba(255,239,211,.15),transparent 80%);
+ filter:blur(26px);
+ transform:translate3d(var(--network-light-x,0px),var(--network-light-y,0px),0);
+}
+@media(max-width:849px){
+ .home-page .medical-network__light{inset:-65px;background:linear-gradient(127deg,transparent 8%,rgba(255,242,215,.15) 28%,rgba(255,247,231,.17) 36%,rgba(237,209,164,.06) 47%,transparent 65%),radial-gradient(ellipse 60% 38% at 12% 8%,rgba(255,239,211,.13),transparent 80%);filter:blur(22px)}
+}
+@media(prefers-reduced-motion:reduce){.home-page .medical-network__light{transform:none}}
