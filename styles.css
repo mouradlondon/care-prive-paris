@@ -1733,3 +1733,14 @@ body main :is(.final-contact,.app-security) h2 .h2-accent span{
   background-image:none;-webkit-text-fill-color:currentColor;
  }
 }
+
+/* Homepage palette: three approved light tones, alternating between sections.
+   Keep photographic and chocolate sections untouched; inner pages retain their palette. */
+body.home-page{
+ --home-warm-ivory:#f5f0e9;
+ --home-cream-white:#faf6ef;
+ --home-ivory-white:#f8f4ed;
+}
+body.home-page main > :is(.about,.care-services,.partners,.app-preview){background:var(--home-warm-ivory)}
+body.home-page main > :is(.pathways,.care-process,.home-faq){background:var(--home-cream-white)}
+body.home-page main > :is(.specialties,.founders){background:var(--home-ivory-white)}
