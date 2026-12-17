@@ -1661,3 +1661,26 @@ body footer .site-footer__contact-link{display:inline-flex;align-items:center;ju
 .home-page .hero__content .hero__actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,640px);margin-inline:auto;gap:12px}
 .home-page .hero__content .hero__actions>.button{width:100%;min-height:54px;padding:12px 20px;font-size:16px;font-weight:700;line-height:1.35;text-align:center;white-space:normal;justify-content:center}
 .home-page .hero__content .hero__actions>.button span{font-size:inherit}
+
+/* Editorial labels: plain text, aligned with the surrounding heading. */
+body main .eyebrow{
+ display:block!important;
+ width:auto!important;height:auto!important;min-height:0!important;
+ padding:0!important;border:0!important;border-radius:0!important;
+ background:none!important;box-shadow:none!important;
+ text-align:inherit!important;
+}
+body main .eyebrow::before,body main .eyebrow::after{content:none!important;display:none!important}
+body main .eyebrow>svg,body main .eyebrow>.site-icon{display:none!important}
+body main .eyebrow>span{display:inline!important;width:auto!important;height:auto!important;padding:0!important;background:none!important;border:0!important;color:inherit}
+.home-page .specialties__intro .eyebrow{text-align:left!important}
+/* Header CTA: same light outline as the language selector, no raised finish. */
+body :is(.site-header,.home-drawer-inner) .header-contact,
+body :is(.site-header,.home-drawer-inner) .header-contact:is(:hover,:active,:focus-visible){
+ color:#321a12!important;background:transparent!important;
+ border:1px solid rgba(50,26,18,.14)!important;
+ box-shadow:none!important;transform:none!important;
+}
+body :is(.site-header,.home-drawer-inner) .header-contact :is(span,svg){color:inherit!important}
+body :is(.site-header,.home-drawer-inner) .header-contact:hover{border-color:rgba(50,26,18,.35)!important}
+body :is(.site-header,.home-drawer-inner) .header-contact:focus-visible{outline:2px solid #321a12;outline-offset:3px}
