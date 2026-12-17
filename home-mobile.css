@@ -196,3 +196,12 @@ html[lang="fr"] .home-page #app-preview-title>span{display:block}
 html[lang="fr"] .home-page #app-preview-title .h2-line>span{display:inline}
 html[lang="fr"] .home-page #app-preview-title .h2-line{white-space:nowrap;font-size:clamp(29px,7.7vw,42px)}
 }
+
+/* Mobile pathway cards: separate photo and white content, edge-to-edge cover. */
+@media(max-width:849px){
+.home-page .pathways__list{gap:24px}
+.home-page .pathway-row,.home-page .pathway-row--professional{gap:12px;overflow:visible;background:transparent;border:0;border-radius:0}
+.home-page .pathway-row .pathway-card__image{position:relative;order:-1;width:100%;aspect-ratio:1/1;min-height:0;margin:0;padding:0;border:0;border-radius:14px;overflow:hidden;background:transparent}
+.home-page .pathway-row .pathway-card__image img{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block;object-fit:cover;transform:none;will-change:auto}
+.home-page .pathway-row .pathway-card{width:100%;box-sizing:border-box;background:#fff;border-radius:14px}
+}
