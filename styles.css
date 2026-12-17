@@ -1368,3 +1368,13 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 .eyebrow>.eyebrow-copy,.concierge-page .eyebrow>.eyebrow-copy{display:inline;width:auto;height:auto;background:none;flex:initial}
 .header-contact .site-icon--arrow{color:var(--champagne)}
 .medical-network .eyebrow .site-icon--star,.app-security .eyebrow .site-icon--star,.final-contact .eyebrow .site-icon--star,.concierge-privacy .eyebrow .site-icon--star{color:var(--champagne)}
+
+/* Homepage hero: champagne-to-ivory CTA trial. */
+.home-page .hero__actions > .button--gold:first-child{
+  color:#321a12;
+  background:linear-gradient(115deg,#c39a53 0%,#e8d0a0 40%,#fffdf8 100%);
+  box-shadow:0 5px 20px rgba(50,26,18,.12);
+}
+.home-page .hero__actions > .button--gold:first-child:hover{
+  background:linear-gradient(115deg,#d0ad68 0%,#f0dfb7 45%,#ffffff 100%);
+}
