@@ -206,9 +206,12 @@ html[lang="fr"] .home-page #app-preview-title .h2-line{white-space:nowrap;font-s
 .home-page .pathway-row .pathway-card{width:100%;box-sizing:border-box;background:#fff;border-radius:14px}
 }
 
-/* Portrait hero: preserve the face above the mobile copy with seamless dark fade. */
+/* Centered immersive photographic hero on mobile. */
 @media(max-width:849px){
- .home-page .hero__image{inset:0;width:100%;height:100%;background-position:50% 53%;background-size:cover}
- .home-page .hero__shade{background:linear-gradient(0deg,rgba(28,16,12,.72) 0%,rgba(28,16,12,.60) 30%,rgba(28,16,12,.34) 60%,rgba(28,16,12,.16) 100%),linear-gradient(90deg,rgba(40,21,15,.20),transparent)}
- .home-page .hero__content{justify-content:flex-end;padding-top:clamp(150px,30svh,290px)}
+ .home-page .hero{display:flex;justify-content:center;min-height:100svh;padding:0 var(--mobile-gutter)}
+ .home-page .hero__image{inset:0;width:100%;height:100%;background-position:center 58%;background-size:cover}
+ .home-page .hero__shade{background:linear-gradient(90deg,rgba(28,16,12,.34),rgba(28,16,12,.12) 45%,rgba(28,16,12,.34)),linear-gradient(0deg,rgba(28,16,12,.38),rgba(28,16,12,.30) 55%,rgba(28,16,12,.16))}
+ .home-page .hero__content{position:relative;inset:auto;transform:none;width:100%;margin:0;padding:100px 0;flex:1;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+ .home-page .hero__intro{margin-inline:auto}
+ .home-page .hero__actions{width:min(100%,390px);margin-inline:auto}
 }
