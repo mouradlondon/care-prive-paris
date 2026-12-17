@@ -208,7 +208,7 @@ html[lang="fr"] .home-page #app-preview-title .h2-line{white-space:nowrap;font-s
 
 /* Portrait hero: preserve the face above the mobile copy with seamless dark fade. */
 @media(max-width:849px){
- .home-page .hero__image{inset:0;width:100%;height:100%;background-position:50% 30%;background-size:cover}
- .home-page .hero__shade{background:linear-gradient(0deg,rgba(40,21,15,.88) 0%,rgba(40,21,15,.75) 25%,rgba(40,21,15,.48) 45%,rgba(40,21,15,.12) 72%,rgba(40,21,15,.05) 100%),linear-gradient(90deg,rgba(40,21,15,.20),transparent)}
+ .home-page .hero__image{inset:0;width:100%;height:100%;background-position:50% 53%;background-size:cover}
+ .home-page .hero__shade{background:linear-gradient(0deg,rgba(28,16,12,.72) 0%,rgba(28,16,12,.60) 30%,rgba(28,16,12,.34) 60%,rgba(28,16,12,.16) 100%),linear-gradient(90deg,rgba(40,21,15,.20),transparent)}
  .home-page .hero__content{justify-content:flex-end;padding-top:clamp(150px,30svh,290px)}
 }
