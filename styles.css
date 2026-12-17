@@ -1487,3 +1487,8 @@ body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.sit
  background-repeat:repeat;background-size:256px 256px;
  opacity:.13;mix-blend-mode:soft-light;
 }
+
+/* Home individual pathway: square family portrait, keep faces in view. */
+.home-page .pathway-row--individual .pathway-card__image{aspect-ratio:1/1;min-height:0;align-self:center;width:100%}
+.home-page .pathway-row--individual .pathway-card__image img{object-position:50% 29%}
+@media(max-width:849px){.home-page .pathway-row--individual .pathway-card__image img{object-position:50% 29%}}
