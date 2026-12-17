@@ -769,7 +769,7 @@ window.addEventListener("storage", (event) => {
  const originalLight=original?.querySelector(".medical-network__light");
  if(originalLight)pairs.push([original,originalLight]);
  for(const section of sections){
-  if(section.closest("footer") || section.matches(".home-page main .final-contact"))continue;
+  if(section.closest("footer") || section.matches(".final-contact, .app-security"))continue;
   const clip=document.createElement("div"),light=document.createElement("div");
   clip.className="site-ambient-clip";clip.setAttribute("aria-hidden","true");
   light.className="site-ambient-light";clip.append(light);section.append(clip);pairs.push([section,light]);
@@ -793,9 +793,9 @@ window.addEventListener("storage", (event) => {
  addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});motion.addEventListener("change",schedule);schedule();
 })();
 
-/* Homepage contact: restrained photographic parallax, independent of ambient lighting. */
+/* Shared closing CTA: restrained photographic parallax, independent of ambient lighting. */
 (()=>{
- const section=document.querySelector(".home-page main .final-contact");
+ const section=document.querySelector("main :is(.final-contact,.app-security)");
  if(!section)return;
  const motion=matchMedia("(prefers-reduced-motion: reduce)");
  let frame=0;
