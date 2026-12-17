@@ -1496,3 +1496,13 @@ body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.sit
 /* Home professional pathway: match the square individual portrait. */
 .home-page .pathway-row--professional .pathway-card__image{aspect-ratio:1/1;min-height:0;align-self:center;width:100%}
 .home-page .pathway-row--professional .pathway-card__image img{object-position:50% 26%}
+
+/* Homepage portrait hero: full-height image on the right, looking toward the copy. */
+.home-page .hero{background:#28150f}
+.home-page .hero__image{
+ inset:0 0 0 auto;width:64%;background-image:url("/assets/960919fa8f28e9ca8b713c9744da60c9.jpg");
+ background-size:cover;background-position:50% 38%;background-repeat:no-repeat;transform:none;
+}
+.home-page .hero__shade{
+ background:linear-gradient(90deg,#28150f 0%,#28150f 25%,rgba(40,21,15,.96) 35%,rgba(40,21,15,.66) 48%,rgba(40,21,15,.18) 65%,rgba(40,21,15,.04) 100%),linear-gradient(0deg,rgba(40,21,15,.30),transparent 35%);
+}
