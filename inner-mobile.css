@@ -139,7 +139,7 @@ body.concierge-page:not(.concierge-detail-page) .heading-reveal__word{white-spac
 /* À propos — preserve the official full portraits. */
 body.about-page:not(.concierge-detail-page) .concierge-hero__photo{max-width:440px;border-radius:14px}
 body.about-page:not(.concierge-detail-page) .concierge-hero__photo img{aspect-ratio:auto;object-fit:contain}
-body.about-page:not(.concierge-detail-page) main>.about-story{padding-top:16px;padding-bottom:36px}
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
 .about-page .about-story__layout{text-align:left}
 .about-page .about-story__layout h2{margin:0 0 16px}
 body.about-page:not(.concierge-detail-page) .about-story__layout .concierge-lead{font-size:19px;line-height:1.5;margin:0}
@@ -240,7 +240,7 @@ body.professionals-page:not(.concierge-detail-page) .pro-partner__heading .conci
 /* À propos — mobile review: editorial rhythm and consistent value headings. */
 @media(max-width:849px){
 body.mobile-shell-ready.about-page:not(.concierge-detail-page) main>.concierge-hero:first-child{padding-bottom:16px}
-body.about-page:not(.concierge-detail-page) main>.about-story{padding-top:4px}
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
 body.about-page:not(.concierge-detail-page) .about-story__layout h2{margin-bottom:16px}
 body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{margin:24px 0 24px}
 .about-page .about-vision__copy .care-services__cta{margin-top:0}

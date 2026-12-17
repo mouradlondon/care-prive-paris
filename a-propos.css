@@ -89,8 +89,10 @@
 @media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;min-height:0;gap:36px;padding-block:56px}.about-page .about-vision__photo{max-width:480px;justify-self:start}.about-page .about-vision__copy{max-width:680px}}
 @media(max-width:760px){.about-page .about-story__layout h2{font-size:clamp(38px,8vw,58px);margin-bottom:14px}.about-page .about-story__layout .concierge-lead{font-size:19px;line-height:1.5}.about-page .about-vision__photo::before{inset:-7px 7px 7px -7px}}
 
-/* Remove excess space above the editorial quote only. */
-.about-page .concierge-hero{padding-bottom:0}
-.about-page .about-story{padding-top:0;margin-top:0}
+/* Balanced editorial breathing room above and below the standalone quote. */
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:clamp(36px,4vw,64px);margin-top:0}
 .about-page .about-story__layout{padding-top:0;margin-top:0}
-.about-page .about-story__layout h2{margin-top:0}
+@media(max-width:849px){
+ body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
+}
+
