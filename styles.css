@@ -1436,7 +1436,7 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 .home-page #reseau-medical.medical-network{
  background:#28150f;
 }
-.home-page .medical-network__light{
+:is(.home-page .medical-network__light,.site-ambient-light){
  position:absolute;inset:-100px;pointer-events:none;z-index:-2;
  background:
  radial-gradient(ellipse 42% 62% at 23% 4%,rgba(219,180,121,.095),rgba(180,127,74,.035) 47%,transparent 80%),
@@ -1451,19 +1451,28 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 }
 .home-page #reseau-medical.medical-network::after{border-color:rgba(232,208,160,.10)}
 @media(max-width:849px){
- .home-page .medical-network__light{inset:-65px;filter:blur(28px);background:
+ :is(.home-page .medical-network__light,.site-ambient-light){inset:-65px;filter:blur(28px);background:
  radial-gradient(ellipse 67% 36% at 22% 8%,rgba(219,180,121,.085),transparent 85%),
  radial-gradient(ellipse 55% 30% at 92% 72%,rgba(202,161,101,.075),transparent 82%),
  radial-gradient(ellipse 70% 80% at 50% 50%,rgba(98,55,30,.12),transparent 85%)}
 }
-@media(prefers-reduced-motion:reduce){.home-page .medical-network__light{transform:none}}
+@media(prefers-reduced-motion:reduce){:is(.home-page .medical-network__light,.site-ambient-light){transform:none}}
 
 /* Localized upper-left window-light reflection, fading before the center. */
-.home-page .medical-network__light::before{
+:is(.home-page .medical-network__light,.site-ambient-light)::before{
  content:"";position:absolute;left:3%;top:0;width:60%;height:68%;pointer-events:none;
  background:radial-gradient(ellipse closest-side,rgba(248,220,177,.21) 0%,rgba(230,190,133,.12) 32%,rgba(211,164,105,.045) 62%,transparent 100%);
  transform:translate(-12%,-20%) rotate(28deg) scale(1.15,.52);
 }
 @media(max-width:849px){
- .home-page .medical-network__light::before{left:0;top:0;width:94%;height:40%;transform:translate(-12%,-12%) rotate(28deg) scale(1.15,.57)}
+ :is(.home-page .medical-network__light,.site-ambient-light)::before{left:0;top:0;width:94%;height:40%;transform:translate(-12%,-12%) rotate(28deg) scale(1.15,.57)}
 }
+
+/* Shared approved chocolate and lighting system. Footer and photographic hero are excluded. */
+body main :is(.final-contact,.concierge-annual,.concierge-privacy,.individual-membership,.individual-audience,.pro-hotel,.spec-other,.network-language,.about-vision,.app-security,.app-brand-visual,.app-preview__visual,.home-faq__aside){
+ background:#28150f;position:relative;isolation:isolate;
+}
+body main .site-ambient-clip{
+ position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-2;border-radius:inherit;
+}
+body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.site-ambient-clip{z-index:-1}
