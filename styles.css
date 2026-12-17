@@ -1492,3 +1492,7 @@ body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.sit
 .home-page .pathway-row--individual .pathway-card__image{aspect-ratio:1/1;min-height:0;align-self:center;width:100%}
 .home-page .pathway-row--individual .pathway-card__image img{object-position:50% 29%}
 @media(max-width:849px){.home-page .pathway-row--individual .pathway-card__image img{object-position:50% 29%}}
+
+/* Home professional pathway: match the square individual portrait. */
+.home-page .pathway-row--professional .pathway-card__image{aspect-ratio:1/1;min-height:0;align-self:center;width:100%}
+.home-page .pathway-row--professional .pathway-card__image img{object-position:50% 26%}
