@@ -671,6 +671,10 @@ if (specialties) {
 
 function revealHeading(heading) {
   if (motionPreference.matches) return;
+  if (document.body.classList.contains("home-page")) {
+    heading.classList.add("home-heading-blur");
+    return;
+  }
 
   const spokenTitle = heading.innerText.replace(/\s+/g, " ").trim();
   const previousLabel = heading.getAttribute("aria-label");
