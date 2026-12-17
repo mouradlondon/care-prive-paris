@@ -1713,3 +1713,23 @@ body .home-faq .home-faq__contact-link:focus-visible{outline:2px solid #927344;o
 
 /* Lighter editorial navigation and pathway card titles. */
 body .site-header .header-nav a,body .home-drawer-nav a,body.home-page .pathway-card h3{font-weight:500}
+
+/* Closing CTA: preserve the homepage's satin gold accent on every page. */
+body main :is(.final-contact,.app-security) h2 .h2-accent{
+ color:#e5cda2;
+}
+body main :is(.final-contact,.app-security) h2 .h2-accent span{
+ color:inherit;
+ -webkit-text-fill-color:inherit;
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ body main :is(.final-contact,.app-security) h2 .h2-accent{
+  background-image:var(--site-satin-light);
+  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ }
+}
+@media(forced-colors:active){
+ body main :is(.final-contact,.app-security) h2 .h2-accent{
+  background-image:none;-webkit-text-fill-color:currentColor;
+ }
+}
