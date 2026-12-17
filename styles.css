@@ -1457,3 +1457,13 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
  radial-gradient(ellipse 70% 80% at 50% 50%,rgba(98,55,30,.12),transparent 85%)}
 }
 @media(prefers-reduced-motion:reduce){.home-page .medical-network__light{transform:none}}
+
+/* Localized upper-left window-light reflection, fading before the center. */
+.home-page .medical-network__light::before{
+ content:"";position:absolute;left:3%;top:0;width:60%;height:68%;pointer-events:none;
+ background:radial-gradient(ellipse closest-side,rgba(248,220,177,.21) 0%,rgba(230,190,133,.12) 32%,rgba(211,164,105,.045) 62%,transparent 100%);
+ transform:translate(-12%,-20%) rotate(28deg) scale(1.15,.52);
+}
+@media(max-width:849px){
+ .home-page .medical-network__light::before{left:0;top:0;width:94%;height:40%;transform:translate(-12%,-12%) rotate(28deg) scale(1.15,.57)}
+}
