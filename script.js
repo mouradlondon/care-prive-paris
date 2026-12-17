@@ -1,4 +1,4 @@
-const headingCleanups = new Map();
+
 let smoothScroll = null;
 
 const copy = {
@@ -566,7 +566,6 @@ function setLanguage(language) {
   const selectedCopy = copy[language] && { ...copy[language], ...window.pageCopy?.[language] };
   if (!selectedCopy) return;
 
-  headingCleanups.forEach((finish) => finish());
   document.documentElement.lang = language;
   document.title = selectedCopy.pageTitle;
   document.querySelector('meta[name="description"]')?.setAttribute("content", selectedCopy.pageDescription);
@@ -671,67 +670,11 @@ if (specialties) {
 
 function revealHeading(heading) {
   if (motionPreference.matches) return;
-  if (document.body.classList.contains("home-page")) {
-    heading.classList.add("home-heading-blur");
-    return;
-  }
-
-  const spokenTitle = heading.innerText.replace(/\s+/g, " ").trim();
-  const previousLabel = heading.getAttribute("aria-label");
-  const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
-  const textNodes = [];
-  const words = [];
-  let index = 0;
-  const segmenter = typeof Intl.Segmenter === "function"
-    ? new Intl.Segmenter(document.documentElement.lang, { granularity: "grapheme" })
-    : null;
-
-  while (walker.nextNode()) textNodes.push(walker.currentNode);
-
-  textNodes.forEach((node) => {
-    if (!node.textContent.trim()) return;
-    const fragment = document.createDocumentFragment();
-    node.textContent.split(/([ \t\n\r]+)/).filter(Boolean).forEach((token) => {
-      if (!token.trim()) {
-        fragment.append(token);
-        return;
-      }
-      const word = document.createElement("span");
-      word.className = "heading-reveal__word";
-      word.setAttribute("aria-hidden", "true");
-      const characters = segmenter
-        ? Array.from(segmenter.segment(token), ({ segment }) => segment)
-        : Array.from(token);
-      characters.forEach((character) => {
-        const letter = document.createElement("span");
-        letter.className = "heading-reveal__letter";
-        letter.style.setProperty("--letter-delay", `${Math.min(index++, 52) * 13}ms`);
-        letter.textContent = character;
-        word.append(letter);
-      });
-      words.push(word);
-      fragment.append(word);
-    });
-    node.replaceWith(fragment);
-  });
-
-  heading.setAttribute("aria-label", spokenTitle);
-  const cleanupDelay = 670 + Math.min(index, 52) * 13;
-  const timer = window.setTimeout(restoreHeading, cleanupDelay);
-  headingCleanups.set(heading, restoreHeading);
-
-  function restoreHeading() {
-    window.clearTimeout(timer);
-    words.forEach((word) => word.replaceWith(document.createTextNode(word.textContent)));
-    heading.normalize();
-    if (previousLabel === null) heading.removeAttribute("aria-label");
-    else heading.setAttribute("aria-label", previousLabel);
-    headingCleanups.delete(heading);
-  }
+  heading.classList.add("editorial-heading-reveal");
 }
 
 if ("IntersectionObserver" in window && !reduceMotion) {
-  const headings = document.querySelectorAll("main > section h2, .hero__content h1, .concierge-hero h1");
+  const headings = document.querySelectorAll("main h1, main h2");
   const revealTargets = document.querySelectorAll([
     "[data-reveal], .concierge-page .eyebrow, .hero__content > .eyebrow, .hero__intro, .hero__actions, .hero__tags",
     ".about__eyebrow, .feature-card, .about__portrait",
@@ -745,6 +688,7 @@ if ("IntersectionObserver" in window && !reduceMotion) {
     ".home-faq__intro > .eyebrow, .home-faq__intro > p:not(.eyebrow), .home-faq__aside, .home-faq__item",
     ".final-contact__content > .eyebrow, .final-contact__intro, .final-contact__actions, .site-footer__main > *"
   ].join(","));
+  const headingSet = new Set(headings);
 
   const revealObserver = new IntersectionObserver((entries, observer) => {
     const sectionOrder = new Map();
@@ -756,19 +700,25 @@ if ("IntersectionObserver" in window && !reduceMotion) {
       } else {
         const section = target.closest("section, footer");
         const order = sectionOrder.get(section) || 0;
-        target.style.setProperty("--reveal-delay", `${Math.min(order, 4) * 55}ms`);
+        target.style.setProperty("--reveal-delay", `${Math.min(order, 2) * 35}ms`);
         target.classList.add("is-visible");
         sectionOrder.set(section, order + 1);
       }
       observer.unobserve(target);
     });
-  }, { rootMargin: "0px 0px -64px 0px" });
+  }, { rootMargin: "0px 0px 24px 0px" });
 
   headings.forEach((heading) => {
-    heading.classList.add("heading-awaiting");
-    revealObserver.observe(heading);
+    const rect = heading.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      revealHeading(heading);
+    } else {
+      heading.classList.add("heading-awaiting");
+      revealObserver.observe(heading);
+    }
   });
   revealTargets.forEach((element) => {
+    if (headingSet.has(element)) return;
     element.classList.add("reveal");
     revealObserver.observe(element);
   });
