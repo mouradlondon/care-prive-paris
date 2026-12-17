@@ -1432,19 +1432,28 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 .home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled){transition:none;transform:none}
 }
 
-/* Medical network — softly diffused diagonal daylight with scroll parallax. */
+/* Medical network — cinematic chocolate, restrained reflected champagne light. */
 .home-page #reseau-medical.medical-network{
- background:radial-gradient(ellipse at 82% 12%,rgba(232,208,160,.07),transparent 55%),var(--chocolate);
+ background:#28150f;
 }
 .home-page .medical-network__light{
  position:absolute;inset:-100px;pointer-events:none;z-index:-2;
  background:
- linear-gradient(127deg,transparent 12%,rgba(230,199,151,.025) 19%,rgba(255,240,209,.12) 29%,rgba(255,247,231,.19) 35%,rgba(237,209,164,.075) 46%,transparent 61%),
- radial-gradient(ellipse 52% 64% at 15% 7%,rgba(255,239,211,.15),transparent 80%);
- filter:blur(26px);
+ radial-gradient(ellipse 42% 62% at 23% 4%,rgba(219,180,121,.095),rgba(180,127,74,.035) 47%,transparent 80%),
+ radial-gradient(ellipse 31% 54% at 88% 72%,rgba(202,161,101,.09),transparent 78%),
+ radial-gradient(ellipse 68% 95% at 48% 48%,rgba(98,55,30,.15),transparent 85%);
+ filter:blur(35px);
  transform:translate3d(var(--network-light-x,0px),var(--network-light-y,0px),0);
 }
+.home-page #reseau-medical.medical-network::before{
+ border-color:rgba(232,208,160,.14);
+ box-shadow:0 0 28px rgba(224,187,126,.045),inset 0 0 24px rgba(224,187,126,.025);
+}
+.home-page #reseau-medical.medical-network::after{border-color:rgba(232,208,160,.10)}
 @media(max-width:849px){
- .home-page .medical-network__light{inset:-65px;background:linear-gradient(127deg,transparent 8%,rgba(255,242,215,.15) 28%,rgba(255,247,231,.17) 36%,rgba(237,209,164,.06) 47%,transparent 65%),radial-gradient(ellipse 60% 38% at 12% 8%,rgba(255,239,211,.13),transparent 80%);filter:blur(22px)}
+ .home-page .medical-network__light{inset:-65px;filter:blur(28px);background:
+ radial-gradient(ellipse 67% 36% at 22% 8%,rgba(219,180,121,.085),transparent 85%),
+ radial-gradient(ellipse 55% 30% at 92% 72%,rgba(202,161,101,.075),transparent 82%),
+ radial-gradient(ellipse 70% 80% at 50% 50%,rgba(98,55,30,.12),transparent 85%)}
 }
 @media(prefers-reduced-motion:reduce){.home-page .medical-network__light{transform:none}}
