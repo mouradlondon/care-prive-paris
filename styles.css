@@ -1506,3 +1506,26 @@ body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.sit
 .home-page .hero__shade{
  background:linear-gradient(90deg,rgba(40,21,15,.76) 0%,rgba(40,21,15,.54) 32%,rgba(40,21,15,.21) 64%,rgba(40,21,15,.06) 100%),linear-gradient(0deg,rgba(40,21,15,.30),transparent 35%);
 }
+
+/* Site-wide satin gold typography — exact approved home palette; never affects CTAs. */
+:root{
+ --site-satin-gold:linear-gradient(112deg,#927344 0%,#b09260 35%,#e1d4b9 52%,#bca172 65%,#94764b 100%);
+ --site-satin-light:linear-gradient(112deg,#c7a66f 0%,#e4cfaa 38%,#fffaf0 52%,#e3cda5 67%,#c6a46d 100%);
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ body main :is(h1,h2,h3) .h2-accent,
+ body main :is(.care-service__number,.concierge-step__number,.individual-number,.pro-num,.pro-index__num,.network-step__number,.about-founder__number,.app-feature-number){
+  background-image:var(--site-satin-gold);
+  background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ }
+ body main :is(.medical-network,.final-contact,.concierge-annual,.concierge-privacy,.individual-membership,.individual-audience,.pro-hotel,.spec-other,.network-language,.about-vision,.app-security) :is(h1,h2,h3) .h2-accent,
+ body main :is(.concierge-annual,.individual-membership,.pro-hotel) :is(.concierge-step__number,.individual-number,.pro-num){
+  background-image:var(--site-satin-light);
+ }
+}
+@media(forced-colors:active){
+ body main :is(h1,h2,h3) .h2-accent,
+ body main :is(.care-service__number,.concierge-step__number,.individual-number,.pro-num,.pro-index__num,.network-step__number,.about-founder__number,.app-feature-number){
+  background-image:none;-webkit-text-fill-color:currentColor;
+ }
+}
