@@ -769,7 +769,7 @@ window.addEventListener("storage", (event) => {
  const originalLight=original?.querySelector(".medical-network__light");
  if(originalLight)pairs.push([original,originalLight]);
  for(const section of sections){
-  if(section.closest("footer"))continue;
+  if(section.closest("footer") || section.matches(".home-page main .final-contact"))continue;
   const clip=document.createElement("div"),light=document.createElement("div");
   clip.className="site-ambient-clip";clip.setAttribute("aria-hidden","true");
   light.className="site-ambient-light";clip.append(light);section.append(clip);pairs.push([section,light]);
