@@ -261,3 +261,14 @@
  box-shadow:0 5px 16px rgba(12,5,2,.12);
  }
 }
+
+/* Continuous chocolate canvas: annual deck and privacy share one ambient light. */
+body.concierge-detail-page main .concierge-continuous-dark{
+ position:relative;isolation:isolate;background:#28150f;
+}
+body.concierge-detail-page main .concierge-continuous-dark>:is(.concierge-annual,.concierge-privacy){
+ background:transparent;border:0;
+}
+body.concierge-detail-page main .concierge-continuous-dark>.concierge-annual{isolation:auto}
+body.concierge-detail-page main .concierge-continuous-dark>.concierge-privacy{isolation:auto}
+body.concierge-detail-page main .concierge-continuous-dark>.site-ambient-clip{z-index:-2}

@@ -813,7 +813,7 @@ window.addEventListener("storage", (event) => {
 /* Shared ambient light: identical approved homepage treatment, clipped independently of content. */
 (()=>{
  const selector="main :is(.final-contact,.concierge-annual,.concierge-privacy,.individual-membership,.individual-audience,.pro-hotel,.spec-other,.network-language,.about-vision,.app-security,.app-brand-visual,.app-preview__visual,.home-faq__aside)";
- const sections=[...document.querySelectorAll(selector)];
+ const sections=[...document.querySelectorAll(selector+", main .concierge-continuous-dark")].filter(section=>!section.matches(".concierge-continuous-dark > .concierge-annual, .concierge-continuous-dark > .concierge-privacy"));
  const pairs=[];
  const original=document.querySelector(".home-page #reseau-medical");
  const originalLight=original?.querySelector(".medical-network__light");
