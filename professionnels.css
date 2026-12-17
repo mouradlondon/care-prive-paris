@@ -83,14 +83,14 @@
 }
 .pro-hotel__tiles { column-gap:clamp(24px,3.5vw,54px); padding-inline:clamp(20px,5vw,80px); }
 .pro-hotel__tile { transform:translate3d(var(--pro-tile-x,0px),0,0); }
-.pro-partner { background:#e4d9ca; }
+.pro-partner { background:#faf6ef; }
 .pro-partner::before { inset:7% 9% -65%; border-color:rgba(143,109,76,.26); }
 .pro-partner::after { inset:11% 12% -65%; border-color:rgba(143,109,76,.20); }
 .pro-partner__timeline { gap:clamp(18px,3vw,44px); padding-top:38px; }
 .pro-partner__timeline::before,.pro-partner__timeline::after { left:16.66%; width:66.66%; top:0; }
 .pro-partner__timeline::after { height:2px; }
 .pro-partner__step { background:#f9f5ee; border:1px solid #d8c9b7; border-radius:14px; padding:clamp(26px,3vw,44px); display:grid; grid-template-rows:auto auto 1fr; gap:18px; min-height:300px; box-shadow:0 14px 40px rgba(66,43,28,.045); }
-.pro-partner__dot { top:-45px; left:calc(50% - 7px); width:14px;height:14px; background:#94765b; box-shadow:0 0 0 6px #e4d9ca,0 0 0 7px #bda58c; }
+.pro-partner__dot { top:-45px; left:calc(50% - 7px); width:14px;height:14px; background:#94765b; box-shadow:0 0 0 6px #faf6ef,0 0 0 7px #bda58c; }
 .professionals-page .pro-partner__step h3 { margin:0; font-size:clamp(26px,2.65vw,38px); min-height:2.3em; text-wrap:balance; }
 .pro-partner__step p { line-height:1.65; }
 @media(max-width:1100px){ .pro-sport__track { grid-template-columns:repeat(3,minmax(0,1fr)); } }
@@ -119,7 +119,7 @@
 .pro-hotel__tile:nth-child(4){grid-column:2 / span 2;}
 .pro-hotel__tile:nth-child(5){grid-column:4 / span 2;}
 .professionals-page .pro-hotel__tile h3 { font-size:clamp(24px,2.35vw,36px); overflow-wrap:break-word; text-wrap:balance; }
-.pro-partner--editorial { display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:clamp(36px,6vw,90px); align-items:center; background:#e4d9ca; }
+.pro-partner--editorial { display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:clamp(36px,6vw,90px); align-items:center; background:#faf6ef; }
 .pro-partner--editorial .pro-partner__heading { text-align:left; margin:0; }
 .pro-partner--editorial .pro-partner__heading .eyebrow { justify-content:flex-start; }
 .pro-partner--editorial .concierge-lead { margin-inline:0; }
