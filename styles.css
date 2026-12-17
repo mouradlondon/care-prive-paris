@@ -1476,3 +1476,13 @@ body main .site-ambient-clip{
  position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-2;border-radius:inherit;
 }
 body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.site-ambient-clip{z-index:-1}
+
+/* Client artwork trial — homepage medical network only. Keep the approved shared lighting elsewhere. */
+.home-page #reseau-medical.medical-network>.medical-network__light{
+ background:linear-gradient(115deg,rgba(24,12,8,.39),rgba(24,12,8,.24)),url("/assets/medical-network-wall-test.webp") 50% 45% / cover no-repeat;
+ filter:none;
+}
+.home-page #reseau-medical.medical-network>.medical-network__light::before{display:none}
+@media(max-width:849px){
+ .home-page #reseau-medical.medical-network>.medical-network__light{background-position:43% 40%}
+}
