@@ -840,8 +840,10 @@ html[lang="fr"] .care-process__step:first-child h3 {
 
 @media (min-width: 850px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
   .specialties.is-orbital {
-    min-height: calc(300svh + 2 * var(--section-space));
-    padding-block: var(--section-space);
+    /* Keep the full 200svh orbital scroll distance; trim only entry/exit whitespace. */
+    --orbit-section-inset: clamp(20px, 2.5vw, 36px);
+    min-height: calc(300svh + 2 * var(--orbit-section-inset));
+    padding-block: var(--orbit-section-inset);
   }
   .is-orbital .specialties__stage { position: sticky; top: 0; height: 100svh; }
   .is-orbital .specialties__layout { height: 100%; padding-block: 0; gap: clamp(18px, 4vw, 64px); }
