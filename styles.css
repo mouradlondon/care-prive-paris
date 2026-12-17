@@ -1601,3 +1601,43 @@ body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individ
 body.home-page main .final-contact .button :is(span,svg){color:inherit;-webkit-text-fill-color:currentColor}
 body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .button:disabled,body.home-page main .final-contact .button:disabled{opacity:.62;cursor:not-allowed}
 body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.button,.care-services__cta):focus-visible{outline:2px solid #fff;outline-offset:4px}
+
+/* Pure Outline — all content and footer CTAs, never header/navigation controls.
+   Context tokens: chocolate on ivory/beige; soft white on chocolate/photos. */
+body{
+ --outline-cta-ink:#321a12;
+ --outline-cta-border:rgba(50,26,18,.48);
+ --outline-cta-hover-border:rgba(50,26,18,.85);
+}
+body :is(.hero,.medical-network,.final-contact,.concierge-annual,.concierge-privacy,.individual-membership,.individual-audience--immersive,.pro-sport__stage,.pro-hotel,.spec-other,.network-language,.about-vision,.app-security,.site-footer){
+ --outline-cta-ink:#fff;
+ --outline-cta-border:rgba(255,255,255,.65);
+ --outline-cta-hover-border:rgba(255,255,255,.95);
+}
+body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta):not(.header-contact),
+body footer .site-footer__contact-link{
+ background:transparent!important;
+ color:var(--outline-cta-ink)!important;
+ border:1px solid var(--outline-cta-border)!important;
+ box-shadow:none!important;
+ text-shadow:none;
+ border-radius:999px;
+ transition:border-color .25s ease,opacity .25s ease,transform .25s ease;
+}
+body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta):not(.header-contact):is(:hover,:active,:focus-visible),
+body footer .site-footer__contact-link:is(:hover,:active,:focus-visible){
+ background:transparent!important;
+ color:var(--outline-cta-ink)!important;
+ border-color:var(--outline-cta-hover-border)!important;
+ box-shadow:none!important;
+ transform:none;
+}
+body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta):not(.header-contact) :is(span,svg),
+body footer .site-footer__contact-link :is(span,svg){color:inherit;-webkit-text-fill-color:currentColor}
+body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta):not(.header-contact):focus-visible,
+body footer .site-footer__contact-link:focus-visible{outline:2px solid var(--outline-cta-ink);outline-offset:4px}
+body main :is(.button,.care-services__cta):disabled{opacity:.62;cursor:not-allowed}
+body footer .site-footer__contact-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 18px;text-decoration:none}
+@media(prefers-reduced-motion:reduce){
+ body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta),body footer .site-footer__contact-link{transition:none}
+}
