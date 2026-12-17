@@ -1405,3 +1405,29 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 .home-page .home-heading-blur{animation:home-optical-reveal 650ms cubic-bezier(.22,1,.36,1) both}
 @keyframes home-optical-reveal{from{opacity:0;filter:blur(7px);transform:translate3d(0,9px,0)}to{opacity:1;filter:blur(0);transform:none}}
 }
+
+/* Home only: consistent satin champagne CTA finish with subtle raised relief. */
+.home-page{
+ --home-cta-gold:linear-gradient(115deg,#b89b68 0%,#d7c29a 38%,#f5efe2 54%,#d8c5a1 73%,#c0a575 100%);
+ --home-cta-gold-hover:linear-gradient(115deg,#c2a775 0%,#e3d2b2 42%,#fffaf0 55%,#e0cbaa 78%,#c8ae81 100%);
+ --home-cta-relief:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(112,83,45,.16),0 2px 0 rgba(122,91,49,.18),0 4px 10px rgba(50,26,18,.10);
+}
+.home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled),
+.home-page .hero__actions > .button--gold:first-child{
+ color:#321a12;background:var(--home-cta-gold);border-color:transparent;box-shadow:var(--home-cta-relief);
+ transition:background .25s ease,box-shadow .25s ease,transform .25s ease,color .25s ease;
+}
+.home-page .header-contact [data-i18n="contact"],.home-page .header-contact span[aria-hidden="true"],.home-page .header-contact .site-icon--arrow{color:inherit}
+.home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled):hover,
+.home-page .hero__actions > .button--gold:first-child:hover{
+ color:#321a12;background:var(--home-cta-gold-hover);border-color:transparent;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 3px 0 rgba(122,91,49,.15),0 6px 14px rgba(50,26,18,.13);transform:translateY(-1px);
+}
+.home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled):active{
+ transform:translateY(1px);box-shadow:inset 0 1px 2px rgba(112,83,45,.18),0 1px 3px rgba(50,26,18,.08);
+}
+.home-page .medical-network__cta:focus-visible{color:#321a12;background:var(--home-cta-gold-hover)}
+.home-page .button:disabled{background:var(--home-cta-gold);color:#321a12;border-color:transparent;box-shadow:none;opacity:.5;cursor:not-allowed}
+@media(prefers-reduced-motion:reduce){
+.home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled){transition:none;transform:none}
+}
