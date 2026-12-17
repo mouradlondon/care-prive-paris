@@ -109,14 +109,23 @@
  .individuals-page .individual-challenge h3 { min-height: 0; }
 }
 
-/* Individuals: one ivory frosted-glass finish for needs and stacked services. */
+/* Individuals: genuine frosted ivory glass over a softly contrasted canvas. */
+.individuals-page .individual-challenges{
+ background:radial-gradient(ellipse at 20% 65%,#cbb9a3 0%,transparent 56%),radial-gradient(ellipse at 85% 18%,#f7f2ea 0%,transparent 55%),#e4dbce;
+}
+.individuals-page .individual-services{
+ background:radial-gradient(ellipse at 85% 35%,#d6c5af 0%,transparent 55%),radial-gradient(ellipse at 18% 75%,#e7dac8 0%,transparent 52%),#f1ece3;
+}
 .individuals-page .individual-challenge-grid .individual-challenge,
 .individuals-page .individual-service-stack .individual-service:nth-child(n){
- background:rgba(255,253,249,.68);
- border:1px solid rgba(143,109,76,.085);
- -webkit-backdrop-filter:blur(22px) saturate(110%);
- backdrop-filter:blur(22px) saturate(110%);
- box-shadow:0 12px 32px rgba(66,43,28,.075);
+ background:linear-gradient(145deg,rgba(255,253,249,.46),rgba(255,253,249,.24));
+ border:1px solid rgba(143,109,76,.065);
+ -webkit-backdrop-filter:blur(28px) saturate(115%);
+ backdrop-filter:blur(28px) saturate(115%);
+ box-shadow:0 12px 32px rgba(66,43,28,.085);
+}
+.individuals-page .individual-service-stack .individual-service:nth-child(n){
+ z-index:calc(var(--card-index,0) + 1);
 }
 .individuals-page .individual-service__top{
  border-bottom:1px solid rgba(143,109,76,.12);
@@ -124,8 +133,8 @@
 @media(max-width:849px){
  .individuals-page .individual-challenge-grid .individual-challenge,
  .individuals-page .individual-service-stack .individual-service:nth-child(n){
- -webkit-backdrop-filter:blur(16px) saturate(110%);
- backdrop-filter:blur(16px) saturate(110%);
- box-shadow:0 6px 18px rgba(66,43,28,.065);
+ -webkit-backdrop-filter:blur(22px) saturate(115%);
+ backdrop-filter:blur(22px) saturate(115%);
+ box-shadow:0 6px 18px rgba(66,43,28,.075);
  }
 }
