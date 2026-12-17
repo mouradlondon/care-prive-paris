@@ -1744,3 +1744,8 @@ body.home-page{
 body.home-page main > :is(.about,.care-services,.partners,.app-preview){background:var(--home-warm-ivory)}
 body.home-page main > :is(.pathways,.care-process,.home-faq){background:var(--home-cream-white)}
 body.home-page main > :is(.specialties,.founders){background:var(--home-ivory-white)}
+
+/* Homepage app preview: supplied photograph, without simulated phone or lighting. */
+body.home-page .app-preview .app-preview__visual::before{content:none;display:none}
+body.home-page .app-preview .app-preview__visual>.site-ambient-clip{display:none}
+body.home-page .app-preview .app-preview__photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
