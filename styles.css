@@ -1684,3 +1684,29 @@ body :is(.site-header,.home-drawer-inner) .header-contact:is(:hover,:active,:foc
 body :is(.site-header,.home-drawer-inner) .header-contact :is(span,svg){color:inherit!important}
 body :is(.site-header,.home-drawer-inner) .header-contact:hover{border-color:rgba(50,26,18,.35)!important}
 body :is(.site-header,.home-drawer-inner) .header-contact:focus-visible{outline:2px solid #321a12;outline-offset:3px}
+
+/* Homepage FAQ trial — soft ivory and sand, with an editorial gold text link. */
+body.home-page .home-faq .home-faq__item{
+ background:#eee8df;border:1px solid rgba(143,109,76,.13);border-radius:14px;color:#321a12;
+ transition:background-color .25s ease,border-color .25s ease;
+}
+body.home-page .home-faq .home-faq__item:not([open]):hover{background:#e9e1d6;border-color:rgba(143,109,76,.25)}
+body.home-page .home-faq .home-faq__item[open]{background:#fffdf9;border-color:rgba(143,109,76,.25)}
+body.home-page .home-faq .home-faq__item summary{color:#321a12;background:transparent}
+body.home-page .home-faq .home-faq__indicator,
+body.home-page .home-faq .home-faq__item[open] .home-faq__indicator{
+ background:transparent;color:#745a44;border:1px solid rgba(116,90,68,.32);
+}
+body.home-page .home-faq .home-faq__contact-link{
+ display:inline-flex;align-items:center;gap:10px;max-width:100%;
+ color:#927344;font-size:15px;font-weight:700;line-height:1.5;
+ text-decoration:none;background:none;border:0;padding:0;margin:0;
+}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ body.home-page .home-faq .home-faq__contact-link>span:first-child{
+  background-image:var(--site-satin-gold);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+ }
+}
+body.home-page .home-faq .home-faq__contact-link:hover{text-decoration:underline;text-underline-offset:4px}
+body.home-page .home-faq .home-faq__contact-link:focus-visible{outline:2px solid #927344;outline-offset:4px}
+@media(forced-colors:active){body.home-page .home-faq .home-faq__contact-link>span:first-child{background-image:none;-webkit-text-fill-color:currentColor}}
