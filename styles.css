@@ -1562,11 +1562,23 @@ body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.sit
 
 /* Homepage-only immersive final contact photograph — no decorative light or motifs. */
 body.home-page main .final-contact{
- background:#28150f linear-gradient(rgba(40,21,15,.69),rgba(40,21,15,.69));
- background-image:linear-gradient(rgba(40,21,15,.69),rgba(40,21,15,.69)),url("/assets/14577d08284f4ff69430ee5160eb01ba.jpg");
+ background:#28150f linear-gradient(rgba(40,21,15,.82),rgba(40,21,15,.82));
+ background-image:linear-gradient(rgba(40,21,15,.82),rgba(40,21,15,.82)),url("/assets/14577d08284f4ff69430ee5160eb01ba.jpg");
  background-size:cover;
  background-position:center;
  background-repeat:no-repeat;
 }
 body.home-page main .final-contact::before,body.home-page main .final-contact::after{content:none;display:none}
 body.home-page main .final-contact>.site-ambient-clip{display:none}
+
+/* Subtle scroll-linked photo movement; oversized layer prevents exposed edges. */
+body.home-page main .final-contact::before{
+ content:"";display:block;position:absolute;inset:-48px 0;z-index:-1;
+ border:0;border-radius:0;pointer-events:none;
+ background:linear-gradient(rgba(40,21,15,.82),rgba(40,21,15,.82)),url("/assets/14577d08284f4ff69430ee5160eb01ba.jpg") center/cover no-repeat;
+ transform:translate3d(0,var(--final-photo-y,0px),0);
+}
+body.home-page main .final-contact{background:#28150f}
+@media(prefers-reduced-motion:reduce){
+ body.home-page main .final-contact::before{transform:none;inset:0}
+}

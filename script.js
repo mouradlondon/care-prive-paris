@@ -792,3 +792,22 @@ window.addEventListener("storage", (event) => {
  function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
  addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});motion.addEventListener("change",schedule);schedule();
 })();
+
+/* Homepage contact: restrained photographic parallax, independent of ambient lighting. */
+(()=>{
+ const section=document.querySelector(".home-page main .final-contact");
+ if(!section)return;
+ const motion=matchMedia("(prefers-reduced-motion: reduce)");
+ let frame=0;
+ function draw(){
+  frame=0;
+  if(motion.matches){section.style.removeProperty("--final-photo-y");return}
+  const rect=section.getBoundingClientRect(),vh=innerHeight||1;
+  if(rect.bottom<0||rect.top>vh)return;
+  const progress=Math.max(-1,Math.min(1,(vh/2-rect.top-rect.height/2)/((vh+rect.height)/2)));
+  const amplitude=innerWidth<850?20:40;
+  section.style.setProperty("--final-photo-y",(-progress*amplitude).toFixed(2)+"px");
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
+ addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});motion.addEventListener("change",schedule);schedule();
+})();
