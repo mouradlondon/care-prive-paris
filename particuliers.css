@@ -108,3 +108,24 @@
  .individual-challenge { min-height: 0; gap: 28px; }
  .individuals-page .individual-challenge h3 { min-height: 0; }
 }
+
+/* Individuals: one ivory frosted-glass finish for needs and stacked services. */
+.individuals-page .individual-challenge-grid .individual-challenge,
+.individuals-page .individual-service-stack .individual-service:nth-child(n){
+ background:rgba(255,253,249,.68);
+ border:1px solid rgba(143,109,76,.085);
+ -webkit-backdrop-filter:blur(22px) saturate(110%);
+ backdrop-filter:blur(22px) saturate(110%);
+ box-shadow:0 12px 32px rgba(66,43,28,.075);
+}
+.individuals-page .individual-service__top{
+ border-bottom:1px solid rgba(143,109,76,.12);
+}
+@media(max-width:849px){
+ .individuals-page .individual-challenge-grid .individual-challenge,
+ .individuals-page .individual-service-stack .individual-service:nth-child(n){
+ -webkit-backdrop-filter:blur(16px) saturate(110%);
+ backdrop-filter:blur(16px) saturate(110%);
+ box-shadow:0 6px 18px rgba(66,43,28,.065);
+ }
+}
