@@ -1431,3 +1431,12 @@ html{scroll-padding-top:var(--header-scroll-offset,130px)}
 @media(prefers-reduced-motion:reduce){
 .home-page :is(.button,.header-contact,.care-services__cta,.pathway-card__link,.medical-network__cta,.site-footer__contact-link):not(:disabled){transition:none;transform:none}
 }
+
+/* Medical network — soft diagonal curtain light, preserving the existing graphic arches. */
+.home-page #reseau-medical.medical-network{
+  background:
+    radial-gradient(ellipse 75% 95% at -8% -22%,rgba(255,243,220,.26) 0%,rgba(227,196,145,.13) 37%,transparent 76%),
+    linear-gradient(125deg,transparent 4%,rgba(246,223,184,.085) 21%,rgba(255,245,225,.055) 33%,transparent 58%),
+    radial-gradient(ellipse at 82% 12%,rgba(232,208,160,.07),transparent 55%),
+    var(--chocolate);
+}
