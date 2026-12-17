@@ -1576,10 +1576,28 @@ body main :is(.final-contact,.app-security)>.site-ambient-clip{display:none}
  body main :is(.final-contact,.app-security)::before{transform:none;inset:0}
 }
 
-/* Closing photographic sections only: restrained white-outline CTAs. */
-body main :is(.final-contact,.app-security) .button,
-body main :is(.final-contact,.app-security) .button:is(:hover,:active,:focus-visible,:disabled){
- color:#fff;background:transparent;border:1px solid #fff;box-shadow:none;transform:none;
+/* Photographic sections: white typography and fine translucent-white outline CTAs.
+   The homepage hero and all non-photographic sections retain their existing styles. */
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(h1,h2,h3),
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(h1,h2,h3) span,
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(h1,h2,h3) .h2-accent,
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(h1,h2,h3) .h2-accent span,
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .eyebrow,
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .eyebrow span,
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .eyebrow .site-icon{
+ color:#fff;
+ background-image:none;
+ -webkit-text-fill-color:currentColor;
 }
-body main :is(.final-contact,.app-security) .button:disabled{opacity:.62;cursor:not-allowed}
-body main :is(.final-contact,.app-security) .button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .eyebrow::before{color:#fff;border-color:rgba(255,255,255,.7)}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.concierge-lead,.final-contact__intro){color:#fff}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.button,.care-services__cta),
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.button,.care-services__cta):is(:hover,:active,:focus-visible,:disabled),
+body.home-page main .final-contact .button,
+body.home-page main .final-contact .button:is(:hover,:active,:focus-visible,:disabled){
+ color:#fff;background:transparent;border:1px solid rgba(255,255,255,.72);box-shadow:none;transform:none;
+}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.button,.care-services__cta) :is(span,svg),
+body.home-page main .final-contact .button :is(span,svg){color:inherit;-webkit-text-fill-color:currentColor}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) .button:disabled,body.home-page main .final-contact .button:disabled{opacity:.62;cursor:not-allowed}
+body main :is(.final-contact,.app-security,.pro-sport__stage,.pro-hotel,.individual-audience--immersive,.network-language) :is(.button,.care-services__cta):focus-visible{outline:2px solid #fff;outline-offset:4px}
