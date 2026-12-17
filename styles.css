@@ -1652,3 +1652,12 @@ body footer .site-footer__contact-link{display:inline-flex;align-items:center;ju
 @media(prefers-reduced-motion:reduce){
  body main :is(.button,.care-services__cta,.pathway-card__link,.medical-network__cta),body footer .site-footer__contact-link{transition:none}
 }
+
+/* Homepage hero: balanced typography, readable copy and matched outline CTAs. */
+.home-page .hero__content .eyebrow{color:#fff}
+.home-page .hero__content #hero-title{font-size:clamp(62px,6.7vw,96px);line-height:1.02;text-wrap:balance}
+.home-page .hero__content .hero__intro{max-width:100%;font-size:clamp(17px,1.35vw,20px);font-weight:400;line-height:1.6;color:#fff;text-wrap:balance}
+.home-page .hero__intro>span{display:block;text-wrap:balance}
+.home-page .hero__content .hero__actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,640px);margin-inline:auto;gap:12px}
+.home-page .hero__content .hero__actions>.button{width:100%;min-height:54px;padding:12px 20px;font-size:16px;font-weight:700;line-height:1.35;text-align:center;white-space:normal;justify-content:center}
+.home-page .hero__content .hero__actions>.button span{font-size:inherit}
