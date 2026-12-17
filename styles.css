@@ -1477,12 +1477,13 @@ body main .site-ambient-clip{
 }
 body main :is(.individual-audience--immersive,.pro-hotel,.network-language)>.site-ambient-clip{z-index:-1}
 
-/* Client artwork trial — homepage medical network only. Keep the approved shared lighting elsewhere. */
-.home-page #reseau-medical.medical-network>.medical-network__light{
- background:linear-gradient(115deg,rgba(24,12,8,.39),rgba(24,12,8,.24)),url("/assets/medical-network-wall-test.webp") 50% 45% / cover no-repeat;
- filter:none;
+/* Homepage medical network: restore approved dark light treatment, add fine unblurred material grain. */
+.home-page #reseau-medical.medical-network{
+ background-color:#28150f;
 }
-.home-page #reseau-medical.medical-network>.medical-network__light::before{display:none}
-@media(max-width:849px){
- .home-page #reseau-medical.medical-network>.medical-network__light{background-position:43% 40%}
+.home-page #reseau-medical.medical-network>.medical-network__grain{
+ position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 256 256'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.68' numOctaves='3' stitchTiles='stitch' result='noise'/%3E%3CfeColorMatrix in='noise' type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)'/%3E%3C/svg%3E");
+ background-repeat:repeat;background-size:256px 256px;
+ opacity:.13;mix-blend-mode:soft-light;
 }
