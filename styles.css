@@ -1575,3 +1575,11 @@ body main :is(.final-contact,.app-security)>.site-ambient-clip{display:none}
 @media(prefers-reduced-motion:reduce){
  body main :is(.final-contact,.app-security)::before{transform:none;inset:0}
 }
+
+/* Closing photographic sections only: restrained white-outline CTAs. */
+body main :is(.final-contact,.app-security) .button,
+body main :is(.final-contact,.app-security) .button:is(:hover,:active,:focus-visible,:disabled){
+ color:#fff;background:transparent;border:1px solid #fff;box-shadow:none;transform:none;
+}
+body main :is(.final-contact,.app-security) .button:disabled{opacity:.62;cursor:not-allowed}
+body main :is(.final-contact,.app-security) .button:focus-visible{outline:2px solid #fff;outline-offset:4px}
