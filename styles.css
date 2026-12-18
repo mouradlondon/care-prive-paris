@@ -1945,3 +1945,25 @@ body.home-page #top.hero .hero__shade {
 @media(prefers-reduced-motion:reduce) {
  body.home-page #top.hero .hero__video {display:none}
 }
+
+
+/* Homepage founders — approved scroll-driven zoom, independently on both photographs. */
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion: no-preference) {
+  body.home-page #fondatrices :is(.founders__portrait,.founders__session).reveal {
+   opacity:1;filter:none;transform:none;transition:none;overflow:hidden;
+  }
+  body.home-page #fondatrices .founders__portrait.reveal {view-timeline-name:--care-founders-portrait;view-timeline-axis:block}
+  body.home-page #fondatrices .founders__session.reveal {view-timeline-name:--care-founders-session;view-timeline-axis:block}
+  body.home-page #fondatrices :is(.founders__portrait,.founders__session).reveal img {
+   animation:care-about-zoom linear both;
+   animation-range:entry 0% entry 100%;
+   transform-origin:50% 50%;
+  }
+  body.home-page #fondatrices .founders__portrait.reveal img {animation-timeline:--care-founders-portrait;animation-range:entry 0% entry 100%}
+  body.home-page #fondatrices .founders__session.reveal img {animation-timeline:--care-founders-session;animation-range:entry 0% entry 100%}
+  @media(max-width:850px) {
+   body.home-page #fondatrices :is(.founders__portrait,.founders__session).reveal img {animation-range:entry 0% entry 90%}
+  }
+ }
+}
