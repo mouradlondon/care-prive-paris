@@ -1822,7 +1822,7 @@ body main :is(.final-contact .final-contact__actions > a.button.button--gold:fir
 }
 
 
-/* Homepage about — scroll-linked editorial curtain and staggered composition.
+/* Homepage about — scroll-linked photographic zoom and staggered composition.
    The existing reveal remains a fallback where scroll timelines are unavailable. */
 @supports (animation-timeline: view()) {
  @media (prefers-reduced-motion: no-preference) {
@@ -1832,16 +1832,16 @@ body main :is(.final-contact .final-contact__actions > a.button.button--gold:fir
    view-timeline-name:--care-about-photo;view-timeline-axis:block;
   }
   body.home-page #accompagnement .about__portrait.reveal img {
-   animation:care-about-mask linear both;
+   animation:care-about-zoom linear both;
    animation-timeline:--care-about-photo;
    animation-range:entry 0% entry 100%;
    transform-origin:50% 65%;
   }
-  @keyframes care-about-mask {
-   0% {clip-path:inset(100% 0 0 0);transform:scale(1.28)}
-   15% {clip-path:inset(94% 0 0 0);transform:scale(1.25)}
-   65% {clip-path:inset(30% 0 0 0);transform:scale(1.09)}
-   100% {clip-path:inset(0 0 0 0);transform:scale(1)}
+  @keyframes care-about-zoom {
+   0% {transform:scale(1.28)}
+   15% {transform:scale(1.25)}
+   65% {transform:scale(1.09)}
+   100% {transform:scale(1)}
   }
   body.home-page #accompagnement .feature-card.reveal {
    opacity:1;filter:none;transform:none;transition:none;
