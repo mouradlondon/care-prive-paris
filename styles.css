@@ -1783,3 +1783,50 @@ body.home-page .site-header.is-home-at-top :is(a,button):focus-visible{outline-c
 html:has(> body.home-page){scrollbar-width:none;scrollbar-gutter:auto}
 html:has(> body.home-page)::-webkit-scrollbar{display:none}
 body.home-page{overflow-x:clip}
+
+/* Homepage closing CTA, primary button only: satin gold rim with a slow travelling highlight. */
+@property --home-cta-light-angle{
+ syntax:"<angle>";
+ initial-value:0deg;
+ inherits:false;
+}
+body.home-page main .final-contact .final-contact__actions > a.button.button--gold{
+ position:relative;
+ isolation:isolate;
+ border-color:#c7a66f!important;
+}
+@supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold{
+  border-color:transparent!important;
+ }
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before,
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
+  content:"";
+  position:absolute;
+  inset:-1px;
+  padding:1px;
+  border-radius:inherit;
+  pointer-events:none;
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask-composite:exclude;
+ }
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before{
+  background:var(--site-satin-light);
+  opacity:.8;
+ }
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
+  background:conic-gradient(from var(--home-cta-light-angle,0deg),transparent 0deg 305deg,#e4cfaa 329deg,#fffaf0 342deg,#e3cda5 352deg,transparent 360deg);
+  animation:home-cta-rim-light 5s linear infinite;
+ }
+ @keyframes home-cta-rim-light{to{--home-cta-light-angle:360deg}}
+ @media(prefers-reduced-motion:reduce){
+  body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{animation:none;opacity:0}
+ }
+}
+@media(forced-colors:active){
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold{border-color:ButtonText!important}
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before,
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{display:none}
+}
