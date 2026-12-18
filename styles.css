@@ -1784,46 +1784,31 @@ html:has(> body.home-page){scrollbar-width:none;scrollbar-gutter:auto}
 html:has(> body.home-page)::-webkit-scrollbar{display:none}
 body.home-page{overflow-x:clip}
 
-/* Homepage closing CTA, primary button only: satin gold rim with a slow travelling highlight. */
-@property --home-cta-light-angle{
- syntax:"<angle>";
- initial-value:0deg;
- inherits:false;
-}
+/* Homepage closing CTA: approved satin rim plus a distinct orbiting firefly. */
 body.home-page main .final-contact .final-contact__actions > a.button.button--gold{
- position:relative;
- isolation:isolate;
- border-color:#c7a66f!important;
+ position:relative;isolation:isolate;border-color:#c7a66f!important;overflow:visible;
 }
 @supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold{
-  border-color:transparent!important;
- }
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before,
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
-  content:"";
-  position:absolute;
-  inset:-1px;
-  padding:1px;
-  border-radius:inherit;
-  pointer-events:none;
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold{border-color:transparent!important}
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before{
+  content:"";position:absolute;inset:-1px;padding:1px;border-radius:inherit;pointer-events:none;
   -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
   -webkit-mask-composite:xor;
-  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
-  mask-composite:exclude;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;
+  background:var(--site-satin-light);opacity:.8;
  }
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before{
-  background:var(--site-satin-light);
-  opacity:.8;
- }
+}
+@supports (offset-path: inset(0 round 999px)){
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
-  background:conic-gradient(from var(--home-cta-light-angle,0deg),transparent 0deg 305deg,#e4cfaa 329deg,#fffaf0 342deg,#e3cda5 352deg,transparent 360deg);
-  animation:home-cta-rim-light 5s linear infinite;
+  content:"";position:absolute;inset:0 auto auto 0;width:7px;height:7px;border-radius:50%;
+  background:#fffaf0;box-shadow:0 0 5px 2px #fff2c8,0 0 13px 4px rgba(231,190,109,.8),0 0 22px 5px rgba(199,166,111,.3);
+  pointer-events:none;z-index:2;offset-path:inset(0 round 999px);offset-anchor:center;offset-rotate:0deg;
+  animation:home-cta-firefly 3.6s linear infinite;
  }
- @keyframes home-cta-rim-light{to{--home-cta-light-angle:360deg}}
- @media(prefers-reduced-motion:reduce){
-  body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{animation:none;opacity:0}
- }
+ @keyframes home-cta-firefly{from{offset-distance:0%}to{offset-distance:100%}}
+}
+@media(prefers-reduced-motion:reduce){
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{display:none;animation:none}
 }
 @media(forced-colors:active){
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold{border-color:ButtonText!important}
