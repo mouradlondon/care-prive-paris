@@ -817,3 +817,25 @@ window.addEventListener("storage", (event) => {
  function schedule(){if(!frame)frame=requestAnimationFrame(draw)}
  addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});motion.addEventListener("change",schedule);schedule();
 })();
+
+/* Homepage header appearance only; leave the shared fixed-header geometry untouched. */
+(()=>{
+ if(!document.body.classList.contains("home-page"))return;
+ const header=document.querySelector(".site-header"),logo=header?.querySelector(".brand img");
+ if(!header||!logo)return;
+ const normal=logo.getAttribute("src"),light="/assets/logo-care-prive-ivoire.svg";
+ let frame=0;
+ function sync(){
+  frame=0;
+  if(document.documentElement.classList.contains("mobile-drawer-locked"))return;
+  const atTop=window.scrollY<=12;
+  header.classList.toggle("is-home-at-top",atTop);
+  const next=atTop?light:normal;
+  if(logo.getAttribute("src")!==next)logo.setAttribute("src",next);
+ }
+ function schedule(){if(!frame)frame=requestAnimationFrame(sync)}
+ addEventListener("scroll",schedule,{passive:true});
+ addEventListener("pageshow",schedule);
+ new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:["class"]});
+ sync();
+})();
