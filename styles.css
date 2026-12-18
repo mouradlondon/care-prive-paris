@@ -1784,3 +1784,9 @@ body.home-page main > .hero{
  border-bottom-left-radius:clamp(22px,4vw,64px);
  border-bottom-right-radius:clamp(22px,4vw,64px);
 }
+
+/* Homepage only: remove the native scrollbar gutter for a symmetric full-bleed hero.
+   Keep vertical scrolling, Lenis, keyboard navigation and sticky sections intact. */
+html:has(> body.home-page){scrollbar-width:none;scrollbar-gutter:auto}
+html:has(> body.home-page)::-webkit-scrollbar{display:none}
+body.home-page{overflow-x:clip}
