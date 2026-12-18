@@ -1820,3 +1820,46 @@ body main :is(.final-contact .final-contact__actions > a.button.button--gold:fir
  body main :is(.final-contact .final-contact__actions > a.button.button--gold:first-child,.app-security .app-audience > a.button.button--gold,.spec-other .spec-other__copy > a.care-services__cta,.home-page .hero__actions > a.button.button--gold:first-child)::before,
  body main :is(.final-contact .final-contact__actions > a.button.button--gold:first-child,.app-security .app-audience > a.button.button--gold,.spec-other .spec-other__copy > a.care-services__cta,.home-page .hero__actions > a.button.button--gold:first-child)::after{display:none}
 }
+
+
+/* Homepage about — editorial mask reveal, using the existing visibility observer. */
+@media (prefers-reduced-motion: no-preference) {
+  body.home-page #accompagnement .about__portrait.reveal {
+    opacity: 1; filter: none; transform: none;
+  }
+  body.home-page #accompagnement .about__portrait.reveal img {
+    clip-path: inset(100% 0 0 0);
+    transform: scale(1.12);
+    transform-origin: 50% 50%;
+    transition: clip-path 1500ms cubic-bezier(.22,1,.36,1),
+                transform 1900ms cubic-bezier(.22,1,.36,1);
+  }
+  body.home-page #accompagnement .about__portrait.reveal.is-visible img {
+    clip-path: inset(0 0 0 0);
+    transform: scale(1);
+  }
+  body.home-page #accompagnement .feature-card.reveal {
+    opacity: 0; filter: none; transform: translate3d(0,16px,0);
+    transition: opacity 1000ms cubic-bezier(.22,1,.36,1),
+                transform 1200ms cubic-bezier(.22,1,.36,1);
+    transition-delay: var(--about-card-delay, 0ms);
+  }
+  body.home-page #accompagnement .feature-card--appointment { --about-card-delay: 180ms; }
+  body.home-page #accompagnement .feature-card--whatsapp { --about-card-delay: 340ms; }
+  body.home-page #accompagnement .feature-card--bilingual { --about-card-delay: 500ms; }
+  body.home-page #accompagnement .feature-card--privacy { --about-card-delay: 660ms; }
+  body.home-page #accompagnement .feature-card.reveal.is-visible,
+  body.home-page #accompagnement .feature-card.reveal:focus-within {
+    opacity: 1; transform: none;
+  }
+  @media (max-width: 700px) {
+    body.home-page #accompagnement .about__portrait.reveal img {
+      transition-duration: 1100ms, 1500ms;
+    }
+    body.home-page #accompagnement .feature-card.reveal { transition-delay: 60ms; }
+    body.home-page #accompagnement :is(.feature-card--whatsapp,.feature-card--privacy).reveal { transition-delay: 180ms; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.home-page #accompagnement .about__portrait img { clip-path: none; transform: none; transition: none; }
+}
