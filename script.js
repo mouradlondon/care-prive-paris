@@ -621,7 +621,7 @@ function syncSmoothScroll() {
   smoothScroll = new window.Lenis({
     autoRaf: true,
     smoothWheel: true,
-    lerp: 0.07,
+    lerp: 0.055,
     wheelMultiplier: 1,
     infinite: false,
     anchors: { offset: -24 }
