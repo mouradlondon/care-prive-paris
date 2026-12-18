@@ -23,13 +23,12 @@
     <main>
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero__image hero__image--video" aria-hidden="true">
-          <video class="hero__video" autoplay muted loop playsinline webkit-playsinline preload="auto" tabindex="-1">
+          <video class="hero__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="/assets/69b46282bd470b5c6dbd8d42_bg.webp" tabindex="-1">
             <source src="/14962589_1920_1080_60fps.mp4" type="video/mp4" />
           </video>
           <script>
             (() => {
               const video = document.currentScript.previousElementSibling;
-              const layer = video.parentElement;
               const motion = matchMedia("(prefers-reduced-motion: reduce)");
               let pending = false;
               const resume = () => {
@@ -38,11 +37,9 @@
                 video.muted = true;
                 video.playsInline = true;
                 pending = true;
-                Promise.resolve(video.play()).catch(() => {}).finally(() => { pending = false; });
+                video.play().catch(() => {}).finally(() => { pending = false; });
               };
-              video.addEventListener("playing", () => layer.classList.add("is-video-playing"));
-              video.addEventListener("loadeddata", resume);
-              video.addEventListener("canplay", resume);
+              ["loadeddata", "canplay", "pause"].forEach(event => video.addEventListener(event, resume));
               window.addEventListener("pageshow", resume);
               document.addEventListener("visibilitychange", resume);
               document.addEventListener("pointerdown", resume, { passive: true });
