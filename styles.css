@@ -1777,3 +1777,10 @@ body.home-page .site-header.is-home-at-top .header-contact:hover{border-color:rg
 body.home-page .site-header.is-home-at-top .home-menu-toggle{color:#fffdf9}
 body.home-page .site-header.is-home-at-top :is(a,button):focus-visible{outline-color:#fffdf9}
 @media(prefers-reduced-motion:reduce){body.home-page .site-header{transition:none}}
+
+/* Homepage hero: soft lower corners over the next section's warm ivory. */
+body.home-page main{background:#f5f0e9}
+body.home-page main > .hero{
+ border-bottom-left-radius:clamp(22px,4vw,64px);
+ border-bottom-right-radius:clamp(22px,4vw,64px);
+}
