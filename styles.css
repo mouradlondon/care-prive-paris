@@ -1806,8 +1806,8 @@ body.home-page main .final-contact .final-contact__actions > a.button.button--go
   background:var(--site-satin-light);opacity:.8;
  }
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
-  padding:2px;
-  background:conic-gradient(from var(--home-cta-beam-angle),transparent 0deg 245deg,rgba(199,166,111,0) 255deg,rgba(228,207,170,.38) 282deg,#f4dfb4 310deg,#fffaf0 326deg,#e4cfaa 342deg,rgba(199,166,111,0) 360deg);
+  padding:2.5px;
+  background:conic-gradient(from var(--home-cta-beam-angle),transparent 0deg 245deg,rgba(199,166,111,0) 255deg,rgba(228,207,170,.50) 282deg,#ffe6b3 310deg,#fffef8 326deg,#f3d6a0 342deg,rgba(199,166,111,0) 360deg);
   animation:home-cta-border-beam 5s linear infinite;
  }
  @keyframes home-cta-border-beam{from{--home-cta-beam-angle:0deg}to{--home-cta-beam-angle:360deg}}
