@@ -1822,44 +1822,48 @@ body main :is(.final-contact .final-contact__actions > a.button.button--gold:fir
 }
 
 
-/* Homepage about — editorial mask reveal, using the existing visibility observer. */
-@media (prefers-reduced-motion: no-preference) {
+/* Homepage about — scroll-linked editorial curtain and staggered composition.
+   The existing reveal remains a fallback where scroll timelines are unavailable. */
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion: no-preference) {
   body.home-page #accompagnement .about__portrait.reveal {
-    opacity: 1; filter: none; transform: none;
+   opacity:1;filter:none;transform:none;transition:none;
+   background:#e6d9c7;overflow:hidden;
+   view-timeline-name:--care-about-photo;view-timeline-axis:block;
   }
   body.home-page #accompagnement .about__portrait.reveal img {
-    clip-path: inset(100% 0 0 0);
-    transform: scale(1.12);
-    transform-origin: 50% 50%;
-    transition: clip-path 1500ms cubic-bezier(.22,1,.36,1),
-                transform 1900ms cubic-bezier(.22,1,.36,1);
+   animation:care-about-mask linear both;
+   animation-timeline:--care-about-photo;
+   animation-range:entry 0% entry 100%;
+   transform-origin:50% 65%;
   }
-  body.home-page #accompagnement .about__portrait.reveal.is-visible img {
-    clip-path: inset(0 0 0 0);
-    transform: scale(1);
+  @keyframes care-about-mask {
+   0% {clip-path:inset(100% 0 0 0);transform:scale(1.28)}
+   15% {clip-path:inset(94% 0 0 0);transform:scale(1.25)}
+   65% {clip-path:inset(30% 0 0 0);transform:scale(1.09)}
+   100% {clip-path:inset(0 0 0 0);transform:scale(1)}
   }
   body.home-page #accompagnement .feature-card.reveal {
-    opacity: 0; filter: none; transform: translate3d(0,16px,0);
-    transition: opacity 1000ms cubic-bezier(.22,1,.36,1),
-                transform 1200ms cubic-bezier(.22,1,.36,1);
-    transition-delay: var(--about-card-delay, 0ms);
+   opacity:1;filter:none;transform:none;transition:none;
+   animation:care-about-card linear both;
+   animation-timeline:view(block);
+   animation-range:entry 12% entry 95%;
   }
-  body.home-page #accompagnement .feature-card--appointment { --about-card-delay: 180ms; }
-  body.home-page #accompagnement .feature-card--whatsapp { --about-card-delay: 340ms; }
-  body.home-page #accompagnement .feature-card--bilingual { --about-card-delay: 500ms; }
-  body.home-page #accompagnement .feature-card--privacy { --about-card-delay: 660ms; }
-  body.home-page #accompagnement .feature-card.reveal.is-visible,
-  body.home-page #accompagnement .feature-card.reveal:focus-within {
-    opacity: 1; transform: none;
+  body.home-page #accompagnement .feature-card--appointment.reveal {animation-range:entry 20% entry 80%}
+  body.home-page #accompagnement .feature-card--whatsapp.reveal {animation-range:entry 38% entry 100%}
+  body.home-page #accompagnement .feature-card--bilingual.reveal {animation-range:entry 10% entry 85%}
+  body.home-page #accompagnement .feature-card--privacy.reveal {animation-range:entry 28% entry 100%}
+  @keyframes care-about-card {
+   from {opacity:0;transform:translate3d(var(--care-about-side,0px),30px,0)}
+   to {opacity:1;transform:none}
   }
-  @media (max-width: 700px) {
-    body.home-page #accompagnement .about__portrait.reveal img {
-      transition-duration: 1100ms, 1500ms;
-    }
-    body.home-page #accompagnement .feature-card.reveal { transition-delay: 60ms; }
-    body.home-page #accompagnement :is(.feature-card--whatsapp,.feature-card--privacy).reveal { transition-delay: 180ms; }
+  @media(min-width:851px) {
+   body.home-page #accompagnement :is(.feature-card--appointment,.feature-card--bilingual){--care-about-side:-24px}
+   body.home-page #accompagnement :is(.feature-card--whatsapp,.feature-card--privacy){--care-about-side:24px}
   }
-}
-@media (prefers-reduced-motion: reduce) {
-  body.home-page #accompagnement .about__portrait img { clip-path: none; transform: none; transition: none; }
+  @media(max-width:850px) {
+   body.home-page #accompagnement .about__portrait.reveal img {animation-range:entry 0% entry 90%}
+   body.home-page #accompagnement .feature-card.reveal {animation-range:entry 0% entry 70%}
+  }
+ }
 }
