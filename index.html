@@ -23,9 +23,34 @@
     <main>
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero__image hero__image--video" aria-hidden="true">
-          <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/69b46282bd470b5c6dbd8d42_bg.webp" tabindex="-1">
+          <video class="hero__video" autoplay muted loop playsinline webkit-playsinline preload="auto" tabindex="-1">
             <source src="/14962589_1920_1080_60fps.mp4" type="video/mp4" />
           </video>
+          <script>
+            (() => {
+              const video = document.currentScript.previousElementSibling;
+              const layer = video.parentElement;
+              const motion = matchMedia("(prefers-reduced-motion: reduce)");
+              let pending = false;
+              const resume = () => {
+                if (motion.matches || document.hidden || pending || !video.paused) return;
+                video.defaultMuted = true;
+                video.muted = true;
+                video.playsInline = true;
+                pending = true;
+                Promise.resolve(video.play()).catch(() => {}).finally(() => { pending = false; });
+              };
+              video.addEventListener("playing", () => layer.classList.add("is-video-playing"));
+              video.addEventListener("loadeddata", resume);
+              video.addEventListener("canplay", resume);
+              window.addEventListener("pageshow", resume);
+              document.addEventListener("visibilitychange", resume);
+              document.addEventListener("pointerdown", resume, { passive: true });
+              document.addEventListener("touchend", resume, { passive: true });
+              motion.addEventListener("change", () => { if (motion.matches) video.pause(); else resume(); });
+              if (motion.matches) video.pause(); else resume();
+            })();
+          </script>
         </div>
         <div class="hero__shade" aria-hidden="true"></div>
 
