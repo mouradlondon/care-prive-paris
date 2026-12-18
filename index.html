@@ -22,33 +22,7 @@
   <body class="home-page">
     <main>
       <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero__image hero__image--video" aria-hidden="true">
-          <video class="hero__video" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="/assets/69b46282bd470b5c6dbd8d42_bg.webp" tabindex="-1">
-            <source src="/14962589_1920_1080_60fps.mp4" type="video/mp4" />
-          </video>
-          <script>
-            (() => {
-              const video = document.currentScript.previousElementSibling;
-              const motion = matchMedia("(prefers-reduced-motion: reduce)");
-              let pending = false;
-              const resume = () => {
-                if (motion.matches || document.hidden || pending || !video.paused) return;
-                video.defaultMuted = true;
-                video.muted = true;
-                video.playsInline = true;
-                pending = true;
-                video.play().catch(() => {}).finally(() => { pending = false; });
-              };
-              ["loadeddata", "canplay", "pause"].forEach(event => video.addEventListener(event, resume));
-              window.addEventListener("pageshow", resume);
-              document.addEventListener("visibilitychange", resume);
-              document.addEventListener("pointerdown", resume, { passive: true });
-              document.addEventListener("touchend", resume, { passive: true });
-              motion.addEventListener("change", () => { if (motion.matches) video.pause(); else resume(); });
-              if (motion.matches) video.pause(); else resume();
-            })();
-          </script>
-        </div>
+        <video class="hero__video" src="/14962589_1920_1080_60fps.mp4" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
         <div class="hero__shade" aria-hidden="true"></div>
 
         <header class="site-header">
