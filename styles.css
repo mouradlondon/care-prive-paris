@@ -1784,39 +1784,33 @@ html:has(> body.home-page){scrollbar-width:none;scrollbar-gutter:auto}
 html:has(> body.home-page)::-webkit-scrollbar{display:none}
 body.home-page{overflow-x:clip}
 
-/* Homepage closing CTA: satin gold rim with a slow, softly tapered border beam. */
-@property --home-cta-beam-angle{
- syntax:"<angle>";
- initial-value:0deg;
- inherits:false;
-}
+/* Homepage contact CTA: continuous, softly glowing light travelling along the actual pill perimeter. */
 body.home-page main .final-contact .final-contact__actions > a.button.button--gold{
- position:relative;isolation:isolate;border-color:#c7a66f!important;
+ position:relative;isolation:isolate;border-color:#c7a66f!important;overflow:visible;
 }
 @supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold{border-color:transparent!important}
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before,
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
+ body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before{
   content:"";position:absolute;inset:-1px;padding:1px;border-radius:inherit;pointer-events:none;
   -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
   -webkit-mask-composite:xor;
   mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;
+  background:var(--site-satin-light);opacity:.68;
  }
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before{
-  background:var(--site-satin-light);opacity:.8;
- }
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{
-  padding:2px;
-  background:conic-gradient(from var(--home-cta-beam-angle),transparent 0deg 245deg,rgba(199,166,111,0) 255deg,rgba(228,207,170,.38) 282deg,#f4dfb4 310deg,#fffaf0 326deg,#e4cfaa 342deg,rgba(199,166,111,0) 360deg);
-  animation:home-cta-border-beam 14s linear infinite;
- }
- @keyframes home-cta-border-beam{from{--home-cta-beam-angle:0deg}to{--home-cta-beam-angle:360deg}}
 }
-@media(prefers-reduced-motion:reduce){
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{display:none;animation:none}
+body.home-page main .final-contact .home-cta-beam{
+ position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;
 }
+body.home-page main .final-contact .home-cta-beam rect{
+ fill:none;stroke-width:1.5px;stroke-linecap:round;stroke-dasharray:30 70;
+ animation:home-cta-perimeter 16s linear infinite;
+}
+body.home-page main .final-contact .home-cta-beam .beam-halo{stroke:#d5b477;stroke-width:3px;opacity:.36;filter:blur(4px)}
+body.home-page main .final-contact .home-cta-beam .beam-core{stroke:#fff1cf;stroke-dasharray:14 86;stroke-width:1.5px;opacity:.95}
+@keyframes home-cta-perimeter{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){body.home-page main .final-contact .home-cta-beam{display:none}}
 @media(forced-colors:active){
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold{border-color:ButtonText!important}
  body.home-page main .final-contact .final-contact__actions > a.button.button--gold::before,
- body.home-page main .final-contact .final-contact__actions > a.button.button--gold::after{display:none}
+ body.home-page main .final-contact .home-cta-beam{display:none}
 }

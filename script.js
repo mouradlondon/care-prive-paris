@@ -839,3 +839,6 @@ window.addEventListener("storage", (event) => {
  new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:["class"]});
  sync();
 })();
+
+/* Fit the homepage CTA beam to the exact responsive pill geometry. */
+(()=>{const svg=document.querySelector("body.home-page .home-cta-beam");if(!svg)return;const fit=()=>{const w=svg.clientWidth,h=svg.clientHeight;if(!w||!h)return;for(const rect of svg.querySelectorAll("rect")){rect.setAttribute("width",w-1.5);rect.setAttribute("height",h-1.5);rect.setAttribute("rx",(h-1.5)/2);rect.setAttribute("ry",(h-1.5)/2)}};fit();new ResizeObserver(fit).observe(svg)})();
