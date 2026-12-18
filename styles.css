@@ -1867,3 +1867,38 @@ body main :is(.final-contact .final-contact__actions > a.button.button--gold:fir
   }
  }
 }
+
+
+/* Homepage process — same scroll-linked photographic zoom as the about section, without a mask. */
+@supports (animation-timeline: view()) {
+ @media (prefers-reduced-motion: no-preference) {
+  body.home-page #fonctionnement .care-process__photo.reveal {
+   opacity:1;filter:none;transform:none;transition:none;
+   view-timeline-name:--care-process-photo;view-timeline-axis:block;
+  }
+  body.home-page #fonctionnement .care-process__photo.reveal img {
+   animation:care-about-zoom linear both;
+   animation-timeline:--care-process-photo;
+   animation-range:entry 0% entry 100%;
+   transform-origin:50% 65%;
+  }
+  body.home-page #fonctionnement .care-process__step.reveal {
+   opacity:1;filter:none;transform:none;transition:none;
+   animation:care-about-card linear both;
+   animation-timeline:view(block);
+   animation-range:entry 12% entry 95%;
+  }
+  body.home-page #fonctionnement .care-process__step:nth-child(1).reveal {animation-range:entry 20% entry 80%}
+  body.home-page #fonctionnement .care-process__step:nth-child(2).reveal {animation-range:entry 38% entry 100%}
+  body.home-page #fonctionnement .care-process__step:nth-child(3).reveal {animation-range:entry 10% entry 85%}
+  body.home-page #fonctionnement .care-process__step:nth-child(4).reveal {animation-range:entry 28% entry 100%}
+  @media(min-width:851px) {
+   body.home-page #fonctionnement .care-process__step.reveal {--care-about-side:-12px}
+   body.home-page #fonctionnement .care-process__step:nth-child(even).reveal {--care-about-side:12px}
+  }
+  @media(max-width:850px) {
+   body.home-page #fonctionnement .care-process__photo.reveal img {animation-range:entry 0% entry 90%}
+   body.home-page #fonctionnement .care-process__step.reveal {animation-range:entry 0% entry 70%}
+  }
+ }
+}
