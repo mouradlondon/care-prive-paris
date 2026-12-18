@@ -1968,10 +1968,6 @@ body.home-page #top.hero .hero__shade {
  }
 }
 
-/* Keep the old portrait out of the video layer during reload or autoplay recovery. */
-body.home-page #top.hero .hero__image--video {background-image:none;background-color:#28150f}
-body.home-page #top.hero .hero__video {opacity:0}
-body.home-page #top.hero .hero__image--video.is-video-playing .hero__video {opacity:1}
-@media(prefers-reduced-motion:reduce) {
- body.home-page #top.hero .hero__image--video {background-image:url("/assets/69b46282bd470b5c6dbd8d42_bg.webp")}
-}
+/* The video must remain visible without a JavaScript playback event. A poster covers load failures. */
+body.home-page #top.hero .hero__image--video {background-color:#28150f}
+body.home-page #top.hero .hero__video {opacity:1}
