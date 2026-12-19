@@ -1965,3 +1965,19 @@ body.home-page #top.hero .hero__shade {
  }
 }
 
+
+
+/* Homepage hero — left-aligned desktop content, preserving centered mobile layout. */
+@media(min-width:850px){
+ .home-page .hero__content{
+  inset:50% auto auto max(5.5vw,calc((100vw - 1400px)/2));
+  transform:translateY(-50%);
+  width:min(1040px,89vw);
+  text-align:left;
+ }
+ .home-page .hero__content .eyebrow{justify-content:flex-start;text-align:left}
+ .home-page .hero__content h1{margin-inline:0;text-align:left;text-wrap:initial}
+ .home-page .hero__content .hero__intro{margin-inline:0;text-align:left;text-wrap:initial}
+ .home-page .hero__content .hero__intro>span{text-wrap:initial}
+ .home-page .hero__content .hero__actions{margin-inline:0;justify-content:start}
+}
