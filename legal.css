@@ -1,0 +1,14 @@
+/* Shared editorial layout for the two privacy pages; no change to other pages. */
+.legal-page .contact-hero__intro h1 { font-size: clamp(40px, 5.1vw, 74px); line-height: 1.08; overflow-wrap: break-word; text-wrap: balance; }
+.legal-page .contact-hero { padding-bottom: clamp(24px, 4vw, 54px); }
+.legal-document { width: min(100% - 48px, 850px); margin-inline: auto; padding: 0 0 clamp(60px, 7vw, 110px); color: var(--ink, #321a12); }
+.legal-document .legal-notice { padding: 16px 20px; background: #f2ece3; border-left: 2px solid #a88a65; font-size: 14px; line-height: 1.7; margin: 0 0 32px; }
+.legal-document .legal-section { border-top: 1px solid #cdbdaa; padding: 28px 0 12px; }
+.legal-document .legal-section h2 { font-size: clamp(27px, 3vw, 38px); line-height: 1.18; margin: 0 0 16px; }
+.legal-document .legal-section h3 { font-size: 20px; margin: 20px 0 10px; }
+.legal-document .legal-section p, .legal-document li { font-size: 16px; line-height: 1.75; margin: 0 0 14px; overflow-wrap: anywhere; }
+.legal-document .legal-resources { margin: 0 0 12px; padding-left: 22px; }
+.legal-document a { text-decoration: underline; text-underline-offset: 3px; }
+.legal-preference { cursor: pointer; font: inherit; border: 0; margin: 8px 0 14px; }
+.legal-document :focus-visible { outline: 2px solid #80644c; outline-offset: 4px; }
+@media (max-width: 600px) { .legal-document { width: calc(100% - 40px); } .legal-page .contact-hero__intro h1 { font-size: clamp(36px, 9vw, 50px); } .legal-document .legal-section { padding-top: 24px; } }
