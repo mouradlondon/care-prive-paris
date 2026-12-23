@@ -194,9 +194,10 @@ const careLegalCopy = {
       "registrationValue": "[À renseigner]",
       "vatValue": "[À renseigner]",
       "directorValue": "[À renseigner]",
-      "hostentityValue": "[À renseigner]",
-      "hostaddressValue": "[À renseigner]",
-      "hostphoneValue": "[À renseigner]"
+      "hostentityValue": "Hostinger International Limited",
+      "hostaddressValue": "61 Lordou Vironos str., 6023 Larnaca, Chypre",
+      "hostphoneValue": "Pas d’assistance téléphonique ; assistance en ligne.",
+      "hostcontact": "Contact de l’hébergeur"
     },
     "en": {
       "pageTitle": "Legal notice | Care Privé Paris",
@@ -235,9 +236,10 @@ const careLegalCopy = {
       "registrationValue": "[To be completed]",
       "vatValue": "[To be completed]",
       "directorValue": "[To be completed]",
-      "hostentityValue": "[To be completed]",
-      "hostaddressValue": "[To be completed]",
-      "hostphoneValue": "[To be completed]"
+      "hostentityValue": "Hostinger International Limited",
+      "hostaddressValue": "61 Lordou Vironos str., 6023 Larnaca, Cyprus",
+      "hostphoneValue": "No telephone support; online support is available.",
+      "hostcontact": "Hosting provider contact"
     },
     "es": {
       "pageTitle": "Aviso legal | Care Privé Paris",
@@ -276,9 +278,10 @@ const careLegalCopy = {
       "registrationValue": "[Por completar]",
       "vatValue": "[Por completar]",
       "directorValue": "[Por completar]",
-      "hostentityValue": "[Por completar]",
-      "hostaddressValue": "[Por completar]",
-      "hostphoneValue": "[Por completar]"
+      "hostentityValue": "Hostinger International Limited",
+      "hostaddressValue": "61 Lordou Vironos str., 6023 Larnaca, Chipre",
+      "hostphoneValue": "Sin asistencia telefónica; asistencia en línea.",
+      "hostcontact": "Contacto del proveedor"
     }
   }
 };
