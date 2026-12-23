@@ -1,0 +1,275 @@
+
+/* Shared, approved internal-page mobile rhythm. No desktop overrides. */
+@media(max-width:849px){
+body.concierge-page:not(.concierge-detail-page){--section-space:52px;--section-heading-gap:24px;--heading-size:clamp(32px,8vw,42px)}
+body.concierge-page:not(.concierge-detail-page) main{min-width:0;overflow:clip}
+body.concierge-page:not(.concierge-detail-page) main>section{min-width:0;padding:52px var(--mobile-gutter)}
+body.mobile-shell-ready.concierge-page:not(.concierge-detail-page) main>.concierge-hero:first-child{padding-top:max(124px,calc(var(--header-scroll-offset,92px) + 36px));padding-bottom:36px}
+body.concierge-page:not(.concierge-detail-page) main h2{font-size:var(--heading-size);line-height:1.12;letter-spacing:-.035em;text-wrap:pretty;overflow-wrap:break-word}
+body.concierge-page:not(.concierge-detail-page) main h2>span,body.concierge-page:not(.concierge-detail-page) main .h2-line{display:inline}
+body.concierge-page:not(.concierge-detail-page) main .h2-accent{white-space:normal}
+body.concierge-page:not(.concierge-detail-page) main :is(div,figure,article,header,li,form,fieldset,span){min-width:0}
+body.concierge-page:not(.concierge-detail-page) main :is(h3,p,a,li,dd){overflow-wrap:break-word}
+body.concierge-page:not(.concierge-detail-page) main img{max-width:100%}
+body.concierge-page:not(.concierge-detail-page) main .eyebrow{font-size:10px;letter-spacing:.1em;margin-bottom:16px}
+body.concierge-page:not(.concierge-detail-page) .concierge-hero__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+html body.concierge-page:not(.concierge-detail-page) .concierge-hero h1{font-size:clamp(38px,9.5vw,60px);line-height:1.06;overflow-wrap:break-word;max-width:100%;text-wrap:balance}
+body.concierge-page:not(.concierge-detail-page) .concierge-lead{font-size:16px;line-height:1.6;margin:16px 0 20px}
+body.concierge-page:not(.concierge-detail-page) main :is(.button,.care-services__cta){min-height:50px;padding:12px 14px;max-width:100%;white-space:normal;font-size:14px;line-height:1.35;text-align:center;justify-content:center}
+body.concierge-page:not(.concierge-detail-page) .button--gold span:not([aria-hidden]){font-size:inherit}
+body.concierge-page:not(.concierge-detail-page) .concierge-hero__copy .care-services__cta{margin-top:0}
+body.concierge-page:not(.concierge-detail-page) .concierge-hero__photo{margin:0;overflow:hidden;border-radius:90px 90px 14px 14px;width:100%;max-width:none}
+body.concierge-page:not(.concierge-detail-page) .concierge-hero__photo::before{display:none}
+body.concierge-page:not(.concierge-detail-page) .concierge-hero__photo img{height:auto;aspect-ratio:1.12;min-height:0;border-radius:inherit;object-fit:cover;object-position:50% 48%}
+body.concierge-page:not(.concierge-detail-page) [data-concierge-photo] img{clip-path:none!important;scale:1!important}
+body.concierge-page:not(.concierge-detail-page) .home-faq__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__aside{max-width:none;padding:20px;margin-top:18px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__item{border-radius:14px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__item summary{min-height:64px;padding:16px;font-size:clamp(19px,4.8vw,21px);line-height:1.24;gap:10px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__indicator{flex-basis:30px;height:30px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__answer{padding:0 16px 18px}
+body.concierge-page:not(.concierge-detail-page) .home-faq__answer p{font-size:15px}
+body.concierge-page:not(.concierge-detail-page) .final-contact__actions{display:grid;grid-template-columns:1fr;gap:10px}
+body.concierge-page:not(.concierge-detail-page) .final-contact__intro{font-size:16px;line-height:1.55}
+body.concierge-page:not(.concierge-detail-page) .reveal{transform:translate3d(0,14px,0);transition-duration:420ms}
+body.concierge-page:not(.concierge-detail-page) .reveal.is-visible,body.concierge-page:not(.concierge-detail-page) .reveal:focus-within{transform:none}
+body.concierge-page:not(.concierge-detail-page) .heading-reveal__word{white-space:normal;max-width:100%}
+.inner-mobile-reveal{opacity:0;translate:0 14px;transition:opacity .42s ease,translate .42s ease}
+.inner-mobile-reveal.is-mobile-visible,.inner-mobile-reveal:focus-within{opacity:1;translate:none}
+/* Particuliers */
+.individuals-page .individual-heading{text-align:left;margin:0 0 24px}
+.individuals-page .individual-heading .eyebrow{justify-content:flex-start}
+.individuals-page .individual-challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-auto-rows:auto}
+.individuals-page .individual-challenge{min-height:0;padding:16px;gap:16px;border-radius:14px;grid-template-rows:auto 1fr}
+.individuals-page .individual-challenge>div{gap:8px;grid-template-rows:auto 1fr}
+.individuals-page .individual-number{font-size:32px}
+.individuals-page .individual-challenge h3{font-size:23px;min-height:0;line-height:1.18;text-wrap:pretty}
+.individuals-page .individual-challenge p,.individuals-page .individual-service p{font-size:14px;line-height:1.55}
+.individuals-page .individual-services__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+.individuals-page .individual-services__intro{position:static}
+.individuals-page .individual-services__intro .care-services__cta{margin-top:0}
+.individuals-page .individual-service-stack{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;isolation:isolate;padding-bottom:0}
+.individuals-page .individual-service{min-height:0;gap:14px;padding:20px 18px;position:relative;transform:none;border-radius:14px}
+.individuals-page .individual-service__top{padding-bottom:12px}
+.individuals-page .individual-service__mark{font-size:20px}
+.individuals-page .individual-service h3{font-size:25px;line-height:1.15;margin-bottom:8px}
+.individuals-page .individual-audience--immersive{padding-block:52px}
+.individuals-page .individual-audience__heading{margin-bottom:24px}
+.individuals-page .individual-audience__heading .individual-audience__action{margin-top:18px}
+.individuals-page .individual-audience__cards{grid-template-columns:1fr;gap:10px;padding:0}
+.individuals-page .individual-audience__glass:nth-child(n){grid-column:auto;min-height:0;padding:18px;gap:9px;transform:none;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);background:rgba(48,31,23,.72)}
+.individuals-page .individual-audience__glass-icon{width:40px;height:40px;margin:0}
+.individuals-page .individual-audience__glass-icon svg{width:23px;height:23px}
+.individuals-page .individual-audience__glass h3{font-size:25px;line-height:1.15;margin:0}
+.individuals-page .individual-audience__glass p{font-size:14px;line-height:1.55;margin:0}
+.individuals-page .individual-audience__backdrop::before{background-position:58% center}
+.individuals-page .individual-membership__steps{grid-template-columns:1fr;gap:10px;margin:24px 0}
+.individuals-page .individual-membership__steps article{display:flex;align-items:center;gap:16px;text-align:left;padding:17px;border:1px solid #e8d0a045;border-radius:14px;background:#fffdf908}
+.individuals-page .individual-membership__steps h3{font-size:24px;line-height:1.2;margin:0}
+.individuals-page .individual-membership__actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.individuals-page .individual-membership__actions .button{width:100%;gap:7px;padding-inline:12px}
+.individuals-page .individual-membership__actions .button--gold{font-size:clamp(11px,3.15vw,14px)}
+.individuals-page .individual-membership__actions .button--gold .site-icon{width:13px;height:13px}
+/* Professionnels */
+.professionals-page .pro-hero-actions,.professionals-page .pro-partner__actions{display:grid;grid-template-columns:1fr;gap:10px;align-items:stretch}
+.professionals-page .pro-text-link{min-height:48px;justify-content:center;font-size:14px;text-align:center}
+.professionals-page .pro-index,.professionals-page .pro-corp,.professionals-page .pro-partner--editorial{grid-template-columns:minmax(0,1fr);gap:24px}
+.professionals-page .pro-index__links a{grid-template-columns:28px minmax(0,1fr) 20px;gap:10px;padding:18px 4px;font-size:25px}
+.professionals-page .pro-index__links a:hover{padding-inline:4px}
+.professionals-page .pro-sport__stage{min-height:0;padding:28px 18px;border-radius:14px}
+.professionals-page .pro-sport__media{transform:none;background-position:60% center}
+.professionals-page .pro-sport__orbit{margin-top:16px}
+.professionals-page .pro-sport__track{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.professionals-page .pro-sport__card{min-height:118px;padding:16px;gap:16px;border-radius:14px;transform:none;box-shadow:none}
+.professionals-page .pro-num{font-size:30px}
+.professionals-page .pro-card-mark{top:16px;right:16px;font-size:16px}
+.professionals-page .pro-sport__card h3{font-size:22px;line-height:1.18}
+.professionals-page .pro-corp__heading{position:static}
+.professionals-page .pro-corp__photo{margin-bottom:16px}
+.professionals-page .pro-corp__photo img{height:auto;aspect-ratio:1.5;object-fit:cover}
+.professionals-page .pro-corp__line{grid-template-columns:32px minmax(0,1fr) 18px;gap:10px;padding:18px 0;transform:none;opacity:1}
+.professionals-page .pro-corp__line h3{font-size:24px;line-height:1.16}
+.professionals-page .pro-hotel__image{transform:none;background-position:60% center}
+.professionals-page .pro-hotel__tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0;margin-top:24px}
+.professionals-page .pro-hotel__tile:nth-child(n){grid-column:auto;min-height:110px;padding:16px;gap:12px;transform:none;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);background:rgba(48,31,23,.72)}
+.professionals-page .pro-hotel__tile h3{font-size:22px;line-height:1.18;text-wrap:pretty}
+.professionals-page .pro-hotel__tile .pro-num{font-size:30px}
+.professionals-page .pro-partner__list{margin:22px 0;gap:12px}
+.professionals-page .pro-partner__list li{grid-template-columns:26px minmax(0,1fr);gap:12px;padding-bottom:14px}
+.professionals-page .pro-partner__list h3{font-size:25px}
+.professionals-page .pro-partner__list p{font-size:15px}
+.professionals-page .pro-partner--editorial .pro-partner__actions{margin-top:20px}
+.professionals-page .pro-partner__photo img{min-height:0;height:auto;aspect-ratio:1.25;object-fit:cover}
+/* Spécialités */
+.specialty-page .spec-directory__intro,.specialty-page .spec-chapter,.specialty-page .spec-role{grid-template-columns:minmax(0,1fr);gap:24px}
+.specialty-page .spec-directory__intro{margin-bottom:24px}
+.specialty-page .spec-directory__summary .concierge-lead{margin:0 0 16px}
+.specialty-page .spec-directory__intro .care-services__cta{margin-top:0}
+.specialty-page .spec-directory__chapters{display:grid;gap:12px;border:0}
+.specialty-page .spec-chapter{padding:18px;border:1px solid #d4c7b7;border-radius:14px;background:#faf7f1;gap:14px;scroll-margin-top:0}
+.specialty-page .spec-chapter__header{grid-template-columns:40px minmax(0,1fr);gap:12px;padding:0;transform:none}
+.specialty-page .spec-chapter__icon{width:40px;height:40px}
+.specialty-page .spec-chapter__icon svg{width:23px;height:23px}
+.specialty-page .spec-chapter h3{font-size:25px;line-height:1.15;margin:0 0 8px}
+.specialty-page .spec-chapter__header p{font-size:14px;line-height:1.55}
+.specialty-page .spec-chapter__list li{font-size:21px;min-height:44px;gap:10px;padding:10px 0;transform:none;opacity:1}
+.specialty-page .spec-role__photo{aspect-ratio:1.35;border-radius:14px;order:1}
+.specialty-page .spec-role__photo img{transform:none}
+.specialty-page .spec-role__list{margin:16px 0 20px}
+.specialty-page .spec-role__list li{font-size:15px;padding:12px 0}
+.specialty-page .spec-other__rings{width:110%;opacity:.24}
+/* Réseau médical */
+.network-page .network-selection,.network-page .network-role{grid-template-columns:minmax(0,1fr);gap:24px}
+.network-page .network-selection__intro{position:static}
+.network-page .network-selection__steps{display:grid;gap:10px;border:0}
+.network-page .network-selection__steps::before,.network-page .network-selection__steps::after{display:none}
+.network-page .network-step{grid-template-columns:34px minmax(0,1fr);gap:12px;padding:18px 16px;background:#faf7f1;border:1px solid #d8c9b7;border-radius:14px}
+.network-page .network-step__number{font-size:32px}
+.network-page .network-step h3{font-size:25px;line-height:1.15;margin-bottom:8px}
+.network-page .network-step p{font-size:14px;line-height:1.55}
+.network-page .network-step__number,.network-page .network-step>div{transform:none;opacity:1}
+.network-page .network-language{min-height:0}
+.network-page .network-language__image{transform:none;background-position:60% center}
+.network-page .network-language__words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:24px 0}
+.network-page .network-language__words>div{min-width:0;flex-wrap:wrap;gap:8px;padding-top:12px;font-size:14px}
+.network-page .network-language__code{font-size:32px}
+.network-page .network-role__photo{aspect-ratio:1.35;order:1}
+.network-page .network-role__photo img{transform:none}
+.network-page .network-role__note{margin:18px 0;padding:16px 0;font-size:14px}
+/* À propos — preserve the official full portraits. */
+body.about-page:not(.concierge-detail-page) .concierge-hero__photo{max-width:440px;border-radius:14px}
+body.about-page:not(.concierge-detail-page) .concierge-hero__photo img{aspect-ratio:auto;object-fit:contain}
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
+.about-page .about-story__layout{text-align:left}
+.about-page .about-story__layout h2{margin:0 0 16px}
+body.about-page:not(.concierge-detail-page) .about-story__layout .concierge-lead{font-size:19px;line-height:1.5;margin:0}
+.about-page .about-founders__heading{margin-bottom:24px}
+.about-page .about-founders__layout{grid-template-columns:minmax(0,1fr);gap:24px}
+.about-page .about-founders__portrait{width:100%;max-width:440px;justify-self:center;aspect-ratio:auto}
+.about-page .about-founders__portrait img{height:auto;object-fit:contain;transform:none}
+.about-page .about-founder{padding:18px 0;transform:none}
+.about-page .about-founder h3{font-size:30px}
+.about-page .about-founder__role{font-size:12px;margin-bottom:12px}
+.about-page .about-founder p:not(.about-founder__role){font-size:15px;line-height:1.6}
+.about-page .about-vision{grid-template-columns:1fr;min-height:0;gap:24px}
+.about-page .about-vision__photo{order:1;max-width:none}
+.about-page .about-vision__photo::before{display:none}
+body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{font-size:16px;line-height:1.6}
+.about-page .about-values__heading{margin-bottom:24px}
+.about-page .about-values__list{grid-template-columns:1fr;gap:10px;border:0}
+.about-page .about-values__list article:nth-child(n){display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;padding:18px;border:1px solid #d8c9b7;border-radius:14px;background:#faf7f1}
+.about-page .about-values__list h3{font-size:25px;line-height:1.15}
+.about-page .about-values__list p{font-size:15px;line-height:1.6}
+.about-page .about-values__action{margin-top:24px}
+/* Contact — native, comfortable form inputs without iOS zoom. */
+body.contact-page:not(.concierge-detail-page) .contact-hero__intro .concierge-lead{margin:16px auto 0}
+body.contact-page:not(.concierge-detail-page) main>.contact-layout{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:12px}
+.contact-page .contact-panel{grid-row:1;padding:20px 16px;border-radius:14px}
+.contact-page .contact-layout h2{margin-bottom:18px}
+.contact-page .contact-fields{grid-template-columns:minmax(0,1fr);gap:16px}
+.contact-page .contact-field :is(input,select,textarea){font-size:16px;min-height:50px;max-width:100%}
+.contact-page .contact-field textarea{min-height:110px}
+.contact-page .contact-submit{width:100%;margin-top:20px}
+.contact-page .contact-details dl>div{padding:14px 0}
+.contact-page .contact-details dd{font-size:16px}
+.contact-page .contact-warning,.contact-page .contact-consent{font-size:13px;line-height:1.5}
+/* Application */
+html body.application-page:not(.concierge-detail-page) .app-hero h1{font-size:clamp(32px,7.7vw,49px);line-height:1.12}
+body.application-page:not(.concierge-detail-page) .app-hero .concierge-lead{margin:16px auto}
+.application-page .app-hero__layout{gap:24px}
+.application-page .app-availability{margin:16px 0 10px}
+.application-page .app-store-list{gap:10px;justify-content:center}
+.application-page .app-store{min-width:0;flex:0 1 132px}
+.application-page .app-brand-visual{height:220px;min-height:0;padding:20px;gap:16px}
+.application-page .app-brand-mark{width:88px}
+.application-page .app-features,.application-page .app-security{grid-template-columns:minmax(0,1fr);gap:24px}
+.application-page .app-section-heading{text-align:left;position:static}
+.application-page .app-section-heading .eyebrow{justify-content:flex-start}
+body.application-page:not(.concierge-detail-page) .app-section-heading .concierge-lead{margin:16px 0 0}
+.application-page .app-feature-grid{grid-template-columns:1fr;gap:10px}
+.application-page .app-feature-grid article{grid-template-columns:36px minmax(0,1fr);align-items:center;gap:12px;min-height:92px;padding:18px;border-radius:14px}
+.application-page .app-feature-number{font-size:30px;padding:0;border:0}
+.application-page .app-feature-grid h3{font-size:24px;line-height:1.16}
+.application-page .app-audience{padding:20px;border-radius:14px}
+.application-page .app-audience h3{font-size:25px}
+.application-page .app-audience p{font-size:15px;line-height:1.6}
+.application-page .app-audience .button{width:100%}
+}
+@media(max-width:849px) and (min-height:520px) and (prefers-reduced-motion:no-preference){
+/* Native sticky stack: cards remain below the fixed navigation. JS enables it only if every card fits. */
+.individuals-page .individual-service-stack.is-mobile-stack .individual-service{position:sticky;top:calc(var(--header-scroll-offset,92px) + 8px + var(--card-index,0)*12px);transform:scale(var(--mobile-stack-scale,1));z-index:calc(var(--card-index,0) + 1)}
+.individuals-page .individual-service-stack.is-mobile-stack{padding-bottom:24px}
+}
+@media(max-width:360px){
+.individuals-page .individual-challenge-grid,.professionals-page .pro-sport__track,.professionals-page .pro-hotel__tiles{grid-template-columns:1fr}
+.individuals-page .individual-membership__actions .button--gold{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.inner-mobile-reveal{opacity:1;translate:none;transition:none}}
+
+/* Particuliers — mobile review, keep the approved native sticky stack. */
+@media(max-width:849px){
+.individuals-page .individual-challenges .individual-heading h2{max-width:100%;text-wrap:balance}
+.individuals-page .individual-challenges .individual-heading h2>span{display:block}
+.individuals-page .individual-challenges .individual-heading h2 .h2-accent>span{display:inline}
+.individuals-page .individual-challenge h3{text-wrap:balance;overflow-wrap:normal;word-break:normal}
+.individuals-page .individual-challenge:nth-child(2) h3{font-size:clamp(21px,5.4vw,23px)}
+.individuals-page .individual-services__intro .care-services__cta{margin-top:24px}
+.individuals-page .individual-services__layout{gap:28px}
+.individuals-page .individual-audience__heading{margin-bottom:36px}
+.individuals-page .individual-audience__heading .eyebrow{margin-bottom:20px}
+.individuals-page .individual-audience__heading .individual-audience__action{margin-top:24px}
+.individuals-page .individual-audience__cards{gap:14px}
+}
+
+/* Professionnels — mobile review: five full-width hospitality rows. */
+@media(max-width:849px){
+.professionals-page .pro-hotel__tiles{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:28px}
+.professionals-page .pro-hotel__tile:nth-child(n){display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;justify-content:start;min-height:68px;padding:14px 16px;gap:12px}
+.professionals-page .pro-hotel__tile .pro-num{font-size:28px;line-height:1}
+.professionals-page .pro-hotel__tile h3{font-size:clamp(18px,5.2vw,23px);line-height:1.18;margin:0;text-wrap:pretty}
+html[lang="fr"] .professionals-page .pro-partner__heading h2>span{display:block}
+html[lang="fr"] .professionals-page .pro-partner__heading h2 .h2-accent>span{display:inline;white-space:nowrap}
+body.professionals-page:not(.concierge-detail-page) .pro-partner__heading .concierge-lead{margin:24px 0 0}
+.professionals-page .pro-partner__list{margin:32px 0 22px;gap:16px}
+}
+@media(max-width:360px){
+.professionals-page .pro-hotel__tile:nth-child(n){grid-template-columns:32px minmax(0,1fr);gap:10px;padding-inline:12px}
+.professionals-page .pro-hotel__tile h3{font-size:18px}
+}
+
+/* À propos — mobile review: editorial rhythm and consistent value headings. */
+@media(max-width:849px){
+body.mobile-shell-ready.about-page:not(.concierge-detail-page) main>.concierge-hero:first-child{padding-bottom:16px}
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
+body.about-page:not(.concierge-detail-page) .about-story__layout h2{margin-bottom:16px}
+body.about-page:not(.concierge-detail-page) .about-vision__copy .concierge-lead{margin:24px 0 24px}
+.about-page .about-vision__copy .care-services__cta{margin-top:0}
+.about-page .about-values__list article:nth-child(n){grid-template-columns:20px minmax(0,1fr);gap:10px;padding:16px 14px}
+.about-page .about-values__list h3{font-size:clamp(18px,5.1vw,22px);letter-spacing:-.025em;line-height:1.2;margin:0 0 9px;text-wrap:pretty}
+.about-page .about-values__list p{margin:0;line-height:1.55}
+}
+
+/* Application — mobile review: compact, balanced feature labels. */
+@media(max-width:849px){
+.application-page .app-feature-grid h3{font-size:clamp(17px,4.5vw,20px);line-height:1.25;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:normal;word-break:normal}
+}
+@media(max-width:360px){
+.application-page .app-feature-grid h3{font-size:16px;line-height:1.25}
+}
+
+/* Réseau médical — final mobile review. */
+@media(max-width:849px){
+body.network-page:not(.concierge-detail-page) main>:is(.network-selection,.network-language,.network-role){padding-block:52px}
+.network-page .network-selection,.network-page .network-role{gap:28px}
+.network-page .network-step{grid-template-columns:max-content minmax(0,1fr);gap:14px;padding:18px 16px}
+.network-page .network-step__number{font-size:28px;line-height:1;white-space:nowrap;overflow-wrap:normal;word-break:normal;min-width:32px;font-variant-numeric:lining-nums}
+.network-page .network-step h3{font-size:clamp(19px,5.2vw,23px);line-height:1.2;text-wrap:balance;overflow-wrap:normal;margin:0 0 9px}
+body.network-page:not(.concierge-detail-page) main :is(.network-selection__intro,.network-language__inner,.network-role__copy) h2{text-wrap:balance}
+body.network-page:not(.concierge-detail-page) main :is(.network-selection__intro,.network-language__inner,.network-role__copy) .concierge-lead{margin:24px 0}
+.network-page :is(.network-selection__intro,.network-language__inner,.network-role__copy) .care-services__cta{margin-top:0}
+.network-page .network-language__words{margin:24px 0}
+.network-page .network-language__code{white-space:nowrap;overflow-wrap:normal}
+.network-page .network-role__note{gap:10px;margin:24px 0;padding:16px 0;line-height:1.5}
+.network-page .network-role__note span{text-wrap:balance;overflow-wrap:normal}
+html[lang="fr"] .network-page .network-role__note span{font-size:clamp(12px,3.6vw,14px)}
+}

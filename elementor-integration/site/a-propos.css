@@ -1,0 +1,98 @@
+.about-page .concierge-hero h1{font-size:clamp(46px,5.4vw,80px);text-wrap:balance}
+.about-page .concierge-hero__photo img{object-position:center 35%}
+.about-story{background:#eae4d9}
+.about-story__layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,7vw,100px);align-items:end}
+.about-story__layout h2{margin:0}.about-story__layout .concierge-lead{margin:0 0 24px}
+.about-founders{background:#f6f3ed}.about-founders__heading{margin-bottom:clamp(35px,5vw,70px)}
+.about-founders__layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,7vw,100px);align-items:start}
+.about-page .about-founders__portrait{position:sticky;top:55px;overflow:hidden;border-radius:14px;aspect-ratio:4/5}
+.about-founders__portrait img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(var(--about-photo-scale,1))}
+.about-founder{position:relative;padding:32px 0 42px;border-top:1px solid #cdbdaa;transform:translateY(var(--about-bio-y,0px))}
+.about-founder:last-child{border-bottom:1px solid #cdbdaa}
+.about-founder__number{display:block;color:#94765b;font:400 32px/1 "Gilda Display",Georgia,serif;margin-bottom:18px}
+.about-page .about-founder h3{font-size:clamp(38px,4.3vw,62px);margin:0 0 8px}
+.about-founder__role{color:#80644c;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 25px}
+.about-founder p:not(.about-founder__role){font-size:17px;margin:0 0 15px}
+.about-vision{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(540px,55vw,760px);padding:clamp(65px,9vw,130px) max(5.5vw,calc((100vw - 1400px)/2));background:#321a12;color:#fff8ef}
+.about-vision__image{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(35,19,13,.88),rgba(35,19,13,.42)),url("/assets/Session%20de%20travail%20en%20Paysage.png") center/cover;transform:scale(var(--about-vision-scale,1.05))}
+.about-vision__copy{max-width:760px}.about-page .about-vision h2{color:#fff8ef;font-size:clamp(42px,5.5vw,80px)}.about-page .about-vision .eyebrow,.about-page .about-vision .eyebrow::before,.about-vision .h2-accent{color:var(--champagne)}
+.about-vision .concierge-lead{color:#f1e7db;max-width:62ch}.about-vision .care-services__cta{background:#f8f4ed;color:var(--chocolate)}
+.about-values{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(35px,7vw,100px);background:#eae4d9;align-items:start}
+.about-values__list{border-top:1px solid #cdbdaa}.about-values__list article{display:grid;grid-template-columns:30px minmax(0,1fr);gap:18px;border-bottom:1px solid #cdbdaa;padding:25px 0}.about-values__list article>span{color:#94765b;font-size:22px}.about-page .about-values__list h3{font-size:clamp(26px,2.6vw,37px);margin:0 0 10px}.about-values__list p{margin:0;font-size:16px}
+@media(max-width:900px){.about-story__layout,.about-founders__layout,.about-values{grid-template-columns:1fr;gap:30px}.about-page .about-founders__portrait{position:static;max-width:600px}.about-story__layout h2{margin-bottom:0}}
+@media(max-width:760px){.about-page .concierge-hero h1,html[lang="en"] .about-page .concierge-hero h1,html[lang="es"] .about-page .concierge-hero h1{font-size:clamp(40px,9vw,62px)}.about-vision{padding-inline:20px;min-height:520px}}
+@media(prefers-reduced-motion:reduce){.about-founder,.about-founders__portrait img,.about-vision__image{transform:none}}
+
+/* Refined editorial proportions, without cropping the founders' portrait. */
+.about-page .concierge-hero{padding-bottom:clamp(48px,5vw,82px)}
+.about-page .concierge-hero__photo{width:min(100%,480px);justify-self:center;margin:0;overflow:visible}
+.about-page .concierge-hero__photo img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;scale:1!important;clip-path:none!important;border-radius:14px}
+.about-page .concierge-hero__photo::before{border-radius:14px;inset:-10px -10px 10px 10px}
+.about-page .about-story,.about-page .about-founders,.about-page .about-values{padding-block:clamp(48px,5.5vw,86px)}
+.about-story__layout{align-items:center;gap:clamp(28px,5vw,75px)}
+.about-founders__heading{margin-bottom:clamp(25px,3vw,45px)}
+.about-founders__layout{gap:clamp(28px,5vw,75px);align-items:center}
+.about-page .about-founders__portrait{position:relative;top:auto;aspect-ratio:4/5;max-width:470px;width:100%;margin:0;justify-self:center}
+.about-founders__portrait img{object-fit:contain;transform:none}
+.about-founder{padding:20px 0 24px}
+.about-founder__number{font-size:26px;margin-bottom:9px}
+.about-page .about-founder h3{font-size:clamp(32px,3.4vw,48px)}
+.about-founder__role{margin-bottom:14px}
+.about-founder p:not(.about-founder__role){font-size:16px;line-height:1.65;margin-bottom:10px}
+.about-vision{min-height:clamp(440px,43vw,650px);padding-block:clamp(55px,7vw,95px)}
+.about-values{align-items:center;gap:clamp(28px,5vw,75px)}
+.about-values .care-services__cta{margin-top:26px}
+.about-values__list .care-services__cta{margin-top:25px}
+@media(max-width:900px){.about-page .concierge-hero__photo{max-width:440px}.about-page .about-founders__portrait{max-width:440px;justify-self:start}.about-values{gap:28px}}
+
+
+/* About: continuous editorial narrative and distinct photography. */
+.about-page .about-story{background:transparent;display:block;padding-block:clamp(38px,5vw,78px) clamp(56px,7vw,105px)}
+.about-page .about-story__layout{display:block;max-width:1050px;margin-inline:auto;text-align:center}
+.about-page .about-story__layout h2{font-size:clamp(38px,5.1vw,76px);line-height:1.12;letter-spacing:-.035em;text-wrap:balance;margin:0 auto 28px;max-width:1000px}
+.about-page .about-story__layout .concierge-lead{font-size:clamp(18px,1.65vw,24px);line-height:1.65;max-width:790px;margin:0 auto;text-wrap:pretty}
+.about-page .about-vision{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(32px,6vw,88px);min-height:0;background:#321a12;padding-block:clamp(48px,6vw,90px)}
+.about-vision__photo{overflow:hidden;border-radius:12px;min-width:0}
+.about-vision__photo picture,.about-vision__photo img{display:block;width:100%;height:auto}
+.about-page .about-vision__copy{max-width:560px;min-width:0}
+.about-page .about-vision h2{font-size:clamp(38px,4.1vw,62px);margin:0}
+.about-page .about-vision .eyebrow{color:var(--champagne)}
+.about-page .about-values{display:block;padding-block:clamp(55px,7vw,100px)}
+.about-values__heading{margin:0 0 clamp(28px,4vw,52px)}
+.about-page .about-values__heading h2{margin:0;max-width:1000px}
+.about-page .about-values__heading .h2-line{display:inline}
+.about-page .about-values__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #cdbdaa;border-bottom:1px solid #cdbdaa}
+.about-page .about-values__list article{display:flex;flex-direction:column;gap:14px;padding:clamp(24px,3vw,40px);border-bottom:0;border-right:1px solid #cdbdaa}
+.about-page .about-values__list article:first-child{padding-left:0}
+.about-page .about-values__list article:last-child{border-right:0;padding-right:0}
+.about-page .about-values__list h3{font-size:clamp(26px,2.5vw,36px);text-wrap:balance}
+.about-values__action{display:flex;justify-content:flex-start;margin-top:clamp(28px,3.5vw,45px)}
+.about-page .about-values__action .care-services__cta{margin:0}
+@media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;gap:32px}.about-page .about-vision__copy{max-width:680px}.about-page .about-values__list{grid-template-columns:1fr}.about-page .about-values__list article:nth-child(n){display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding:24px 0;border-right:0;border-bottom:1px solid #cdbdaa}.about-page .about-values__list article:last-child{border-bottom:0}}
+@media(max-width:760px){.about-page .about-story__layout{text-align:left}.about-page .about-story__layout h2{margin-bottom:20px}.about-page .about-story__layout .concierge-lead{font-size:18px}.about-page .about-vision{padding-inline:24px}}
+
+/* Compact editorial transition and generous portrait-led vision. */
+.about-page .concierge-hero{padding-bottom:clamp(24px,3vw,44px)}
+.about-page .about-story{padding-block:clamp(12px,2vw,30px) clamp(20px,3vw,44px)}
+.about-page .about-story__layout{max-width:1200px}
+.about-page .about-story__layout h2{font-family:"Gilda Display",Georgia,serif;font-size:clamp(44px,6vw,88px);line-height:1.06;margin:0 auto 16px;max-width:1150px}
+.about-page .about-story__layout .concierge-lead{font-family:"Gilda Display",Georgia,serif;font-size:clamp(20px,1.8vw,27px);line-height:1.5;letter-spacing:-.012em;max-width:920px;margin:0 auto}
+.about-page .about-founders{padding-top:clamp(30px,4vw,60px)}
+.about-page .about-vision{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(42px,7vw,110px);padding-block:clamp(64px,8vw,120px);min-height:clamp(650px,65vw,920px);position:relative;isolation:isolate;overflow:hidden}
+.about-page .about-vision::before,.about-page .about-vision::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:clamp(340px,55vw,850px);height:clamp(550px,85vw,1250px);border:1px solid rgba(232,208,160,.19);border-radius:48% 48% 0 0 / 58% 58% 0 0;right:-22%;top:-8%;transform:rotate(-19deg)}
+.about-page .about-vision::after{right:-25%;top:-5%}
+.about-page .about-vision__photo{width:100%;max-width:540px;justify-self:center;overflow:visible;position:relative;isolation:isolate;margin:0}
+.about-page .about-vision__photo::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid rgba(232,208,160,.35);border-radius:12px;z-index:-1;pointer-events:none}
+.about-page .about-vision__photo img{width:100%;height:auto;object-fit:contain;border-radius:12px;display:block}
+.about-page .about-vision h2{font-size:clamp(45px,5.1vw,76px)}
+.about-page .about-vision__copy .concierge-lead{font-size:clamp(17px,1.4vw,21px);line-height:1.7}
+@media(max-width:900px){.about-page .about-vision{grid-template-columns:1fr;min-height:0;gap:36px;padding-block:56px}.about-page .about-vision__photo{max-width:480px;justify-self:start}.about-page .about-vision__copy{max-width:680px}}
+@media(max-width:760px){.about-page .about-story__layout h2{font-size:clamp(38px,8vw,58px);margin-bottom:14px}.about-page .about-story__layout .concierge-lead{font-size:19px;line-height:1.5}.about-page .about-vision__photo::before{inset:-7px 7px 7px -7px}}
+
+/* Balanced editorial breathing room above and below the standalone quote. */
+body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:clamp(36px,4vw,64px);margin-top:0}
+.about-page .about-story__layout{padding-top:0;margin-top:0}
+@media(max-width:849px){
+ body.about-page:not(.concierge-detail-page) main>.about-story{padding-block:36px}
+}
+

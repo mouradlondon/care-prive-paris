@@ -1,0 +1,590 @@
+[
+  {
+    "route": "/",
+    "js": false,
+    "status": 200,
+    "title": "Care Privé Paris - L’excellence médicale, en toute intimité",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/",
+    "js": false,
+    "status": 200,
+    "title": "Care Privé Paris - Medical excellence, with quiet discretion",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/",
+    "js": false,
+    "status": 200,
+    "title": "Care Privé Paris - Excelencia médica, con absoluta discreción",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/notre-conciergerie/",
+    "js": false,
+    "status": 200,
+    "title": "Notre conciergerie | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/concierge/",
+    "js": false,
+    "status": 200,
+    "title": "Our concierge service | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/conserjeria/",
+    "js": false,
+    "status": 200,
+    "title": "Nuestra conserjería | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/particuliers/",
+    "js": false,
+    "status": 200,
+    "title": "Particuliers | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/individuals/",
+    "js": false,
+    "status": 200,
+    "title": "Individuals | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/particulares/",
+    "js": false,
+    "status": 200,
+    "title": "Particulares | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/professionnels/",
+    "js": false,
+    "status": 200,
+    "title": "Professionnels | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/professionals/",
+    "js": false,
+    "status": 200,
+    "title": "Professionals | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/profesionales/",
+    "js": false,
+    "status": 200,
+    "title": "Profesionales | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/specialites/",
+    "js": false,
+    "status": 200,
+    "title": "Nos spécialités | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/specialties/",
+    "js": false,
+    "status": 200,
+    "title": "Our specialties | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/especialidades/",
+    "js": false,
+    "status": 200,
+    "title": "Nuestras especialidades | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/a-propos/",
+    "js": false,
+    "status": 200,
+    "title": "À propos | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/about/",
+    "js": false,
+    "status": 200,
+    "title": "About us | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/nosotros/",
+    "js": false,
+    "status": 200,
+    "title": "Quiénes somos | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/reseau-medical/",
+    "js": false,
+    "status": 200,
+    "title": "Notre réseau médical | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/medical-network/",
+    "js": false,
+    "status": 200,
+    "title": "Our medical network | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/red-medica/",
+    "js": false,
+    "status": 200,
+    "title": "Nuestra red médica | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/application/",
+    "js": false,
+    "status": 200,
+    "title": "Application mobile | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/mobile-app/",
+    "js": false,
+    "status": 200,
+    "title": "Mobile app | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/aplicacion/",
+    "js": false,
+    "status": 200,
+    "title": "Aplicación móvil | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/contact/",
+    "js": false,
+    "status": 200,
+    "title": "Contact | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/contact/",
+    "js": false,
+    "status": 200,
+    "title": "Contact | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/contacto/",
+    "js": false,
+    "status": 200,
+    "title": "Contacto | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/mentions-legales/",
+    "js": false,
+    "status": 200,
+    "title": "Mentions légales | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/legal-notice/",
+    "js": false,
+    "status": 200,
+    "title": "Legal notice | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/aviso-legal/",
+    "js": false,
+    "status": 200,
+    "title": "Aviso legal | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/politique-de-confidentialite/",
+    "js": false,
+    "status": 200,
+    "title": "Politique de confidentialité | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/privacy-policy/",
+    "js": false,
+    "status": 200,
+    "title": "Privacy policy | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/politica-de-privacidad/",
+    "js": false,
+    "status": 200,
+    "title": "Política de privacidad | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/gestion-des-cookies/",
+    "js": false,
+    "status": 200,
+    "title": "Gestion des cookies | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/cookie-settings/",
+    "js": false,
+    "status": 200,
+    "title": "Cookie settings | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/gestion-de-cookies/",
+    "js": false,
+    "status": 200,
+    "title": "Configuración de cookies | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/",
+    "js": true,
+    "status": 200,
+    "title": "Care Privé Paris - L’excellence médicale, en toute intimité",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/",
+    "js": true,
+    "status": 200,
+    "title": "Care Privé Paris - Medical excellence, with quiet discretion",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/",
+    "js": true,
+    "status": 200,
+    "title": "Care Privé Paris - Excelencia médica, con absoluta discreción",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/notre-conciergerie/",
+    "js": true,
+    "status": 200,
+    "title": "Notre conciergerie | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/concierge/",
+    "js": true,
+    "status": 200,
+    "title": "Our concierge service | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/conserjeria/",
+    "js": true,
+    "status": 200,
+    "title": "Nuestra conserjería | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/particuliers/",
+    "js": true,
+    "status": 200,
+    "title": "Particuliers | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/individuals/",
+    "js": true,
+    "status": 200,
+    "title": "Individuals | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/particulares/",
+    "js": true,
+    "status": 200,
+    "title": "Particulares | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/professionnels/",
+    "js": true,
+    "status": 200,
+    "title": "Professionnels | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/professionals/",
+    "js": true,
+    "status": 200,
+    "title": "Professionals | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/profesionales/",
+    "js": true,
+    "status": 200,
+    "title": "Profesionales | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/specialites/",
+    "js": true,
+    "status": 200,
+    "title": "Nos spécialités | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/specialties/",
+    "js": true,
+    "status": 200,
+    "title": "Our specialties | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/especialidades/",
+    "js": true,
+    "status": 200,
+    "title": "Nuestras especialidades | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/a-propos/",
+    "js": true,
+    "status": 200,
+    "title": "À propos | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/about/",
+    "js": true,
+    "status": 200,
+    "title": "About us | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/nosotros/",
+    "js": true,
+    "status": 200,
+    "title": "Quiénes somos | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/reseau-medical/",
+    "js": true,
+    "status": 200,
+    "title": "Notre réseau médical | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/medical-network/",
+    "js": true,
+    "status": 200,
+    "title": "Our medical network | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/red-medica/",
+    "js": true,
+    "status": 200,
+    "title": "Nuestra red médica | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/application/",
+    "js": true,
+    "status": 200,
+    "title": "Application mobile | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/mobile-app/",
+    "js": true,
+    "status": 200,
+    "title": "Mobile app | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/aplicacion/",
+    "js": true,
+    "status": 200,
+    "title": "Aplicación móvil | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/contact/",
+    "js": true,
+    "status": 200,
+    "title": "Contact | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/contact/",
+    "js": true,
+    "status": 200,
+    "title": "Contact | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/contacto/",
+    "js": true,
+    "status": 200,
+    "title": "Contacto | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/mentions-legales/",
+    "js": true,
+    "status": 200,
+    "title": "Mentions légales | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/legal-notice/",
+    "js": true,
+    "status": 200,
+    "title": "Legal notice | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/aviso-legal/",
+    "js": true,
+    "status": 200,
+    "title": "Aviso legal | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/politique-de-confidentialite/",
+    "js": true,
+    "status": 200,
+    "title": "Politique de confidentialité | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/privacy-policy/",
+    "js": true,
+    "status": 200,
+    "title": "Privacy policy | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/politica-de-privacidad/",
+    "js": true,
+    "status": 200,
+    "title": "Política de privacidad | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/gestion-des-cookies/",
+    "js": true,
+    "status": 200,
+    "title": "Gestion des cookies | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/en/cookie-settings/",
+    "js": true,
+    "status": 200,
+    "title": "Cookie settings | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "route": "/es/gestion-de-cookies/",
+    "js": true,
+    "status": 200,
+    "title": "Configuración de cookies | Care Privé Paris",
+    "errors": [],
+    "http_errors": []
+  },
+  {
+    "mobile_navigation": "/ -> /en/",
+    "pass": true
+  },
+  {
+    "mobile_navigation": "/en/ -> /es/",
+    "pass": true
+  },
+  {
+    "mobile_navigation": "/es/ -> /",
+    "pass": true
+  }
+]

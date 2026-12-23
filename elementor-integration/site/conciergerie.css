@@ -1,0 +1,274 @@
+.concierge-page { color: var(--chocolate); background: #f6f3ed; }
+.concierge-page figure { margin: 0; }
+.concierge-page p { line-height: 1.75; }
+.concierge-page .eyebrow { color: var(--heading-accent); }
+.concierge-page .header-nav a[aria-current="page"] { color: var(--heading-accent); text-decoration: underline; text-underline-offset: 6px; }
+.concierge-hero { position: relative; padding: 160px 5.5vw 64px; }
+.concierge-hero__layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6vw; max-width: 1400px; margin: auto; }
+.concierge-hero h1 { margin: 0; font: 400 clamp(58px,6.2vw,88px)/1.04 'Gilda Display',serif; letter-spacing: -.045em; text-wrap: balance; }
+.concierge-hero h1 > .h2-accent { display: block; white-space: normal; }
+.concierge-lead { font-size: 17px; max-width: 550px; margin: 28px 0; }
+.concierge-hero__copy .care-services__cta { margin-top: 12px; }
+.concierge-hero__photo img { display: block; width: 100%; height: min(60vh,600px); min-height: 390px; object-fit: cover; border-radius: 160px 160px 12px 12px; }
+.concierge-section { padding: var(--section-space) max(5.5vw,calc((100vw - 1400px)/2)); }
+.concierge-purpose { background: #eae4d9; }
+.concierge-purpose h2 { max-width: 980px; }
+.concierge-purpose__text { display: grid; grid-template-columns: 1fr 1fr; gap: 5vw; max-width: 940px; margin: 40px 0 0 auto; }
+.concierge-purpose__text p { margin: 0; font-size: 17px; }
+.concierge-annual { display: grid; grid-template-columns: .95fr 1.05fr; gap: 7vw; align-items: start; }
+.concierge-annual__intro { position: sticky; top: 70px; }
+.concierge-steps { border-top: 1px solid #d6cabc; }
+.concierge-step { display: grid; grid-template-columns: 58px 1fr; gap: 20px; padding: 30px 0; border-bottom: 1px solid #d6cabc; }
+.concierge-step__number { font: 400 38px/1.2 'Gilda Display',serif; color: var(--heading-accent); }
+.concierge-page h3 { font: 400 30px/1.15 'Gilda Display',serif; letter-spacing: -.025em; margin: 0 0 14px; text-wrap: balance; }
+.concierge-step p { margin: 0; font-size: 16px; }
+.concierge-privacy { display: grid; grid-template-columns: 1fr 1fr; gap: 7vw; align-items: center; background: #e8dfd3; }
+.concierge-privacy img { width: 100%; height: 540px; object-fit: cover; border-radius: 12px; display: block; }
+.concierge-page h2 .h2-accent { white-space: normal; }
+.concierge-location { display: grid; grid-template-columns: 1fr 1fr; gap: 7vw; }
+.concierge-location__details { border: 1px solid #d6cabc; padding: 32px 38px; border-radius: 12px; background: #fffdf9; }
+.concierge-districts { font: 400 clamp(30px,3.4vw,48px)/1.2 'Gilda Display',serif; color: var(--heading-accent); border-bottom: 1px solid #e2d9cc; padding-bottom: 24px; margin-bottom: 28px; white-space: nowrap; }
+.concierge-districts sup { font-size: .4em; }
+.concierge-districts > span { font-size: .5em; }
+.concierge-location__details h3 { font-size: 26px; }
+.concierge-location__details p { margin: 0 0 24px; }
+.concierge-location__details p:last-child { margin-bottom: 0; }
+.concierge-page .final-contact,.concierge-page .site-footer { color: var(--white); }
+@media (max-width:1120px) { .concierge-hero { padding-top: 180px; } }
+@media (max-width:760px) {
+ .concierge-hero { padding: 0 20px 64px; }
+ .concierge-hero .site-header { position: relative; top: auto; left: auto; transform: none; margin: 12px -8px 48px; width: calc(100% + 16px); }
+ .concierge-hero__layout,.concierge-annual,.concierge-privacy,.concierge-location { grid-template-columns: 1fr; gap: 36px; }
+ .concierge-hero h1,html[lang="en"] .concierge-hero h1,html[lang="es"] .concierge-hero h1 { font-size: clamp(46px,10vw,70px); }
+ .concierge-hero__photo img { height: 420px; min-height: 0; border-radius: 100px 100px 10px 10px; }
+ .concierge-section { padding-inline: 24px; }
+ .concierge-purpose__text { grid-template-columns: 1fr; gap: 22px; margin-top: 28px; }
+ .concierge-annual__intro { position: static; }
+ .concierge-privacy img { height: 380px; }
+ .concierge-lead,.concierge-purpose__text p { font-size: 16px; }
+ .concierge-location__details { padding: 26px; }
+ .concierge-step { grid-template-columns: 42px 1fr; gap: 16px; }
+ .concierge-page h3 { font-size: 27px; }
+}
+
+/* Editorial refinement — concierge page only */
+.concierge-hero { isolation: isolate; overflow: hidden; padding-bottom: clamp(76px,9vw,140px); }
+.concierge-hero__photo { position: relative; isolation: isolate; }
+.concierge-hero__photo::before { content: ""; position: absolute; inset: -16px -16px 16px 16px; border: 1px solid rgba(143,109,76,.35); border-radius: 160px 160px 12px 12px; z-index: -1; pointer-events: none; }
+.concierge-hero__photo img { object-position: 50% 48%; }
+.concierge-section { padding-block: clamp(85px,10vw,152px); }
+.concierge-purpose { position: relative; isolation: isolate; overflow: hidden; background: #eae4d9; }
+.concierge-purpose::before, .concierge-purpose::after { content: ""; position: absolute; z-index: -1; pointer-events: none; width: min(58vw,760px); height: 740px; border: 1px solid rgba(143,109,76,.19); border-radius: 48% 48% 0 0 / 58% 58% 0 0; right: -20%; top: -15%; transform: rotate(-24deg); }
+.concierge-purpose::after { right: -23%; top: -10%; }
+.concierge-purpose__text { gap: clamp(28px,5vw,72px); }
+.concierge-annual { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: clamp(42px,6vw,90px); }
+.concierge-steps { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: 1fr; }
+.concierge-step { display: flex; flex-direction: column; gap: 18px; padding: clamp(25px,3vw,42px); min-width: 0; }
+.concierge-step:nth-child(odd) { padding-left: 0; border-right: 1px solid #d6cabc; }
+.concierge-step:nth-child(even) { padding-right: 0; }
+.concierge-step__number { font-size: 16px; letter-spacing: .14em; }
+.concierge-step h3 { font-size: clamp(27px,2.5vw,37px); min-height: 2.3em; text-wrap: initial; }
+.concierge-privacy { background: var(--chocolate); color: var(--white); position: relative; isolation: isolate; overflow: hidden; }
+.concierge-privacy::before, .concierge-privacy::after { content: ""; position: absolute; z-index: -1; pointer-events: none; inset: 8% -15% -85% 44%; border: 1px solid rgba(232,208,160,.17); border-radius: 48% 48% 0 0 / 58% 58% 0 0; transform: rotate(-16deg); }
+.concierge-privacy::after { inset: 12% -18% -85% 47%; }
+.concierge-privacy .eyebrow,.concierge-privacy .h2-accent { color: var(--champagne); }
+.concierge-privacy .concierge-lead { color: #e9dbcf; }
+.concierge-privacy img { height: clamp(380px,42vw,580px); border-radius: 150px 150px 10px 10px; }
+.concierge-location { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; }
+.concierge-location__details { background: transparent; border: 0; border-top: 1px solid #d6cabc; border-bottom: 1px solid #d6cabc; border-radius: 0; padding: 34px 0; min-width: 0; }
+.concierge-districts { white-space: normal; font-size: clamp(32px,4vw,58px); }
+.concierge-page .final-contact .eyebrow { color: var(--champagne); }
+@media (max-width: 1000px) {
+ .concierge-annual,.concierge-privacy,.concierge-location { grid-template-columns: minmax(0,1fr); gap: 42px; }
+ .concierge-annual__intro { position: static; }
+ .concierge-hero__layout { gap: 4vw; }
+}
+@media (max-width: 760px) {
+ .concierge-hero__layout { grid-template-columns: minmax(0,1fr); gap: 36px; }
+ .concierge-hero__photo::before { inset: -8px -8px 8px 8px; border-radius: 100px 100px 10px 10px; }
+ .concierge-section { padding-block: 74px; }
+ .concierge-privacy img { height: 380px; border-radius: 100px 100px 10px 10px; }
+}
+@media (max-width: 520px) {
+ .concierge-steps { grid-template-columns: minmax(0,1fr); grid-auto-rows: auto; }
+ .concierge-step:nth-child(n) { padding: 25px 0; border-right: 0; }
+ .concierge-step h3 { min-height: 0; }
+ .concierge-hero__photo img { height: 360px; }
+ .concierge-privacy img { height: 320px; }
+}
+
+/* Section labels and restrained editorial motion */
+.concierge-page .concierge-section .eyebrow,
+.concierge-page .concierge-hero__copy .eyebrow,
+.concierge-page .final-contact .eyebrow {
+  display: flex;
+  width: auto;
+  height: auto;
+  margin: 0 0 clamp(22px, 2.4vw, 34px);
+  line-height: 1.45;
+  font-size: 11px;
+  letter-spacing: .14em;
+  align-items: center;
+  gap: 10px;
+}
+.concierge-page .concierge-section .eyebrow::before,
+.concierge-page .concierge-hero__copy .eyebrow::before {
+  content:none;
+  color: var(--heading-accent);
+  font-size: 12px;
+  flex: none;
+}
+.concierge-page .concierge-privacy .eyebrow::before { color: var(--champagne); }
+.concierge-page .concierge-section .eyebrow > span {
+  display: inline;
+  width: auto;
+  height: auto;
+  background: transparent;
+}
+.concierge-page .concierge-section h2 { line-height: 1.12; }
+.concierge-page [data-concierge-photo] img {
+  clip-path: inset(0 round 150px 150px 10px 10px);
+  scale: var(--concierge-photo-scale, 1);
+  transform-origin: center;
+}
+.concierge-page [data-concierge-photo] { overflow: clip; overflow-clip-margin: 20px; }
+.concierge-page .concierge-step.reveal { transition-duration: 900ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(2) { transition-delay: 120ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(3) { transition-delay: 180ms; }
+.concierge-page .concierge-step.reveal.is-visible:nth-child(4) { transition-delay: 240ms; }
+@media (prefers-reduced-motion: no-preference) {
+ .concierge-page .concierge-section::before,
+ .concierge-page .concierge-section::after { translate: 0 var(--concierge-ornament-shift, 0px); }
+ .concierge-page [data-concierge-photo].reveal img { transition: clip-path 1100ms cubic-bezier(.22,1,.36,1); }
+ .concierge-page [data-concierge-photo].reveal:not(.is-visible) img { clip-path: inset(8% 0 8% 0 round 150px 150px 10px 10px); }
+}
+@media (max-width: 760px) {
+ .concierge-page .concierge-section .eyebrow,
+ .concierge-page .concierge-hero__copy .eyebrow,
+ .concierge-page .final-contact .eyebrow { margin-bottom: 22px; }
+ .concierge-page [data-concierge-photo] img { clip-path: inset(0 round 100px 100px 10px 10px); }
+}
+@media (prefers-reduced-motion: reduce) {
+ .concierge-page [data-concierge-photo] img { scale: 1; transition: none; }
+ .concierge-page .concierge-step.reveal { transition: none; }
+}
+
+/* Fertiva-inspired editorial compositions */
+.concierge-purpose__heading { max-width: 1000px; margin: 0 auto clamp(38px,5vw,74px); text-align: center; }
+.concierge-purpose__heading .eyebrow { justify-content: center; }
+.concierge-purpose__heading h2 { margin-inline: auto; }
+.concierge-purpose__mosaic { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(12px,1.8vw,24px); max-width: 1400px; margin: auto; align-items: stretch; }
+.concierge-purpose__card { background: #faf7f1; border-radius: 12px; padding: clamp(24px,3vw,44px); display: flex; flex-direction: column; justify-content: space-between; gap: 36px; min-height: 360px; }
+.concierge-purpose__card-top { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px dashed #c9b9a8; }
+.concierge-purpose__symbol { font-size: 30px; line-height: 1; color: var(--heading-accent); }
+.concierge-purpose__card h3 { margin: 0; font-size: clamp(26px,2.5vw,36px); text-wrap: initial; }
+.concierge-purpose__card p { margin: 0; font-size: 16px; }
+.concierge-purpose__image { min-width: 0; min-height: 360px; }
+.concierge-page .concierge-purpose__image img { width: 100%; height: 100%; min-height: 360px; display: block; object-fit: cover; border-radius: 12px; clip-path: inset(0 round 12px); }
+.concierge-annual { display: block; color: var(--white); background: radial-gradient(ellipse at 50% 12%,#4b2d21,var(--chocolate) 74%); position: relative; isolation: isolate; }
+.concierge-annual__stage { max-width: 1400px; margin: auto; }
+.concierge-annual__intro { position: static; text-align: center; max-width: 900px; margin: 0 auto clamp(38px,5vw,64px); }
+.concierge-page .concierge-annual .eyebrow { color: var(--champagne); justify-content: center; }
+.concierge-page .concierge-annual .eyebrow::before,.concierge-annual .h2-accent { color: var(--champagne); }
+.concierge-annual .concierge-lead { color: #e9dbcf; max-width: 65ch; margin: 24px auto 0; }
+.concierge-annual .concierge-steps { grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(12px,1.5vw,22px); border: 0; position: relative; }
+.concierge-annual .concierge-step:nth-child(n) { background: #f0e7da; color: var(--chocolate); border: 1px solid rgba(143,109,76,.15); border-radius: 12px; padding: clamp(22px,2.2vw,32px); min-height: 340px; justify-content: space-between; gap: 48px; box-shadow: 0 14px 40px rgba(25,10,4,.14); transform-origin: 50% 85%; }
+.concierge-annual .concierge-step__number { font: 400 42px/1 "Gilda Display",serif; letter-spacing: -.04em; }
+.concierge-annual .concierge-step h3 { font-size: clamp(25px,2.3vw,34px); min-height: 0; }
+.concierge-annual .concierge-step p { font-size: 15px; line-height: 1.6; }
+@media (min-width: 1100px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+ .concierge-annual.is-deck-ready { min-height: calc(100svh + 620px); padding-block: 0; }
+ .concierge-annual.is-deck-ready .concierge-annual__stage { position: sticky; top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 40px; }
+ .concierge-annual.is-deck-ready .concierge-step { transform: translate3d(var(--deck-x,0px),var(--deck-y,0px),0) rotate(var(--deck-r,0deg)); }
+}
+.concierge-location { position: relative; isolation: isolate; overflow: hidden; background: #eae4d9; }
+.concierge-location::before { content: ""; position: absolute; z-index: -1; inset: 10% -16% -90% 30%; border: 1px solid rgba(143,109,76,.22); border-radius: 48% 48% 0 0; transform: rotate(-16deg); pointer-events: none; }
+.concierge-location__details { border: 0; padding: 0; }
+.concierge-page .concierge-districts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; border: 0; padding: 0; margin-bottom: 36px; }
+.concierge-page .concierge-districts > .concierge-district { display: flex; align-items: baseline; justify-content: center; min-height: 125px; padding: 22px; border: 1px solid #cdbdaa; border-radius: 8px; background: #f6f1e9; font-size: clamp(52px,5vw,80px); line-height: 1; }
+.concierge-district sup { font-size: .28em; margin-left: 5px; }
+.concierge-location__details h3 { padding-top: 20px; border-top: 1px solid #cdbdaa; }
+@media (max-width: 1099px) { .concierge-annual .concierge-steps { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 850px) { .concierge-purpose__mosaic { grid-template-columns: 1fr; } .concierge-purpose__card { min-height: 260px; } .concierge-purpose__image { height: 380px; } }
+@media (max-width: 520px) { .concierge-annual .concierge-steps { grid-template-columns: 1fr; } .concierge-annual .concierge-step:nth-child(n) { min-height: 250px; gap: 28px; } .concierge-purpose__image { height: 320px; min-height: 320px; } .concierge-page .concierge-purpose__image img { min-height: 320px; } }
+
+/* Continuous champagne linework and balanced privacy title */
+.concierge-annual__stage { position: relative; isolation: isolate; }
+.concierge-annual__stage::before,
+.concierge-annual__stage::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 78%;
+  height: 88%;
+  top: 8%;
+  left: 11%;
+  border: 1px solid rgba(232,208,160,.16);
+  border-radius: 48% 48% 0 0 / 58% 58% 0 0;
+}
+.concierge-annual__stage::after {
+  width: 72%;
+  height: 82%;
+  top: 12%;
+  left: 14%;
+  border-color: rgba(232,208,160,.10);
+}
+.concierge-annual { background: radial-gradient(ellipse at 50% 12%,#4b2d21,var(--chocolate) 74%); }
+.concierge-privacy { background: radial-gradient(ellipse at 88% 70%,#402319,var(--chocolate) 68%); }
+.concierge-page .concierge-privacy__title {
+  font-size: clamp(34px,4.25vw,64px);
+  text-wrap: balance;
+}
+.concierge-privacy__title > span { display: block; }
+.concierge-page .concierge-privacy__title > .h2-accent { white-space: normal; text-wrap: balance; }
+@media (min-width: 1001px) {
+ .concierge-privacy { grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(30px,5vw,72px); }
+}
+@media (max-width: 760px) {
+ .concierge-annual__stage::before,.concierge-annual__stage::after { width: 92%; left: 4%; }
+ .concierge-annual__stage::after { width: 86%; left: 7%; }
+ .concierge-page .concierge-privacy__title { font-size: clamp(32px,7.8vw,54px); }
+}
+
+/* Reuse the homepage FAQ typography without inner-page overrides. */
+.concierge-page .home-faq .eyebrow { color: var(--chocolate); }
+.concierge-page .home-faq__aside h3 { margin: 0; font: 400 clamp(24px, 3vw, 34px)/1.12 "Gilda Display", Georgia, serif; letter-spacing: normal; text-wrap: initial; }
+.concierge-page .home-faq__answer p { line-height: 1.55; }
+
+/* Concierge purpose: portrait photography and taller editorial mosaic. */
+#notre-approche .concierge-purpose__image{aspect-ratio:3/4;min-height:0;height:auto;overflow:hidden;position:relative;border-radius:12px}
+.concierge-page #notre-approche .concierge-purpose__image img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover;object-position:center;clip-path:none;scale:1}
+#notre-approche .concierge-purpose__card{min-height:0}
+@media(max-width:850px){#notre-approche .concierge-purpose__image{width:100%;max-width:520px;justify-self:center}#notre-approche .concierge-purpose__card{min-height:260px}}
+
+/* Annual accompaniment — smoked glass, low contrast edges and restrained depth. */
+.concierge-detail-page .concierge-annual .concierge-step:nth-child(n){
+ background:linear-gradient(145deg,rgba(145,108,78,.17),rgba(68,39,28,.23) 55%,rgba(37,20,15,.25));
+ border:1px solid rgba(224,197,161,.085);
+ -webkit-backdrop-filter:blur(22px) saturate(110%);
+ backdrop-filter:blur(22px) saturate(110%);
+ box-shadow:0 12px 32px rgba(12,5,2,.19);
+ color:#f5eee5;
+}
+.concierge-detail-page .concierge-annual .concierge-step h3{color:#f5eee5}
+.concierge-detail-page .concierge-annual .concierge-step p{color:#ded0c1}
+.concierge-detail-page .concierge-annual .concierge-step__number{color:#cbb28b}
+@media(max-width:849px){
+ .concierge-detail-page .concierge-annual .concierge-step:nth-child(n){
+ -webkit-backdrop-filter:blur(16px) saturate(110%);
+ backdrop-filter:blur(16px) saturate(110%);
+ box-shadow:0 5px 16px rgba(12,5,2,.12);
+ }
+}
+
+/* Continuous chocolate canvas: annual deck and privacy share one ambient light. */
+body.concierge-detail-page main .concierge-continuous-dark{
+ position:relative;isolation:isolate;background:#28150f;
+}
+body.concierge-detail-page main .concierge-continuous-dark>:is(.concierge-annual,.concierge-privacy){
+ background:transparent;border:0;
+}
+body.concierge-detail-page main .concierge-continuous-dark>.concierge-annual{isolation:auto}
+body.concierge-detail-page main .concierge-continuous-dark>.concierge-privacy{isolation:auto}
+body.concierge-detail-page main .concierge-continuous-dark>.site-ambient-clip{z-index:-2}

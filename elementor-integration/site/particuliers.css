@@ -1,0 +1,152 @@
+
+.individuals-page .concierge-hero h1 { font-size: clamp(43px,4.65vw,72px); }
+.individuals-page .concierge-hero__copy { min-width:0; }
+.individual-heading { max-width: 900px; margin: 0 auto clamp(35px,5vw,70px); text-align:center; }
+.individual-heading .eyebrow { justify-content:center; }
+.individual-heading .concierge-lead { margin-inline:auto; }
+.individual-challenges { background:#eae4d9; position:relative; isolation:isolate; overflow:hidden; }
+.individual-challenges::before,.individual-challenges::after,.individual-membership::before,.individual-membership::after { content:""; position:absolute; z-index:-1; pointer-events:none; border:1px solid rgba(143,109,76,.22); border-radius:48% 48% 0 0 / 58% 58% 0 0; width:75%; height:110%; left:12%; top:15%; }
+.individual-challenges::after,.individual-membership::after { width:69%; left:15%; top:20%; }
+.individual-challenge-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+.individual-challenge { display:flex; flex-direction:column; justify-content:space-between; gap:58px; min-height:310px; background:#faf7f1; padding:clamp(20px,2.4vw,34px); border-radius:12px; }
+.individual-number { color:var(--heading-accent); font:400 43px/1 "Gilda Display",Georgia,serif; }
+.individuals-page .individual-challenge h3 { font-size:clamp(24px,2.3vw,34px); text-wrap:balance; }
+.individual-challenge p,.individual-service p { font-size:16px; margin:0; }
+.individual-services { background:#f6f3ed; }
+.individual-services__layout { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:clamp(35px,7vw,100px); align-items:start; }
+.individual-services__intro { position:sticky; top:90px; }
+.individual-services__intro .care-services__cta { margin-top:32px; }
+.individual-service-stack { display:grid; gap:22px; min-width:0; }
+.individual-service { display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:300px; padding:clamp(28px,4vw,56px); background:#eae4d9; border:1px solid #d8c8b7; border-radius:14px; transform-origin:50% 0; }
+.individual-service:nth-child(even) { background:#f1e8db; }
+.individual-service__top { display:flex; justify-content:space-between; align-items:center; border-bottom:1px dashed #c9b9a8; padding-bottom:24px; }
+.individual-service__mark { font-size:24px; color:var(--heading-accent); }
+.individuals-page .individual-service h3 { font-size:clamp(30px,3.3vw,48px); }
+@media (min-width:1000px) and (min-height:650px) and (prefers-reduced-motion:no-preference) {
+ .individual-service { position:sticky; top:calc(85px + var(--card-index)*22px); transform:scale(var(--stack-scale,1)); }
+ .individual-service-stack { padding-bottom:65px; }
+}
+.individual-audience { background:var(--chocolate); color:var(--white); display:grid; gap:clamp(65px,10vw,145px); }
+.individual-audience__row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:center; gap:clamp(30px,6vw,90px); }
+.individual-audience__row--reverse .individual-audience__photo { order:2; }
+.individual-audience__photo { border-radius:12px; overflow:hidden; }
+.individuals-page .individual-audience__photo img { display:block; width:100%; height:clamp(320px,41vw,570px); object-fit:cover; clip-path:none; border-radius:12px; scale:var(--concierge-photo-scale,1); }
+.individuals-page .individual-audience .eyebrow,.individuals-page .individual-audience .eyebrow::before,.individual-audience .h2-accent { color:var(--champagne); }
+.individual-audience .concierge-lead { color:#e9dbcf; }
+.individual-audience .care-services__cta { background:transparent; border:1px solid var(--champagne); color:var(--champagne); }
+.individual-audience .care-services__cta:hover { background:var(--champagne); color:var(--chocolate); }
+.individual-membership { background:radial-gradient(ellipse at 50% 0,#4b2d21,var(--chocolate) 70%); color:var(--white); position:relative; isolation:isolate; overflow:hidden; }
+.individual-membership::before,.individual-membership::after { border-color:rgba(232,208,160,.17); }
+.individual-membership__inner { text-align:center; max-width:1000px; margin:auto; }
+.individuals-page .individual-membership .eyebrow { justify-content:center; color:var(--champagne); }
+.individuals-page .individual-membership .eyebrow::before,.individual-membership .h2-accent { color:var(--champagne); }
+.individual-membership .concierge-lead { color:#e9dbcf; max-width:70ch; margin-inline:auto; }
+.individual-membership__steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin:48px 0; }
+.individual-membership__steps article { border-top:1px solid rgba(232,208,160,.35); padding:30px 16px; }
+.individual-membership__steps .individual-number { color:var(--champagne); }
+.individuals-page .individual-membership__steps h3 { margin:18px 0 0; font-size:clamp(24px,2.5vw,34px); }
+.individual-membership__actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+.individual-membership__actions button:disabled { opacity:.65; cursor:default; }
+@media(max-width:1000px){.individual-challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.individual-services__layout{grid-template-columns:1fr;}.individual-services__intro{position:static;}.individual-audience__row{gap:32px;}}
+@media(max-width:760px){.individuals-page .concierge-hero h1,html[lang="en"] .individuals-page .concierge-hero h1,html[lang="es"] .individuals-page .concierge-hero h1{font-size:clamp(39px,8.5vw,60px);}.individual-audience__row{grid-template-columns:1fr;}.individual-audience__row--reverse .individual-audience__photo{order:0;}.individual-membership__steps{grid-template-columns:1fr;}.individual-challenge{min-height:250px;gap:30px;}}
+@media(max-width:520px){.individual-challenge-grid{grid-template-columns:1fr;}.individual-service{min-height:255px;}.individuals-page .individual-audience__photo img{height:330px;}}
+@media(prefers-reduced-motion:reduce){.individual-service{position:static;transform:none;}}
+
+/* Immersive audience section: photographic backdrop and staggered glass cards */
+.individuals-page .individual-audience--immersive { display:block; position:relative; isolation:isolate; overflow:clip; background:var(--chocolate); padding-block:clamp(90px,10vw,150px); }
+.individual-audience__backdrop { position:absolute; inset:0; z-index:-1; overflow:hidden; pointer-events:none; }
+.individual-audience__backdrop::before { content:""; position:sticky; top:0; display:block; height:100vh; height:100svh; background-image:linear-gradient(90deg,rgba(32,17,12,.72),rgba(32,17,12,.42)),url("/assets/editorial/pexels-photo-4259140-370fdca9.jpeg"); background-size:cover; background-position:center; }
+.individual-audience__inner { max-width:1400px; margin:auto; position:relative; }
+.individual-audience__heading { max-width:780px; margin-bottom:clamp(48px,7vw,105px); }
+.individual-audience__heading h2 { text-wrap:balance; }
+.individual-audience__cards { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(18px,2vw,30px); }
+.individual-audience__glass { grid-column:span 4; min-height:320px; display:flex; flex-direction:column; align-items:flex-start; padding:clamp(24px,3vw,40px); border:1px solid rgba(255,248,236,.31); border-radius:14px; background:rgba(48,31,23,.58); backdrop-filter:blur(19px); -webkit-backdrop-filter:blur(19px); box-shadow:0 15px 60px rgba(22,10,4,.12); transform:translate3d(var(--audience-x,0px),var(--audience-y,0px),0); }
+.individual-audience__glass:nth-child(1){grid-column:1 / span 4;}
+.individual-audience__glass:nth-child(2){grid-column:5 / span 4;}
+.individual-audience__glass:nth-child(3){grid-column:5 / span 4;}
+.individual-audience__glass:nth-child(4){grid-column:9 / span 4;}
+.individual-audience__glass-icon { display:grid; place-items:center; width:55px; height:55px; border-radius:9px; background:#f8f4ed; color:var(--chocolate); margin-bottom:30px; }
+.individual-audience__glass-icon svg { width:28px; height:28px; }
+.individuals-page .individual-audience__glass h3 { color:#fff8ef; font-size:clamp(29px,3vw,43px); margin:0 0 30px; text-wrap:balance; }
+.individual-audience__glass p { color:#fff8ef; font-size:16px; margin:auto 0 0; line-height:1.6; }
+.individual-audience__action { margin-top:clamp(38px,5vw,70px); }
+.individual-audience--immersive .care-services__cta { background:#f8f4ed; color:var(--chocolate); border-color:#f8f4ed; }
+@media(max-width:1000px){.individual-audience__cards{grid-template-columns:repeat(2,minmax(0,1fr));}.individual-audience__glass:nth-child(n){grid-column:auto;min-height:280px;}}
+@media(max-width:620px){.individual-audience__cards{grid-template-columns:1fr;}.individual-audience__glass:nth-child(n){min-height:240px;}.individual-audience__backdrop::before{background-position:58% center;}.individual-audience__heading{margin-bottom:35px;}}
+@media(prefers-reduced-motion:reduce){.individual-audience__glass{transform:none;}}
+
+/* Final editorial polish for individuals */
+.individual-challenges .individual-heading { max-width: 1320px; }
+.individual-challenges .individual-heading h2 { font-size: clamp(36px,4.4vw,68px); line-height: 1.12; }
+.individual-challenges .individual-heading h2 > span { display: block; }
+.individual-challenges .individual-heading .h2-accent { text-wrap: balance; }
+.individual-challenge-grid { grid-auto-rows: 1fr; }
+.individual-challenge { display: grid; grid-template-rows: auto 1fr; gap: clamp(32px,3.5vw,50px); min-height: 320px; border: 1px solid #e5dbce; }
+.individual-challenge > div { display: grid; grid-template-rows: auto 1fr; align-content: start; gap: 18px; }
+.individuals-page .individual-challenge h3 { margin: 0; font-size: clamp(25px,2.15vw,33px); line-height: 1.16; min-height: 2.32em; text-wrap: balance; }
+.individual-challenge p { line-height: 1.6; }
+.individual-service { background: #fbf8f2; border-color: #e1d8cb; box-shadow: 0 8px 28px rgba(66,43,28,.045); }
+.individual-service:nth-child(even) { background: #f6f0e7; }
+.individual-service__top { border-color: #d9cbbb; }
+.individual-service .individual-number,.individual-service__mark { color: #94765b; }
+.individual-audience__backdrop { overflow: clip; }
+.individual-audience__backdrop::before { position: absolute; inset: 0; height: auto; min-height: 100%; background-size: cover; background-position: center; }
+.individual-audience__heading { margin-bottom: clamp(48px,7vw,90px); }
+.individual-audience__heading .individual-audience__action { margin-top: 30px; }
+.individual-audience__cards { grid-template-columns: repeat(12,minmax(0,1fr)); column-gap: clamp(22px,3vw,46px); row-gap: clamp(26px,3vw,44px); }
+.individual-audience__glass { transform: translate3d(var(--audience-x,0px),0,0); background: rgba(61,45,34,.48); border-color: rgba(255,248,236,.35); }
+@media (min-width:1001px) {
+ .individual-audience__cards { padding-inline: clamp(20px,3vw,48px); }
+}
+@media (max-width:1000px) {
+ .individual-audience__cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .individual-challenge { min-height: 270px; }
+}
+@media (max-width:620px) {
+ .individual-audience__cards { grid-template-columns: 1fr; }
+ .individual-audience__backdrop::before { background-position: 58% center; }
+ .individual-challenge { min-height: 0; gap: 28px; }
+ .individuals-page .individual-challenge h3 { min-height: 0; }
+}
+
+/* Individuals: genuine frosted ivory glass over a softly contrasted canvas. */
+.individuals-page .individual-challenges{
+ background:radial-gradient(ellipse at 20% 65%,#cbb9a3 0%,transparent 56%),radial-gradient(ellipse at 85% 18%,#f7f2ea 0%,transparent 55%),#e4dbce;
+}
+.individuals-page .individual-services{
+ background:radial-gradient(ellipse at 85% 35%,#d6c5af 0%,transparent 55%),radial-gradient(ellipse at 18% 75%,#e7dac8 0%,transparent 52%),#f1ece3;
+}
+.individuals-page .individual-challenge-grid .individual-challenge,
+.individuals-page .individual-service-stack .individual-service:nth-child(n){
+ background:linear-gradient(145deg,rgba(255,253,249,.46),rgba(255,253,249,.24));
+ border:1px solid rgba(143,109,76,.065);
+ -webkit-backdrop-filter:blur(28px) saturate(115%);
+ backdrop-filter:blur(28px) saturate(115%);
+ box-shadow:0 12px 32px rgba(66,43,28,.085);
+}
+.individuals-page .individual-service-stack .individual-service:nth-child(n){
+ z-index:calc(var(--card-index,0) + 1);
+}
+.individuals-page .individual-service__top{
+ border-bottom:1px solid rgba(143,109,76,.12);
+}
+@media(max-width:849px){
+ .individuals-page .individual-challenge-grid .individual-challenge,
+ .individuals-page .individual-service-stack .individual-service:nth-child(n){
+ -webkit-backdrop-filter:blur(22px) saturate(115%);
+ backdrop-filter:blur(22px) saturate(115%);
+ box-shadow:0 6px 18px rgba(66,43,28,.075);
+ }
+}
+
+/* Shared pale champagne canvas — preserve the approved frosted cards. */
+.individuals-page .individual-continuous-light{
+ position:relative;isolation:isolate;
+ background:radial-gradient(ellipse at 0% 40%,rgba(185,161,132,.19) 0%,transparent 55%),
+ radial-gradient(ellipse at 100% 68%,rgba(185,161,132,.21) 0%,transparent 52%),
+ radial-gradient(ellipse at 85% 8%,rgba(255,253,249,.65) 0%,transparent 48%),#f0eae1;
+}
+.individuals-page main .individual-continuous-light>:is(.individual-challenges,.individual-services){
+ background:transparent;border:0;
+}
+.individuals-page .individual-continuous-light>.individual-challenges{isolation:auto}

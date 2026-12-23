@@ -1,0 +1,48 @@
+
+.specialty-page .concierge-hero h1 {font-size:clamp(48px,5.4vw,82px);text-wrap:balance}
+.specialty-page .concierge-hero__copy{min-width:0}
+
+.spec-directory { background:#eae4d9; position:relative; isolation:isolate; }
+.spec-directory__intro { width:100%; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.92fr); gap:clamp(35px,9vw,135px); align-items:end; margin:0 0 clamp(40px,5vw,72px); text-align:left; }
+.spec-directory__heading,.spec-directory__summary { min-width:0; }
+.spec-directory__heading h2 { margin-bottom:0; }
+.spec-directory__summary .concierge-lead { margin:0 0 22px; }
+@media(max-width:900px) { .spec-directory__intro { grid-template-columns:minmax(0,.95fr) minmax(0,1fr); gap:25px; } }
+@media(max-width:650px) { .spec-directory__intro { grid-template-columns:1fr; gap:20px; } .spec-directory__summary .concierge-lead { margin-bottom:16px; } }
+.spec-directory__intro .eyebrow { justify-content:flex-start; }
+.spec-directory__intro .concierge-lead { max-width:66ch; margin-inline:0; }
+.spec-directory__intro h2>span { display:block; }
+.spec-directory__intro .care-services__cta { margin-top:8px; white-space:normal; text-align:left; }
+.spec-directory__chapters { width:100%; min-width:0; border-top:1px solid #c6b5a2; }
+.spec-chapter { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.92fr); gap:clamp(35px,9vw,135px); align-items:start; padding:clamp(32px,4.4vw,65px) 0; border-bottom:1px solid #c6b5a2; scroll-margin-top:40px; }
+.spec-chapter__header { display:grid; grid-template-columns:58px minmax(0,1fr); align-items:start; gap:clamp(16px,2.5vw,32px); padding-top:7px; transform:translateY(var(--spec-title-y,0px)); }
+.spec-chapter__icon { color:#94765b; display:grid; place-items:center; width:58px; height:58px; border:1px solid #bca68d; border-radius:50%; }
+.spec-chapter__icon svg { width:29px; height:29px; }
+.specialty-page .spec-chapter h3 { margin:0 0 16px; font-size:clamp(26px,2.65vw,38px); line-height:1.16; text-wrap:balance; }
+.spec-chapter__header p { font-size:16px; margin:0; max-width:44ch; color:#594439; }
+.spec-chapter__list { list-style:none; padding:0; margin:0; min-width:0; }
+.spec-chapter__list li { display:grid; grid-template-columns:18px minmax(0,1fr); gap:15px; align-items:center; min-height:54px; padding:12px 0; border-bottom:1px solid #d4c7b7; font:400 clamp(22px,2.25vw,32px)/1.25 "Gilda Display",Georgia,serif; transform:translateX(var(--spec-row-x,0px)); opacity:var(--spec-row-opacity,1); overflow-wrap:break-word; }
+.spec-chapter__list li:first-child { padding-top:5px; }
+.spec-chapter__list li:last-child { border-bottom:0; }
+.spec-chapter__row-mark { font:400 14px Lato,sans-serif; color:#a58a6f; }
+@media(max-width:900px) { .spec-chapter { gap:25px; grid-template-columns:minmax(0,.95fr) minmax(0,1fr); } .spec-chapter__header{grid-template-columns:42px minmax(0,1fr);gap:12px;} .spec-chapter__icon{width:42px;height:42px;} .spec-chapter__icon svg{width:23px;height:23px;} }
+@media(max-width:650px) { .spec-chapter { grid-template-columns:1fr; gap:18px; padding:30px 0; } .spec-chapter__list { padding-left:0; } .specialty-page .spec-chapter h3{font-size:26px;} .spec-chapter__list li{font-size:23px;min-height:48px;} }
+@media(prefers-reduced-motion:reduce) { .spec-chapter__header,.spec-chapter__list li { transform:none; opacity:1; } }
+.spec-role{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(35px,7vw,100px);align-items:center;background:#f6f3ed}
+.specialty-page .spec-role__photo{position:relative;overflow:hidden;border-radius:120px 120px 12px 12px;aspect-ratio:4/5}
+.spec-role__photo img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(var(--spec-photo-scale,1))}
+.spec-role__list{list-style:none;margin:24px 0 32px;padding:0;display:grid;gap:0}
+.spec-role__list li{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #ded2c3;font-size:16px}
+.spec-role__list li>span:first-child{color:#94765b;border:1px solid #c5b098;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;flex-shrink:0}
+.spec-other{position:relative;isolation:isolate;overflow:hidden;background:#321a12;color:#fff8ef;text-align:center}
+.spec-other__rings{position:absolute;z-index:-1;inset:50% auto auto 50%;width:min(1000px,130vw);transform:translate(-50%,-50%) rotate(var(--spec-ring-angle,0deg));color:#aa8965;opacity:.35;pointer-events:none}
+.spec-other__rings svg{display:block;width:100%;fill:none;stroke:currentColor;stroke-width:.75}
+.spec-other__copy{max-width:850px;margin:auto}
+.specialty-page .spec-other .eyebrow,.specialty-page .spec-other .eyebrow::before,.spec-other .h2-accent{color:var(--champagne)}
+.spec-other .eyebrow{justify-content:center}
+.spec-other .concierge-lead{margin-inline:auto;max-width:65ch;color:#eaded1}
+.spec-other .care-services__cta{background:#f8f4ed;color:var(--chocolate)}
+@media(max-width:900px){.spec-role{grid-template-columns:1fr}.specialty-page .spec-role__photo{aspect-ratio:5/4;border-radius:90px 90px 12px 12px}}
+@media(max-width:760px){.specialty-page .concierge-hero h1,html[lang="en"] .specialty-page .concierge-hero h1,html[lang="es"] .specialty-page .concierge-hero h1{font-size:clamp(40px,9vw,62px)}.spec-other .care-services__cta{white-space:normal;text-align:left}}
+@media(prefers-reduced-motion:reduce){.spec-chapter__list li,.spec-role__photo img{transform:none;opacity:1}}
+
